@@ -3,6 +3,6 @@
 
 ## Vehicle Variables
 
-* **Vehicle_GetCount**: Displays the number of Vehicles in your property.";
+* [Vehicle_GetCount](Vehicle_GetCount): Displays the number of Vehicles inside your property.
 
 ---
