@@ -9,8 +9,6 @@ The property system allows users to create their own world within VKs that can b
 ## Features
 
 Some features of the property system includes:
-* The ability to add up to 400 objects, 50 vehicles, 1000-10000 pickups with over 150+ different types of pickups, and up to 150 NPCs. It also allows you to define a large number of options and settings for the property, objects, pickups, vehicles and NPCs. Note: That for special projects the limits can be increased a bit.
-
 * An object system that allows you to create and place 400 of your own objects from the 6000+ models available. VKs also provide custom models between ID 6000 to 6100. 
 * A vehicle system that allows you to create, place, and color 50 of your own vehicles that are available both inside and outside your property. VKs also provide custom models between ID 6400 to 6499.
 * A NPC system that lets you add up to 150 of your own NPCs from 50+ available models. Note: The NPCs in VKs are custom-made objects, that try to simulate regular NPCs from singleplayer, but will not have any animation. 
