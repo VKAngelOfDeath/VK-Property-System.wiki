@@ -1,10 +1,14 @@
 Welcome to the VK Property System wiki! WIKI in progress.
 
+----
+
 ## Introduction
 
 This is the official wiki for the property system of the VC-MP server VKs Official Server.
 
 The property system allows users to create their own world within VKs that can be used to create maps, minigames, jobs, mission/stories and scripts.
+
+----
 
 ## Features
 
@@ -16,11 +20,18 @@ Some features of the property system includes:
 * A variable system (based on the squirrel plugin) that allows you to read, display and compare already existing VC-MP variables (ex: player health, position, etc...). Executing variables or writing to variables can also be done using the pickup system.
 * A 3D Label system (GUI) that lets player create their own 3D text, that can be updated using the label editor or the pickup system. 
 
+----
+
 ## Getting Started
 
 In order to start using the property system you need to purchase a custom property using /buycustomprop <Name>. The price is 2.5 M cash (but the price gets lowered from time to time). You can also unlock a discount by playing /lumberjack and /garbageman for 1-3 days (refer to /garbagemanrewards and /lumberjackrewards in /rewards). 
 
 After you buy a property you will receive a property ID that can be found in /myprops. To enter your property use /proploc <ID> and to leave use /leave or /exitprop.
 
+----
+
 ## Property Variable System
 
+* [Property Variables](Enum.SqMod)
+
+----
