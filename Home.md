@@ -4,4 +4,9 @@ Welcome to the VK-Property-System wiki!
 
 This is the official wiki for the property system of the VC-MP server VKs Official Server.
 
-The property system allows users to create their own world within VKs that can be used to create maps, minigames, jobs and mission/stories.
+The property system allows users to create their own world within VKs that can be used to create maps, minigames, jobs, mission/stories. 
+
+Some features of the property system includes:
+* The ability to add up to 400 objects, 50 vehicles, 1000-10000 pickups with over 150+ different types of pickups, and up to 150 NPCs. It also allows you to define a large number of options and settings for the property, objects, pickups, vehicles and NPCs. Note: That for special projects the limits can be increased a bit.
+* A variable system that allows you to read, display and compare already existing VC-MP variables (ex: player health, position, etc...)
+
