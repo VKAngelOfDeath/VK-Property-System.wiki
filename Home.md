@@ -1,4 +1,4 @@
-Welcome to the VK-Property-System wiki!
+Welcome to the VK Property System wiki!
 
 ## Introduction
 
