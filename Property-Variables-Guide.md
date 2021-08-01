@@ -2,13 +2,14 @@
 
 What are variables? Variables are used to store text and numbers. They are very useful for implementing minigames, stories and scripts.
 
-The stored values of the variables, can be accessed using the variable name. It is possible for players to create their own variable as well as used the already existing ones: [Variable Name List](Variable-Name-List)
+The stored values of the variables, can be accessed using the variable name. It is possible for players to create their own variable as well as used the already existing ones: [Variable Name List](Variable-Name-List). 
 
-If you are not used to programming you can think of it like this: A variable is a chest/box you can store things in, while the variable name is sorta a name you to give to the box/chest. In VKs property variable system the things we store are numbers and text
+To access the text/number of a variable with name "var_test", you must use $var_test$. 
 
 
-## Note
+## Important Notes
 
+* Commands might ask you for variables or variable names. When the command ask for a variable name you should use the names listed here: [Variable Name List](Variable-Name-List) or your own variable names. When it asks for a variable you should use the variable name with $ at the start and end of the name. For example if the variable name is **Player_Health** you should put it into the command as **$Player_Health$**.
 * The variable names are case insensitive, which means that uppercase (A to Z) and lowercase (a to z) letters are the same. So if you see a variable name called: Player_Health, you can write it as: player_health, instead. 
 
 ----
