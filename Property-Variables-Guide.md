@@ -1,6 +1,6 @@
 ## Variables
 
-What are variables? Variables are used to store text and numbers. They are very useful for implementing minigames, stories and scripts.
+Variables are used to store text and numbers. They are very useful for implementing minigames, stories and scripts.
 
 Each variable has a name. The name is used to accessed the store text and number of the variable. The property owners can create their own variables & variable names, as well as use the already existing ones found here: [Variable Name List](Variable-Name-List)
 
