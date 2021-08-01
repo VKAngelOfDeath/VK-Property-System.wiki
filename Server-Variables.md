@@ -25,9 +25,9 @@
 * **Vehicle\_\<Vehicle Index\>\_Pos\_\<x,y,z\>**: Displays the position of the vehicle in each coordinate. ";
 * **Vehicle@\<Vehicle Index/Variable\>/\<Vehicle Variable\>**: This function allows you to execute the variables starting with Vehicle\_\<Vehicle Index\> with a variable for your vehicle index!. Example: Vehicle@var\_vehicle/health or Vehicle@var\_vehicle/vehicle\_health displays the health of vehicle with index var\_vehicle that you define with /addvariablepickup. The function shows in /debugmode! \n";
 
+---
 
-
-* **Object Variables**:
+## Object Variables
 * **Object\_GetCount**: Displays the number of objects in your property.
 * **Object\_Max\_Index**: Displays the maximum index for all the objects, which is basically the Count value minus 1.
 * **Object\_\<Object Index\>\_Alpha**: Display the alpha of the object.
@@ -38,7 +38,9 @@
 * **Object@/\<Object Index/Variable Name\>/\<Object Variable Name\>**: This function allows you to execute the variables starting with Object\_\<Object Index\> with a variable for your object index!. Example: Object@var\_object/model displays the model of object with index var\_object that you define with /addvariablepickup. The function shows in /debugmode! 
 
 
-* **NPC Variables**:
+---
+
+## NPC Variables
 * **NPC\_GetCount**: Displays the number of NPCs in your property.
 * **NPC\_Max\_Index**: Displays the maximum index for all the NPCs, which is basically the Count value minus 1.
 * **NPC\_\<NPC Index\>\_Angle**: Displays the angle for the NPC that Angel uses to calculate their rotation.
@@ -61,7 +63,9 @@
 
 * **NPC@/\<NPC Index/Variable Name\>/\<NPC Variable Name\>**: This function allows you to execute the variables starting with NPC\_\<NPC Index\> with a variable for your NPC index!. Example: NPC@var\_npc/health or NPC@var\_npc/npc\_health displays the health of NPC with index var\_npc that you define with /addvariablepickup. The function shows in /debugmode! 
 
-* **Pickup Variables **:
+---
+
+## Pickup Variables
 * **Pickup\_GetCount**: Displays the number of pickups in your property.
 * **Pickup\_Max\_Index**: Displays the maximum index for all the pickups, which is basically the Count value minus 1.
 
@@ -92,8 +96,9 @@
 * **Pickup\_\<Pickup Index\>\_\<Pickup Variable\>**: This command allows you to execute the same functions as above but with a different pickup index than that of the pickup you enter. Example: Pickup\_10\_Model displays the model of pickup index 10!
 * **Pickup@/\<Pickup Index/Variable Name\>/\<Pickup Variable Name\>**: This function allows you to execute the variables starting with Pickup\_\<Pickup Index\> with a variable for your pickup index!. Example: Pickup@var\_pickup/model or Pickup@var\_pickup/pickup\_model displays the model of pickup with index var\_pickup that you define with /addvariablepickup. The function shows in /debugmode! 
 
+---
 
-* **Other Variables/functions**:
+## Other Variables
 * **Server\_i**: This is a variable used only in /addforpickup the value is not accurate unless the variable is used only inside a variable pickup. For each repeat in /addforpickup this value increases by one (starting from \<Start Value\> and ends at \<End Value\>). If you do /addmsgpickup $server\_i$ and then put it inside a /addforpickup 50 100 \<Pickup Index\>. You will get 51 messages first message starting at 50 and the last one ending at 100.
 * **Server\_Time**: Returns a time value that increases for every second that passes.
 
@@ -114,7 +119,9 @@
 * **Value@\<Variable Name Start\>/\<Added String or Variable\>/..**: Returns the value of the variable formed by the text. The first argument needs to start with var\_test and can only be a string. Examples: value@var\_test\_/var\_index/\_test assuming var\_index = 5. Gives you the value of var\_test\_5\_test. Useful for arrays. 
 
 
+---
 
+## Player Variables
 * **player\_Action**: Displays the action ID of the player. Some IDs of interest: 12, 16 and 17 are for when aiming. 42 & 43 are for when a player gets knocked down.
 * **player\_Admin\_Level**: Returns the admin level of a player.
 * **player\_Alpha**: Displays the alpha/invisibility of the player. 255 is fully visible.
