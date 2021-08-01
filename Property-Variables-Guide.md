@@ -2,15 +2,11 @@
 
 What are variables? Variables are used to store text and numbers. They are very useful for implementing minigames, stories and scripts.
 
-The stored values of the variables, can be accessed using the variable name. It is possible for players to create their own variable as well as used the already existing ones: [Variable Name List](Variable-Name-List). 
+Each variable has a name. The name is used to accessed the store text and number of the variable. The property owners can create their own variables & variable names, as well as use the already existing ones found here: [Variable Name List](Variable-Name-List)
 
-To access the text/number of a variable with name "var_test", you must use $var_test$. 
+Values of variables are accessed using the symbol $. It must be at the start and end of a variable name.
 
-
-## Important Notes
-
-* Commands might ask you for variables or variable names. When the command ask for a variable name you should use the names listed here: [Variable Name List](Variable-Name-List) or your own variable names. When it asks for a variable you should use the variable name with $ at the start and end of the name. For example if the variable name is **Player_Health** you should put it into the command as **$Player_Health$**.
-* The variable names are case insensitive, which means that uppercase (A to Z) and lowercase (a to z) letters are the same. So if you see a variable name called: Player_Health, you can write it as: player_health, instead. 
+Ex: To access the text/number of a variable with name **var_test**, you must use **$var_test$**. 
 
 ----
 
@@ -28,3 +24,7 @@ and the player named Test5 enters it. The message they receive will be:
 
 ----
 
+## Important Notes
+
+* Commands might ask you for variables or variable names. When the command ask for a variable name you should use the names listed here: [Variable Name List](Variable-Name-List) or your own variable names. When it asks for a variable you should use the variable name with $ at the start and end of the name. For example if the variable name is **Player_Health** you should put it into the command as **$Player_Health$**.
+* The variable names are case insensitive, which means that uppercase (A to Z) and lowercase (a to z) letters are the same. So if you see a variable name called: Player_Health, you can write it as: player_health, instead. 
