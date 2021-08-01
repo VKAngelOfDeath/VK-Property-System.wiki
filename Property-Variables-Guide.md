@@ -18,7 +18,9 @@ To access the text/number of a variable with name "var_test", you must use $var_
 
 The most basic and common use of variables is to display/read them. You can read/display a variable by creating a pickup that can display a message. In vks you can do /messagepickups (FIXME A LINK) to find a list of all of them. One common pickup is: /addmsgpickup that displays a message to the person who interacts/enter the pickup. 
 
-``test``
+Example how to display the name of the player who enters the pickup?
+
+``/addmsgpickup Hello $player_name$ welcome to the property``
 
 ----
 
