@@ -33,7 +33,6 @@ After you buy a property you will receive a property ID that can be found in /my
 ## Property Variable System
 
 * [Property Variables guide](Property-Variables-Guide)
-* [Server Variables](Server-Variables)
-* [Player Variables](Player-Variables)
+* [Variable Name List](Variable-Name-List)
 
 ----
