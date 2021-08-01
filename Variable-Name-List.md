@@ -1,6 +1,75 @@
 
 ---
 
+## Player Variables
+* **player\_Action**: Displays the action ID of the player. Some IDs of interest: 12, 16 and 17 are for when aiming. 42 & 43 are for when a player gets knocked down.
+* **player\_Admin\_Level**: Returns the admin level of a player.
+* **player\_Alpha**: Displays the alpha/invisibility of the player. 255 is fully visible.
+* **player\_Ammo**: Displays how much ammo a player has in the weapon he is holding.
+* **player\_Angle**: Displays the angle in which the player is facing.
+* **player\_Armour**: Displays the amount of armour the player has.
+* **player\_Away**: Displays if a player is paused or not. Gives the text: true if he is paused, otherwise false. Note also check that player is spawned to know he is truly afk with player\_isspawned
+* **player\_CanAttack**: Displays the text true if the player can attack, otherwise false.
+* **player\_CanDriveby**: Displays the text true if the player can driveby attack, otherwise false.
+* **player\_Event\_Level**: Returns the event level of a player.
+* **player\_FPS**: Displays the players FPS.
+* **player\_Frozen**: Displays the text true if the player is frozen, otherwise false.
+* **player\_GetAmmoAtSlot\_x**: Displays the ammo the player has in his weapon slot x, which is any value between 0 to 8. Slot 0: Hats, unarmed, Brass, etc... Slot 1: Katana, chainsaw, hammer, etc... Slot 2: Grenades, molotov, tear gas, etc... Slot 3: Colt45, Python, etc... Slot 4: Stubby, Spaz, Shotgun, etc... Slot 5: Uzi, MP5, Ingram, etc... Slot 6: M4, Ruger, etc... Slot 7: M60, RPG, Minigun, etc... Slot 8: Laser sniper, sniper, etc...
+* **player\_GetCount**: Displays the number of players in a property (this variable is technically a server variable and appears in /servervariablelist, but it was added here to make it easier to find).
+* **player\_GetWeaponAtSlot\_x**: Same as ammo but displays the weapon ID instead.
+* **player\_Has\_PropUpgrade\_\<ID\>**: Returns the text true if the player has the property upgrade \<ID\> otherwise returns the text false.
+* **player\_Health**: Displays the health of the player who enters the pickup.
+* **player\_ID**: Displays the ID of the player in F5.
+* **player\_Immunity**: Displays the immunity ID of the player. Check /addimmunitypickup.
+* **player\_IsCrouching**: Displays the text true if a player is crouching, otherwise false. 
+* **player\_IsDrowning**: Returns the text true if the player is drowning otherwise returns the text false.
+* **player\_IsDrunk**: Displays the text true if a player is drunk, otherwise false. Note the variable can't determine if the human in control of the player is drunk.
+* **player\_IsOnFire**: Displays the text true if a player is on fire, otherwise false
+* **player\_IsOnRadar**: Displays the text true if a player is on the radar (/radaron), otherwise false
+* **player\_IsSpawned**: Displays the text true if a player is spawned, otherwise false.
+* **player\_Name**: Displays the name of the player who enters the pickup.
+* **player\_NPCBump\_Index**: Returns the NPC index you've bumped into. Returns NO\_VALUE if no NPC.
+* **player\_NPCBump\_\<Functions\>**: Example (see /servervariablelist for NPC): player\_NPCBump\_Model, player\_NPCBump\_Pos\_x, etc... Returns the NPC that the player last bumped into (touched). Returns NO\_VALUE if the player hasn't bumped any NPC.
+* **player\_NPCShot\_Index**: Returns the NPC index you've shot. Returns NO\_VALUE if no NPC.
+* **player\_NPCShot\_\<Functions\>**: Example (see /servervariablelist for objects): player\_NPCShot\_Model, player\_NPCShot\_Pos\_x, etc... Returns the NPC that the player last shot.. Returns NO\_VALUE if the player hasn't shot any NPC.
+* **player\_ObjectBump\_Index**: Returns the object index you've bumped into only works on custom propety objects. Returns NO\_VALUE if no object.
+* **player\_ObjectBump\_\<Functions\>**: Example (see /servervariablelist for objects): player\_ObjectBump\_Model, player\_ObjectBump\_Pos\_x, etc... Returns the object that the player last bumped into (touched) only works on custom propety objects. Returns NO\_VALUE if the player hasn't bumped any object.
+* **player\_ObjectShot\_Index**: Returns the object index you've shot only works on custom property objects. Returns NO\_VALUE if no object.
+* **player\_ObjectShot\_\<Functions\>**: Example (see /servervariablelist for objects): player\_ObjectShot\_Model, player\_ObjectShot\_Pos\_x, etc... Returns the object that the player last shot only works on custom propety objects. Returns NO\_VALUE if the player hasn't shot any object.
+* **player\_Ping**: Displays the ping of the player.
+* **player\_Pos\_\<x,y,z\>**: Displays the player's x coordinate, y coordinate or z coordinate. Coordinates can be viewed with /s.
+* **player\_Property\_Cash**: Displays how much property cash the player has if your property got /setpropstats on.
+* **player\_Property\_Deaths**: Displays how many property deaths the player has if your property got /setpropstats on.
+* **player\_Property\_Kills**: Displays how many property kills the player has if your property got /setpropstats on.
+* **player\_Property\_Level**: Returns the property level of a player.
+* **player\_Score**: Displays the score the player has in F5 or /score.
+* **player\_Skin**: Displays the skin of the player (/skin).
+* **player\_Speed\_\<x,y,z\>**: Displays the speed of the player in terms of x, y and z coordinate change.
+* **player\_StandingOnObject\_Index**: Returns the object index you're standing on. Returns NO\_VALUE if you're not standing on any object.
+* **player\_StandingOnObject\_\<Functions\>**: Example (see /servervariablelist for objects): player\_StandingOnObject\_Model, player\_StandingOnObject\_Pos\_x, etc.. Returns the object you're standing on. Returns NO\_VALUE if you're not standing on any object.
+* **player\_State**: Displays the state of the player. ID 0 = Doing nothing. 1 = OnFoot. 2 = Aim. 3 = Driver. 4 = Passenger. 5 = Enter vehicle. 6 = Enter Passenger. 7 = Exit vehicle. 8 = not spawned.
+* **player\_Typing**: Displays the text true if a player is typing, otherwise false.
+* **player\_Team**: Display the team id of the player. Use /teamids to see a list of teams.
+* **player\_Vehicle**: Displays the text: IN\_VEHICLE if the player is in a vehicle, ON\_FOOT if the player is not in a vehicle.
+* **player\_Vehicle\_Index**: Returns the index of vehicle the player is in. If the player is not in a property vehicle it returns NO\_VALUE.
+* **player\_Vehicle\_\<Functions\>**: Example (see /servervariablelist for vehicles): player\_Vehicle\_Model, player\_Vehicle\_Pos\_x, etc... The only difference is that this command returns values for the players vehicle that he is in and NO\_VALUE if the player is not in a vehicle.
+* **player\_WantedLevel**: Displays the wanted level of the player from 0-6.
+* **player\_Weapon**: Displays what weapon ID the player is currently using.
+* **player\_World**: Displays what world ID the player is in.
+* **player\_Name\_Colored**: Displays the name of the player who enters the pickup in his team color similar to server messages.
+* **command\_Argument\_Text**: Returns the command text of the latest thing entered in /p. If you enter /p say hello test test, the command text will be: hello test test. If you enter just /p say, the command text will be: NO\_VALUE.
+* **command\_Argument\_\<Number\>**: Returns a specific argument of the command. If you enter: /p get test. command\_argument\_0 = get. command\_argument\_1 = test. Everything else will be in this case NO\_VALUE.
+* **command\_User\_\<player variable\>**: This command allows you return variables of the latest player who typed a /p command. Recommended uses is with /p. Example: command\_user\_name\_colored returns the colored name of the command user!
+* **player\_Index**: Is the index of the player in the property starting from 0. If a player rejoins the property he will be assigned a different index. The index counting reset (start from 0 again) when all players leave the property. The variable can also display the value -1, but that should not be possible unless the player entered the property using /setworld or other administrative commands.
+* **player\_\<player ID\>\_\<player Variable N ame\>**: This command allows you to execute the same functions as above but with a different player ID than the person entering the pickup. Example: player\_0\_Name displays the name of player with ID 0!
+* **player2\_\<player Index\>\_\<player Variable Name\>**: Same as the one above but uses player\_index instead of player\_id !
+* **player@/\<player ID/Variable Name\>/\<player Variable Name\>**: This function allows you to get a variable value from a player like for example: player\_health, var\_IsHeDumb (a custom variable from /addplayervariablepickup), using his name, ID or a variable that stores the ID/name. Examples: player@var\_player/player\_health or player@var\_player/var\_test. Note: You can also do: player@var\_player/health and the script will assume you want player\_ by default!
+* **player2@/\<player Index/Variable Name\>/\<player Variable Name\>**: This function works just like the one above but it uses player\_index instead of player\_id. It also allows you to use a player's name or part of his name! 
+* **player\_random\_\<player Variable Name\>**: Allows you get values from a random player in your property. Returns NO\_VALUE if no player is found. For example: $player\_random\_name$ will display a random name of a player in your property. A good usage: /addvariablepickup var\_killer $random\_player\_name$ to save the name of a killer that is randomly selected so you can then use player@var\_killer/\<player\_variable\> to get any information about the killer.
+* **player\_cond@/\<Argument 1\>/\<Argument 2\>/\<Argument 3\>/../\<Argument n-1\>/\<Argument n\>**: The usage of this command is extremely advanced ignore it unless you want to know how to select a random player based on a certain condition. If you've used /changepickupcondition this command basically selects the name of a random player in the property in the same syntax as cond@ from /servervariablelist. The command returns NO\_VALUE if it can not find a player that meets the condition. Usage of this command is recommended with player@ or to check if there exists ONE player that meets a certain condition for example if you want to do a message saying everyone is dead. You could add the /changepickupcondition \<Pickup Index\> player\_cond@player\_isspawned/==/true == NO\_VALUE.
+
+---
+
 ## Vehicle Variables
 
 * **Vehicle\_GetCount**: Displays the number of Vehicles inside your property.
@@ -98,73 +167,6 @@
 
 ---
 
-## Player Variables
-* **player\_Action**: Displays the action ID of the player. Some IDs of interest: 12, 16 and 17 are for when aiming. 42 & 43 are for when a player gets knocked down.
-* **player\_Admin\_Level**: Returns the admin level of a player.
-* **player\_Alpha**: Displays the alpha/invisibility of the player. 255 is fully visible.
-* **player\_Ammo**: Displays how much ammo a player has in the weapon he is holding.
-* **player\_Angle**: Displays the angle in which the player is facing.
-* **player\_Armour**: Displays the amount of armour the player has.
-* **player\_Away**: Displays if a player is paused or not. Gives the text: true if he is paused, otherwise false. Note also check that player is spawned to know he is truly afk with player\_isspawned
-* **player\_CanAttack**: Displays the text true if the player can attack, otherwise false.
-* **player\_CanDriveby**: Displays the text true if the player can driveby attack, otherwise false.
-* **player\_Event\_Level**: Returns the event level of a player.
-* **player\_FPS**: Displays the players FPS.
-* **player\_Frozen**: Displays the text true if the player is frozen, otherwise false.
-* **player\_GetAmmoAtSlot\_x**: Displays the ammo the player has in his weapon slot x, which is any value between 0 to 8. Slot 0: Hats, unarmed, Brass, etc... Slot 1: Katana, chainsaw, hammer, etc... Slot 2: Grenades, molotov, tear gas, etc... Slot 3: Colt45, Python, etc... Slot 4: Stubby, Spaz, Shotgun, etc... Slot 5: Uzi, MP5, Ingram, etc... Slot 6: M4, Ruger, etc... Slot 7: M60, RPG, Minigun, etc... Slot 8: Laser sniper, sniper, etc...
-* **player\_GetCount**: Displays the number of players in a property (this variable is technically a server variable and appears in /servervariablelist, but it was added here to make it easier to find).
-* **player\_GetWeaponAtSlot\_x**: Same as ammo but displays the weapon ID instead.
-* **player\_Has\_PropUpgrade\_\<ID\>**: Returns the text true if the player has the property upgrade \<ID\> otherwise returns the text false.
-* **player\_Health**: Displays the health of the player who enters the pickup.
-* **player\_ID**: Displays the ID of the player in F5.
-* **player\_Immunity**: Displays the immunity ID of the player. Check /addimmunitypickup.
-* **player\_IsCrouching**: Displays the text true if a player is crouching, otherwise false. 
-* **player\_IsDrowning**: Returns the text true if the player is drowning otherwise returns the text false.
-* **player\_IsDrunk**: Displays the text true if a player is drunk, otherwise false. Note the variable can't determine if the human in control of the player is drunk.
-* **player\_IsOnFire**: Displays the text true if a player is on fire, otherwise false
-* **player\_IsOnRadar**: Displays the text true if a player is on the radar (/radaron), otherwise false
-* **player\_IsSpawned**: Displays the text true if a player is spawned, otherwise false.
-* **player\_Name**: Displays the name of the player who enters the pickup.
-* **player\_NPCBump\_Index**: Returns the NPC index you've bumped into. Returns NO\_VALUE if no NPC.
-* **player\_NPCBump\_\<Functions\>**: Example (see /servervariablelist for NPC): player\_NPCBump\_Model, player\_NPCBump\_Pos\_x, etc... Returns the NPC that the player last bumped into (touched). Returns NO\_VALUE if the player hasn't bumped any NPC.
-* **player\_NPCShot\_Index**: Returns the NPC index you've shot. Returns NO\_VALUE if no NPC.
-* **player\_NPCShot\_\<Functions\>**: Example (see /servervariablelist for objects): player\_NPCShot\_Model, player\_NPCShot\_Pos\_x, etc... Returns the NPC that the player last shot.. Returns NO\_VALUE if the player hasn't shot any NPC.
-* **player\_ObjectBump\_Index**: Returns the object index you've bumped into only works on custom propety objects. Returns NO\_VALUE if no object.
-* **player\_ObjectBump\_\<Functions\>**: Example (see /servervariablelist for objects): player\_ObjectBump\_Model, player\_ObjectBump\_Pos\_x, etc... Returns the object that the player last bumped into (touched) only works on custom propety objects. Returns NO\_VALUE if the player hasn't bumped any object.
-* **player\_ObjectShot\_Index**: Returns the object index you've shot only works on custom property objects. Returns NO\_VALUE if no object.
-* **player\_ObjectShot\_\<Functions\>**: Example (see /servervariablelist for objects): player\_ObjectShot\_Model, player\_ObjectShot\_Pos\_x, etc... Returns the object that the player last shot only works on custom propety objects. Returns NO\_VALUE if the player hasn't shot any object.
-* **player\_Ping**: Displays the ping of the player.
-* **player\_Pos\_\<x,y,z\>**: Displays the player's x coordinate, y coordinate or z coordinate. Coordinates can be viewed with /s.
-* **player\_Property\_Cash**: Displays how much property cash the player has if your property got /setpropstats on.
-* **player\_Property\_Deaths**: Displays how many property deaths the player has if your property got /setpropstats on.
-* **player\_Property\_Kills**: Displays how many property kills the player has if your property got /setpropstats on.
-* **player\_Property\_Level**: Returns the property level of a player.
-* **player\_Score**: Displays the score the player has in F5 or /score.
-* **player\_Skin**: Displays the skin of the player (/skin).
-* **player\_Speed\_\<x,y,z\>**: Displays the speed of the player in terms of x, y and z coordinate change.
-* **player\_StandingOnObject\_Index**: Returns the object index you're standing on. Returns NO\_VALUE if you're not standing on any object.
-* **player\_StandingOnObject\_\<Functions\>**: Example (see /servervariablelist for objects): player\_StandingOnObject\_Model, player\_StandingOnObject\_Pos\_x, etc.. Returns the object you're standing on. Returns NO\_VALUE if you're not standing on any object.
-* **player\_State**: Displays the state of the player. ID 0 = Doing nothing. 1 = OnFoot. 2 = Aim. 3 = Driver. 4 = Passenger. 5 = Enter vehicle. 6 = Enter Passenger. 7 = Exit vehicle. 8 = not spawned.
-* **player\_Typing**: Displays the text true if a player is typing, otherwise false.
-* **player\_Team**: Display the team id of the player. Use /teamids to see a list of teams.
-* **player\_Vehicle**: Displays the text: IN\_VEHICLE if the player is in a vehicle, ON\_FOOT if the player is not in a vehicle.
-* **player\_Vehicle\_Index**: Returns the index of vehicle the player is in. If the player is not in a property vehicle it returns NO\_VALUE.
-* **player\_Vehicle\_\<Functions\>**: Example (see /servervariablelist for vehicles): player\_Vehicle\_Model, player\_Vehicle\_Pos\_x, etc... The only difference is that this command returns values for the players vehicle that he is in and NO\_VALUE if the player is not in a vehicle.
-* **player\_WantedLevel**: Displays the wanted level of the player from 0-6.
-* **player\_Weapon**: Displays what weapon ID the player is currently using.
-* **player\_World**: Displays what world ID the player is in.
-* **player\_Name\_Colored**: Displays the name of the player who enters the pickup in his team color similar to server messages.
-* **command\_Argument\_Text**: Returns the command text of the latest thing entered in /p. If you enter /p say hello test test, the command text will be: hello test test. If you enter just /p say, the command text will be: NO\_VALUE.
-* **command\_Argument\_\<Number\>**: Returns a specific argument of the command. If you enter: /p get test. command\_argument\_0 = get. command\_argument\_1 = test. Everything else will be in this case NO\_VALUE.
-* **command\_User\_\<player variable\>**: This command allows you return variables of the latest player who typed a /p command. Recommended uses is with /p. Example: command\_user\_name\_colored returns the colored name of the command user!
-* **player\_Index**: Is the index of the player in the property starting from 0. If a player rejoins the property he will be assigned a different index. The index counting reset (start from 0 again) when all players leave the property. The variable can also display the value -1, but that should not be possible unless the player entered the property using /setworld or other administrative commands.
-* **player\_\<player ID\>\_\<player Variable N ame\>**: This command allows you to execute the same functions as above but with a different player ID than the person entering the pickup. Example: player\_0\_Name displays the name of player with ID 0!
-* **player2\_\<player Index\>\_\<player Variable Name\>**: Same as the one above but uses player\_index instead of player\_id !
-* **player@/\<player ID/Variable Name\>/\<player Variable Name\>**: This function allows you to get a variable value from a player like for example: player\_health, var\_IsHeDumb (a custom variable from /addplayervariablepickup), using his name, ID or a variable that stores the ID/name. Examples: player@var\_player/player\_health or player@var\_player/var\_test. Note: You can also do: player@var\_player/health and the script will assume you want player\_ by default!
-* **player2@/\<player Index/Variable Name\>/\<player Variable Name\>**: This function works just like the one above but it uses player\_index instead of player\_id. It also allows you to use a player's name or part of his name! 
-* **player\_random\_\<player Variable Name\>**: Allows you get values from a random player in your property. Returns NO\_VALUE if no player is found. For example: $player\_random\_name$ will display a random name of a player in your property. A good usage: /addvariablepickup var\_killer $random\_player\_name$ to save the name of a killer that is randomly selected so you can then use player@var\_killer/\<player\_variable\> to get any information about the killer.
-* **player\_cond@/\<Argument 1\>/\<Argument 2\>/\<Argument 3\>/../\<Argument n-1\>/\<Argument n\>**: The usage of this command is extremely advanced ignore it unless you want to know how to select a random player based on a certain condition. If you've used /changepickupcondition this command basically selects the name of a random player in the property in the same syntax as cond@ from /servervariablelist. The command returns NO\_VALUE if it can not find a player that meets the condition. Usage of this command is recommended with player@ or to check if there exists ONE player that meets a certain condition for example if you want to do a message saying everyone is dead. You could add the /changepickupcondition \<Pickup Index\> player\_cond@player\_isspawned/==/true == NO\_VALUE.
----
 ## Other Variables
 * **Server\_i**: This is a variable used only in /addforpickup the value is not accurate unless the variable is used only inside a variable pickup. For each repeat in /addforpickup this value increases by one (starting from \<Start Value\> and ends at \<End Value\>). If you do /addmsgpickup $server\_i$ and then put it inside a /addforpickup 50 100 \<Pickup Index\>. You will get 51 messages first message starting at 50 and the last one ending at 100.
 * **Server\_Time**: Returns a time value that increases for every second that passes.
