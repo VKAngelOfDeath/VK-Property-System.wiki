@@ -1,3 +1,4 @@
+Syntax help: Everything between and including **<** and **>** needs to be replaced with by a text/number. For example **Vehicle\_\<Vehicle Index\>\_Health** means that **\<Vehicle Index\>** should be replaced by the index number of a particular vehicle to see it's health. Example: **Vehicle\_5\_Health**
 
 ---
 
@@ -58,7 +59,7 @@
 * **player\_World**: Displays what world ID the player is in.
 * **player\_Name\_Colored**: Displays the name of the player who enters the pickup in his team color similar to server messages.
 * **player\_Index**: Is the index of the player in the property starting from 0. If a player rejoins the property he will be assigned a different index. The index counting reset (start from 0 again) when all players leave the property. The variable can also display the value -1, but that should not be possible unless the player entered the property using /setworld or other administrative commands.
-* **player\_\<player ID\>\_\<player Variable N ame\>**: This command allows you to execute the same functions as above but with a different player ID than the person entering the pickup. Example: player\_0\_Name displays the name of player with ID 0!
+* **player\_\<player ID\>\_\<player Variable Name\>**: This command allows you to execute the same functions as above but with a different player ID than the person entering the pickup. Example: player\_0\_Name displays the name of player with ID 0!
 * **player2\_\<player Index\>\_\<player Variable Name\>**: Same as the one above but uses player\_index instead of player\_id !
 * **player@/\<player ID/Variable Name\>/\<player Variable Name\>**: This function allows you to get a variable value from a player like for example: player\_health, var\_IsHeDumb (a custom variable from /addplayervariablepickup), using his name, ID or a variable that stores the ID/name. Examples: player@var\_player/player\_health or player@var\_player/var\_test. Note: You can also do: player@var\_player/health and the script will assume you want player\_ by default!
 * **player2@/\<player Index/Variable Name\>/\<player Variable Name\>**: This function works just like the one above but it uses player\_index instead of player\_id. It also allows you to use a player's name or part of his name! 
