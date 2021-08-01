@@ -57,9 +57,6 @@
 * **player\_Weapon**: Displays what weapon ID the player is currently using.
 * **player\_World**: Displays what world ID the player is in.
 * **player\_Name\_Colored**: Displays the name of the player who enters the pickup in his team color similar to server messages.
-* **command\_Argument\_Text**: Returns the command text of the latest thing entered in /p. If you enter /p say hello test test, the command text will be: hello test test. If you enter just /p say, the command text will be: NO\_VALUE.
-* **command\_Argument\_\<Number\>**: Returns a specific argument of the command. If you enter: /p get test. command\_argument\_0 = get. command\_argument\_1 = test. Everything else will be in this case NO\_VALUE.
-* **command\_User\_\<player variable\>**: This command allows you return variables of the latest player who typed a /p command. Recommended uses is with /p. Example: command\_user\_name\_colored returns the colored name of the command user!
 * **player\_Index**: Is the index of the player in the property starting from 0. If a player rejoins the property he will be assigned a different index. The index counting reset (start from 0 again) when all players leave the property. The variable can also display the value -1, but that should not be possible unless the player entered the property using /setworld or other administrative commands.
 * **player\_\<player ID\>\_\<player Variable N ame\>**: This command allows you to execute the same functions as above but with a different player ID than the person entering the pickup. Example: player\_0\_Name displays the name of player with ID 0!
 * **player2\_\<player Index\>\_\<player Variable Name\>**: Same as the one above but uses player\_index instead of player\_id !
@@ -70,6 +67,13 @@
 
 ---
 
+## Command Variables
+
+* **command\_Argument\_Text**: Returns the command text of the latest thing entered in /p. If you enter /p say hello test test, the command text will be: hello test test. If you enter just /p say, the command text will be: NO\_VALUE.
+* **command\_Argument\_\<Number\>**: Returns a specific argument of the command. If you enter: /p get test. command\_argument\_0 = get. command\_argument\_1 = test. Everything else will be in this case NO\_VALUE.
+* **command\_User\_\<player variable\>**: This command allows you return variables of the latest player who typed a /p command. Recommended uses is with /p. Example: command\_user\_name\_colored returns the colored name of the command user!
+
+---
 ## Vehicle Variables
 
 * **Vehicle\_GetCount**: Displays the number of Vehicles inside your property.
