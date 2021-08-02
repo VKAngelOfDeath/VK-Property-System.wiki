@@ -14,7 +14,8 @@
 
 # Pickup
 
-## Pickup Commands
+## General
+### Pickup Commands
 * **/genpickupcmds**
 * **/pickupsettings**
 * **/messagepickups**
