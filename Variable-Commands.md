@@ -2,7 +2,7 @@
 ---
 
 ## Pickup Commands
-* **/genpickupcmds
+* **/genpickupcmds**
 * **/pickupsettings**
 * **/messagepickups**
 * **/objectpickups**
