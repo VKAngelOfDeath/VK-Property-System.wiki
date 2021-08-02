@@ -12,8 +12,7 @@
   * [Player Pickup Commands](#player-pickup-commands)
   * [Property Pickup Commands](#property-pickup-commands)
 
-# Create Pickup Commands
----
+# Pickup
 
 ## Pickup Commands
 * **/genpickupcmds**
@@ -31,8 +30,8 @@
 * **/variablepickups**
 * **/addpickupcmds**
 
+# Create Pickup Commands
 ---
-
 ## Label Pickup Commands
 * **/addlabelpickup**
 * **/addlabelalphapickup**
