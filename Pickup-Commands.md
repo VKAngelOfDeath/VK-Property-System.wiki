@@ -1,18 +1,20 @@
-- [Pickup](#pickup)
-  * [General](#general)
-    + [Pickup Commands](#pickup-commands)
+- [Command List](#command-list)
+- [General Commands](#general-commands)
+- [Pickup Setting commands](#pickup-setting-commands)
 - [Create Pickup Commands](#create-pickup-commands)
-  * [Label Pickup Commands](#label-pickup-commands)
-  * [Object Pickup Commands](#object-pickup-commands)
-  * [Pickup Commands](#pickup-commands-1)
-  * [NPC Pickup Commands](#npc-pickup-commands)
   * [Message/Conversation Pickup Commands](#message-conversation-pickup-commands)
-  * [Vehicle Pickup Commands](#vehicle-pickup-commands)
-  * [Variable Pickup Commands](#variable-pickup-commands)
-  * [Trigger Pickup Commands](#trigger-pickup-commands)
-  * [Stats/Upgrade Pickup Commands](#stats-upgrade-pickup-commands)
+  * [Object Pickup Commands](#object-pickup-commands)
   * [Player Pickup Commands](#player-pickup-commands)
+  * [Stats/Upgrade Pickup Commands](#stats-upgrade-pickup-commands)
   * [Property Pickup Commands](#property-pickup-commands)
+  * [Pickup Commands](#pickup-commands)
+  * [NPC Pickup Commands](#npc-pickup-commands)
+  * [Trigger Pickup Commands](#trigger-pickup-commands)
+  * [Vehicle Pickup Commands](#vehicle-pickup-commands)
+  * [Label Pickup Commands](#label-pickup-commands)
+  * [Variable Pickup Commands](#variable-pickup-commands)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
 ---
