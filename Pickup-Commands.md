@@ -36,7 +36,7 @@
 ---
 # General Commands
 ---
-* **findpickups**
+* **/findpickups**
 * **/removepickup**
 * **/editpickup**
 * **/gotopickup**
