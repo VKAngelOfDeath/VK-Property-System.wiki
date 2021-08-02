@@ -173,7 +173,7 @@
 * **/addcountdownpickup**
 * **/addmarkerpickup**
 * **/addplayermarkerpickup**
-* **/ addremovemarkerpickup**
+* **/addremovemarkerpickup**
 * **/addremoveplayermarkerpickup**
 * **/addlockproppickup**
 * **/addunlockproppickup**
@@ -227,7 +227,6 @@
 * **/addautotriggerpickup**
 * **/autotriggerlist**
 * **/addautotriggerpickup2**
-* **/player**
 ---	
 
 ## Vehicle Pickup Commands
