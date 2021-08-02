@@ -17,10 +17,8 @@
 
 ---
 
-# Pickup
 
-## General
-### Pickup Commands
+# Command List
 * **/genpickupcmds**
 * **/pickupsettings**
 * **/messagepickups**
@@ -37,10 +35,6 @@
 * **/addpickupcmds**
 
 # Create Pickup Commands
----
-## Label Pickup Commands
-* **/addlabelpickup**
-* **/addlabelalphapickup**
 
 ---
 
@@ -57,6 +51,10 @@
 * **/addobjectmovepickup**
 * **/addobjectmove2pickup**
 
+---
+## Label Pickup Commands
+* **/addlabelpickup**
+* **/addlabelalphapickup**
 
 ---
 
