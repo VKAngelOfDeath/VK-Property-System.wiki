@@ -1,5 +1,7 @@
+- [Pickup](#pickup)
+  * [General](#general)
+    + [Pickup Commands](#pickup-commands)
 - [Create Pickup Commands](#create-pickup-commands)
-  * [Pickup Commands](#pickup-commands)
   * [Label Pickup Commands](#label-pickup-commands)
   * [Object Pickup Commands](#object-pickup-commands)
   * [Pickup Commands](#pickup-commands-1)
@@ -11,6 +13,8 @@
   * [Stats/Upgrade Pickup Commands](#stats-upgrade-pickup-commands)
   * [Player Pickup Commands](#player-pickup-commands)
   * [Property Pickup Commands](#property-pickup-commands)
+
+
 
 # Pickup
 
