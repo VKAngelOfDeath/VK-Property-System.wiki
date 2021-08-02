@@ -1,9 +1,18 @@
-##### Table of Contents  
-[Headers](#headers)  
-[Emphasis](#emphasis)  
-...snip...    
-<a name="headers"/>
-## Headers
+- [Create Pickup Commands](#create-pickup-commands)
+  * [Pickup Commands](#pickup-commands)
+  * [Label Pickup Commands](#label-pickup-commands)
+  * [Object Pickup Commands](#object-pickup-commands)
+  * [Pickup Commands](#pickup-commands-1)
+  * [NPC Pickup Commands](#npc-pickup-commands)
+  * [Message/Conversation Pickup Commands](#message-conversation-pickup-commands)
+  * [Vehicle Pickup Commands](#vehicle-pickup-commands)
+  * [Variable Pickup Commands](#variable-pickup-commands)
+  * [Trigger Pickup Commands](#trigger-pickup-commands)
+  * [Stats/Upgrade Pickup Commands](#stats-upgrade-pickup-commands)
+  * [Player Pickup Commands](#player-pickup-commands)
+  * [Property Pickup Commands](#property-pickup-commands)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 # Create Pickup Commands
 ---
