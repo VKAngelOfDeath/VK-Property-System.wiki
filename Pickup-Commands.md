@@ -18,6 +18,7 @@
 ---
 
 # Command List
+---
 * **/genpickupcmds**
 * **/pickupsettings**
 * **/messagepickups**
@@ -32,6 +33,24 @@
 * **/labelpickups**
 * **/variablepickups**
 * **/addpickupcmds**
+---
+# General Commands
+---
+* **findpickups**
+* **/removepickup**
+* **/editpickup**
+* **/gotopickup**
+* **/copypickup**
+* **/removeallpickup**
+* **/lockpickup**
+* **/unlockpickup**
+* **/lockpickuprange**
+* **/unlockpickuprange**
+* **/usepickup**
+* **/autotriggerpickup**
+* **/autotriggerlist**
+* **/gotoc**
+
 ---
 # Pickup Setting commands
 * **changepickupalpha**
@@ -58,9 +77,7 @@
 ---
 
 # Create Pickup Commands
-
 ---
-
 ## Message/Conversation Pickup Commands
 * **/addmsgpickup**
 * **/addmsgpickup2**
