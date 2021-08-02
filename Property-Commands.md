@@ -12,8 +12,6 @@
   * [Player Pickup Commands](#player-pickup-commands)
   * [Property Pickup Commands](#property-pickup-commands)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
-
 # Create Pickup Commands
 ---
 
