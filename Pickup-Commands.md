@@ -17,7 +17,6 @@
 
 ---
 
-
 # Command List
 * **/genpickupcmds**
 * **/pickupsettings**
@@ -33,6 +32,30 @@
 * **/labelpickups**
 * **/variablepickups**
 * **/addpickupcmds**
+---
+# Pickup Setting commands
+* **changepickupalpha**
+* **/changepickupmodel**
+* **/changepickuppos**
+* **/changepickuppos2-3**
+* **/changepickuplevel**
+* **/changepickupfake**
+* **/changepickupcooldown**
+* **/changepickupvariable**
+* **/resetpickupcondition**
+* **/changepickupdelay**
+* **/changepickupcount**
+* **/changepickupcash**
+* **/changepickupupgrade**
+* **/changepickuplimit**
+* **/changepickupcommand**
+* **/mypropcommands**
+* **/changepickupkey**
+* **/mypropkeys**
+* **/changepickupvehicle**
+* **/changepickupstate**
+
+---
 
 # Create Pickup Commands
 
