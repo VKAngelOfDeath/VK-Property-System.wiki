@@ -27,7 +27,7 @@
 
 ---
 # General Property Commands 
----
+
 
 ---
 # General Property Commands 
@@ -46,7 +46,7 @@
 ---
 
 ## Pickup Command List
----
+
 * **/genpickupcmds**
 * **/pickupsettings**
 * **/messagepickups**
@@ -63,7 +63,7 @@
 * **/addpickupcmds**
 ---
 ## General Pickup Commands
----
+
 * **/findpickups**
 * **/removepickup**
 * **/editpickup**
@@ -105,7 +105,6 @@
 ---
 
 ## Create Pickup Commands
----
 ### Message Pickups
 * **/addmsgpickup**
 * **/addmsgpickup2**
