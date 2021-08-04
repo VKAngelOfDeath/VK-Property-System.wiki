@@ -21,6 +21,9 @@ Displaying the variable using a [Message Pickup](Property-Commands#message-picku
 ---
 
 ## Condition Examples
+
+Adding Condition using [/changepickupcondition](/changepickupcondition).
+
 Condition that a player has to be shooting to use the pickup index. 
 
 `/changepickupcondition <Pickup Index> player_action == 12 or player_action == 16 or player_action == 17`
