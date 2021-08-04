@@ -25,12 +25,14 @@ Link for weapon IDs: http://wiki.thijn.ovh/index.php?title=Weapons
 
 ---
 ## Display
-[Message Pickups](Property-Commands#message-pickups)
+Displaying the variable using a [Message Pickup](Property-Commands#message-pickups).
+
+`/addmsgpickup Your Shotgun ammo is ID: $player_GetAmmoAtSlot_4$`
 
 ---
 ## Condition Examples
-Condition that a player 
+Condition using [/changepickupcondition](/changepickupcondition) that a player must have a colt, python, etc... with more than 0 ammo. 
 
-`/changepickupcondition <Pickup Index> player_GetAmmoAtSlot_3 == 17`
+`/changepickupcondition <Pickup Index> player_GetAmmoAtSlot_3 >= 0`
 
 ---
