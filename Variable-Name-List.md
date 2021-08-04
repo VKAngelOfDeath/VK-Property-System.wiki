@@ -30,7 +30,7 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **[player\_GetAmmoAtSlot\_\<0-8\>](player_GetAmmoAtSlot)**: Displays the ammo the player has in his weapon slot 0 to 8. 
 * **player\_GetCount**: Displays the number of players in the property. 
 * **[player\_GetWeaponAtSlot\_\<0-8\>](player_GetWeaponAtSlot)**: Same as ammo equivalent but displays the weapon ID instead.
-* **player\_Has\_PropUpgrade\_\<ID\>**: Returns the text true if the player has the property upgrade \<ID\> otherwise returns the text false.
+* **[player\_Has\_PropUpgrade\_\<ID\>](player_Has_PropUpgrade]**: Returns the text true if the player has the property upgrade \<ID\> otherwise returns the text false.
 * **player\_Health**: Displays the health of the player who enters the pickup.
 * **player\_ID**: Displays the ID of the player in F5.
 * **player\_Immunity**: Displays the immunity ID of the player. Check /addimmunitypickup.
