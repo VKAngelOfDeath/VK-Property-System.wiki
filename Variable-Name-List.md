@@ -15,7 +15,7 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 ---
 
 ## Player Variables
-* **player\_Action**: Displays the action ID of the player. Some IDs of interest: 12, 16 and 17 are for when aiming. 42 & 43 are for when a player gets knocked down.
+* **[player\_Action](player_action)**: Displays the action ID of the player. Some IDs of interest: 12, 16 and 17 are for when aiming. 42 & 43 are for when a player gets knocked down.
 * **player\_Admin\_Level**: Returns the admin level of a player.
 * **player\_Alpha**: Displays the alpha/invisibility of the player. 255 is fully visible.
 * **player\_Ammo**: Displays how much ammo a player has in the weapon he is holding.
