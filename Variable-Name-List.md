@@ -1,4 +1,5 @@
-**Syntax help**: Everything between and including **\<** and **\>** needs to be replaced with by a text/number. For example **Vehicle\_\<Vehicle Index\>\_Health** means that **\<Vehicle Index\>** should be replaced by the index number of a particular vehicle to see its health. Example: **Vehicle\_5\_Health**
+## Syntax help
+Everything between and including **\<** and **\>** needs to be replaced with by a text/number. For example **Vehicle\_\<Vehicle Index\>\_Health** means that **\<Vehicle Index\>** should be replaced by the index number of a particular vehicle to see its health. Example: **Vehicle\_5\_Health**
 
 ---
 
