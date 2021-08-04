@@ -1,4 +1,7 @@
 * [Variable Name List](Variable-Name-List)
+## Syntax
+---
+`**player_GetAmmoAtSlot_\<0-8\>**`
 ---
 ## Description
 Displays the ammo the player has in his weapon slot depending on the value 0 to 8 you put into **\<0-8\>** of **player_GetAmmoAtSlot_\<0-8\>**
@@ -15,10 +18,14 @@ Displays the ammo the player has in his weapon slot depending on the value 0 to 
 | 7    | M60, RPG, Minigun, etc...           |
 | 8    | Laser sniper, sniper, etc...        |
 
-http://wiki.thijn.ovh/index.php?title=Weapons
+Link for weapon IDs: http://wiki.thijn.ovh/index.php?title=Weapons
 
 ---
-## Conditions
+## Display
+[Message Pickups](Property-Commands#message-pickups)
+
+---
+## Condition Examples
 Condition that a player 
 
-`/changepickupcondition <Pickup Index> `
+`/changepickupcondition <Pickup Index> player_GetAmmoAtSlot_3 == 17`
