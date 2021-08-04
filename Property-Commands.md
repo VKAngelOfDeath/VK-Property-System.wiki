@@ -104,6 +104,7 @@
 ---
 
 ## Create Pickup Commands
+---
 ### Message Pickups
 * **/addmsgpickup**
 * **/addmsgpickup2**
