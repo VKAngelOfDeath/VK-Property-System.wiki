@@ -26,14 +26,94 @@
 
 
 ---
-# General Property Commands 
+# Property Command List
 
+* **/genpropcmds**
+* **/settings**
+* **/vehcmds**
+* **/playercmds**
+* **/objectcmds**
+* **/pickupcmds**
+* **/npccmds**
+* **/messagecmds**
+* **/labelcmds**
+* **/upgradecmds**
+* **/varcmds**
 
 ---
 # General Property Commands 
+
+* **myprops**
+* **/propertylist**
+* **/propinfo**
+* **/proploc**
+* **/dm**
+* **/map**
+* **/exitprop**
+* **/buyprop**
+* **/buycustomprop**
+* **/sellprop**
+* **/propedit**
+* **/saveprop**
+* **/lockprop**
+* **/lockprop2**
+* **/unlockprop**
+* **/addpropmember**
+* **/changepropsettings**
+* **/delpropmember**
+* **/propkick**
+* **/propkickall**
+* **/propban**
+* **/propunban**
+* **/propbans**
+* **/propdoor**
+* **/mapicons**
+* **/teamcolors**
+* **/teamids**
+* **/propertyhelp (might be outdated)**
+* **/disableinsert**
+* **/prophelpdisable**
 
 ---
 # Property Setting Commands 
+
+* **mypropsettings**
+* **/setproploc**
+* **/setpropname**
+* **/setpropstats**
+* **/setpropstatssave**
+* **/setpropcashreward**
+* **/setpropweps**
+* **/setproptele**
+* **/setpropcarscmd**
+* **/setpropteam**
+* **/setpropattack**
+* **/setpropfpv**
+* **/setpropdriveby**
+* **/setpropheal**
+* **/setpropskin**
+* **/setpropradar**
+* **/setpropdistance**
+* **/setpropbuddy**
+* **/setprophp**
+* **/setpropmaxplayers**
+* **/setproparmour**
+* **/setpropimmunity**
+* **/setpropteamup**
+* **/setpropzlimit**
+* **/setpropspawnpickup**
+* **/setpropjoinpickup**
+* **/setpropleavepickup**
+* **/setpropkillpickup**
+* **/setpropdeathpickup**
+* **/setpropchat**
+* **/setpropchatdistance**
+* **/setpropdeathmessage**
+* **/setproppm**
+* **/setpropcommand**
+* **/setpropcountdown**
+* **/propspectatedisable (setpropspec)**
+
 ---
 # Vehicle Commands
 ---
