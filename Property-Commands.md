@@ -141,7 +141,7 @@
 * **/propvehlight**
 * **/propvehalarm**
 * **/vehsettings**
-* **/vehpickups
+* **/vehpickups**
 
 ---
 
