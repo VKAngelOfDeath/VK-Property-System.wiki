@@ -43,7 +43,7 @@
 ---
 # General Property Commands 
 
-* **myprops**
+* **/myprops**
 * **/propertylist**
 * **/propinfo**
 * **/proploc**
@@ -77,7 +77,7 @@
 ---
 # Property Setting Commands 
 
-* **mypropsettings**
+* **/mypropsettings**
 * **/setproploc**
 * **/setpropname**
 * **/setpropstats**
