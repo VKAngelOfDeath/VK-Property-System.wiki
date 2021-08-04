@@ -117,7 +117,7 @@
 * **/adddeathmessagepickup**
 * **/addpmpickup**
 
----
+
 
 ### Object Pickups
 * **/addobjectanimpickup**
@@ -132,7 +132,7 @@
 * **/addobjectmovepickup**
 * **/addobjectmove2pickup**
 
----
+
 
 ### Player Pickups
 * **/addcheckpointpickup**
@@ -175,7 +175,7 @@
 * **/addunfreezeallpickup**
 * **/addpasswordpickup**
 * **/pickuppass**
----	
+
 
 ### Stats and Upgrade Pickups
 * **/addclearstatspickup**
@@ -190,7 +190,7 @@
 * **/addcashallpickup**
 * **/adddivideupgradepickup**
 
----
+
 
 ### Property Pickups
 * **/addfirepickup**
@@ -204,7 +204,6 @@
 * **/addlockproppickup**
 * **/addunlockproppickup**
 
----
 
 ### Pickup Pickups
 * **/addmovepickup**
@@ -228,7 +227,6 @@
 * **/addchangecommandpickup**
 * **/addchangecooldownpickup**
 
----
 
 ### NPC Pickups
 * **/addnpcanimpickup**
@@ -243,7 +241,7 @@
 * **/addnpcnamepickup**
 * **/addnpckillpickup**
 * **/addnpcattackpickup**
----
+
 
 ### Trigger Pickups
 * **/addtriggerpickup**
@@ -253,7 +251,7 @@
 * **/addautotriggerpickup**
 * **/autotriggerlist**
 * **/addautotriggerpickup2**
----	
+	
 
 ### Vehicle Pickups
 * **/addfixpickup**
@@ -270,13 +268,10 @@
 * **/addvehflippickup**
 * **/addvehflattyrepickup**
 
----
 
 ### Label Pickups
 * **/addlabelpickup**
 * **/addlabelalphapickup**
-
----
 
 ### Variable Pickups
 * **/addvarpickup**
