@@ -1,6 +1,6 @@
 * [Variable Name List](Variable-Name-List)
 ## Syntax
-`**player_GetAmmoAtSlot_\<0-8\>**`
+`player_GetAmmoAtSlot_<0-8>`
 ---
 ## Description
 Displays the ammo the player has in his weapon slot depending on the value 0 to 8 you put into **\<0-8\>** of **player_GetAmmoAtSlot_\<0-8\>**
