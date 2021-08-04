@@ -10,4 +10,4 @@ Condition that a player has to be shooting to use the pickup index.
 
 Condition that a player has to not be knocked down when using the pickup index.
 
- `/changepickupcondition <Pickup Index> player_action != 42 and player_action != 43`
+`/changepickupcondition <Pickup Index> player_action != 42 and player_action != 43`
