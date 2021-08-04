@@ -30,3 +30,5 @@ Link for weapon IDs: http://wiki.thijn.ovh/index.php?title=Weapons
 Condition that a player 
 
 `/changepickupcondition <Pickup Index> player_GetAmmoAtSlot_3 == 17`
+
+---
