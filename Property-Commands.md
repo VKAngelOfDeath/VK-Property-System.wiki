@@ -543,7 +543,7 @@
 ---
 # Upgrade Commands
 
-* **myupgrades**
+* **/myupgrades**
 * **/propupgradehelp**
 * **/setpropstats**
 * **/setpropstatssave**
