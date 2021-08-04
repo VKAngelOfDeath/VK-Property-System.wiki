@@ -14,7 +14,6 @@ Displays the action ID of the player. Some IDs of interest: 12, 16 and 17 are fo
 ---
 
 ## Display
----
 Displaying the variable using a [Message Pickup](Property-Commands#message-pickups).
 
 `/addmsgpickup action ID: $player_action$`
