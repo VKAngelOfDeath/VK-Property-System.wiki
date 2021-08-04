@@ -14,6 +14,17 @@
     + [Vehicle Pickups](#vehicle-pickups)
     + [Label Pickups](#label-pickups)
     + [Variable Pickups](#variable-pickups)
+
+
+
+---
+# settings 
+---
+# vehcmds
+---
+# playercmds
+---
+# objectcmds
 ---
 # Pickup Commands
 ---
@@ -279,5 +290,13 @@
 * **/addcamerapickup4**
 * **/vehiclepickups**
 * **/triggerpickups**
-
-
+---
+# npccmds
+---
+# messagecmds
+---
+# labelcmds
+---
+# upgradecmds
+---
+# varcmds
