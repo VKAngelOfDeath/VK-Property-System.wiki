@@ -28,7 +28,7 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **player\_FPS**: Displays the players FPS.
 * **player\_Frozen**: Displays the text true if the player is frozen, otherwise false.
 * **[player\_GetAmmoAtSlot\_\<0-8\>](player_GetAmmoAtSlot)**: Displays the ammo the player has in his weapon slot 0 to 8. 
-* **player\_GetCount**: Displays the number of players in a property (this variable is technically a server variable and appears in /servervariablelist, but it was added here to make it easier to find).
+* **player\_GetCount**: Displays the number of players in the property. 
 * **[player\_GetWeaponAtSlot\_\<0-8\>](player_GetWeaponAtSlot)**: Same as ammo equivalent but displays the weapon ID instead.
 * **player\_Has\_PropUpgrade\_\<ID\>**: Returns the text true if the player has the property upgrade \<ID\> otherwise returns the text false.
 * **player\_Health**: Displays the health of the player who enters the pickup.
