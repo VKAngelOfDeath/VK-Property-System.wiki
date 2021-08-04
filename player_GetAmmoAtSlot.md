@@ -1,7 +1,6 @@
 * [Variable Name List](Variable-Name-List)
 ---
 ## Syntax
-condition that a player
 
 `player_GetAmmoAtSlot_<0-8>`
 
