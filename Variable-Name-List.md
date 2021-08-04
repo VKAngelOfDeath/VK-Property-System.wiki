@@ -1,3 +1,14 @@
+
+- [Syntax help](#syntax-help)
+- [Player Variables](#player-variables)
+- [Command Variables](#command-variables)
+- [Vehicle Variables](#vehicle-variables)
+- [Object Variables](#object-variables)
+- [NPC Variables](#npc-variables)
+- [Pickup Variables](#pickup-variables)
+- [Other Variables](#other-variables)
+
+
 ## Syntax help
 Everything between and including **\<** and **\>** needs to be replaced with by a text/number. For example **Vehicle\_\<Vehicle Index\>\_Health** means that **\<Vehicle Index\>** should be replaced by the index number of a particular vehicle to see its health. Example: **Vehicle\_5\_Health**
 
