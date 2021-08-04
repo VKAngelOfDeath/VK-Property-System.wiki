@@ -268,11 +268,11 @@
 * **/addvehflippickup**
 * **/addvehflattyrepickup**
 
-
+---
 ### Label Pickups
 * **/addlabelpickup**
 * **/addlabelalphapickup**
-
+---
 ### Variable Pickups
 * **/addvarpickup**
 * **/addplayervarpickup**
