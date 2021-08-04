@@ -31,7 +31,7 @@ Displaying the variable using a [Message Pickup](Property-Commands#message-picku
 
 ---
 ## Condition Examples
-Condition using [/changepickupcondition](/changepickupcondition) that a player must have a colt, python, etc... with more than 0 ammo. 
+Condition using [/changepickupcondition](changepickupcondition) that a player must have a colt, python, etc... with more than 0 ammo. 
 
 `/changepickupcondition <Pickup Index> player_GetAmmoAtSlot_3 >= 0`
 
