@@ -16,7 +16,7 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 
 ## Player Variables
 * **[player\_Action](player_action)**: Displays the action ID of the player. Some IDs of interest: 12, 16 and 17 are for when aiming. 42 & 43 are for when a player gets knocked down.
-* **[player\_Admin\_Level](player_admin_level)**: Returns the admin level of a player.
+* **[player\_Admin\_Level](player_admin_level)**: Returns the admin level of a player. 1-2 = Not an admin. 3-10: Admin.  
 * **player\_Alpha**: Displays the alpha/invisibility of the player. 255 is fully visible.
 * **player\_Ammo**: Displays how much ammo a player has in the weapon he is holding.
 * **player\_Angle**: Displays the angle in which the player is facing.
@@ -24,7 +24,7 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **player\_Away**: Displays if a player is paused or not. Gives the text: true if he is paused, otherwise false. Note also check that player is spawned to know he is truly afk with player\_isspawned
 * **player\_CanAttack**: Displays the text true if the player can attack, otherwise false.
 * **player\_CanDriveby**: Displays the text true if the player can driveby attack, otherwise false.
-* **player\_Event\_Level**: Returns the event level of a player.
+* **player\_Event\_Level**: Returns the event level of a player. Event staff levels start from level 1. 
 * **player\_FPS**: Displays the players FPS.
 * **player\_Frozen**: Displays the text true if the player is frozen, otherwise false.
 * **player\_GetAmmoAtSlot\_x**: Displays the ammo the player has in his weapon slot x, which is any value between 0 to 8. Slot 0: Hats, unarmed, Brass, etc... Slot 1: Katana, chainsaw, hammer, etc... Slot 2: Grenades, molotov, tear gas, etc... Slot 3: Colt45, Python, etc... Slot 4: Stubby, Spaz, Shotgun, etc... Slot 5: Uzi, MP5, Ingram, etc... Slot 6: M4, Ruger, etc... Slot 7: M60, RPG, Minigun, etc... Slot 8: Laser sniper, sniper, etc...
