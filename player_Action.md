@@ -5,7 +5,9 @@ Displays the action ID of the player. Some IDs of interest: 12, 16 and 17 are fo
 ---
 ## Conditions
 Condition that a player has to be shooting to use the pickup index. 
+
 `/changepickupcondition <Pickup ID> player_action == 12 or player_action == 16 or player_action == 17`
 
 Condition that a player has to not be knocked down when using the pickup index.
-`/changepickupcondition <Pickup Index> player_action != 42 and player_action != 43`
+
+ `/changepickupcondition <Pickup Index> player_action != 42 and player_action != 43`
