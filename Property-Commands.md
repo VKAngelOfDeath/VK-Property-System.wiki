@@ -130,14 +130,52 @@
 
 ## General Vehicle Commands
 
+* **/buypropveh**
+* **/gotovehicle**
+* **/getpropcar**
+* **/sharepropcar**
+* **/propvehkick**
+* **/lockpropcar**
+* **/unlockpropcar**
+* **/flippropcar**
+* **/propvehlight**
+* **/propvehalarm**
+* **/vehsettings**
+* **/vehpickups
+
 ---
 
 ## Vehicle Setting Commands
 
-
+* **/setpropvehpos**
+* **/setpropvehmodel**
+* **/setpropvehcolor**
+* **/setpropvehimmunity**
+* **/setpropvehghost**
+* **/setpropvehupgrade**
+* **/setpropvehhandling**
 
 ---
 # Player Commands
+
+* **/propplayers**
+* **/givepropattack**
+* **/setpropfreeze**
+* **/setpropfreezeall**
+* **/setpropunfreeze**
+* **/setpropunfreezeall**
+* **/resetpropstats**
+* **/givepropupgrade (addplayerupgrade)**
+* **/setupgradeall**
+* **/setrandomupgradeall (divideupgrades)**
+* **/removeupgradeall**
+* **/removeplayerupgrade**
+* **/setpropcash**
+* **/givepropcash**
+* **/setpropcashall**
+* **/givepropcashall**
+* **/playerpickups**
+
 ---
 # Object Commands
 
@@ -145,9 +183,35 @@
 
 ## General Object Commands
 
+* **/findobjects**
+* **/infmodelsearch**
+* **/opm (object print mode)**
+* **/osm (object select mode)**
+* **/propedit**
+* **/addobject**
+* **/addobject2**
+* **/objectselect**
+* **/gotoobject**
+* **/editingkeys**
+* **/deleteallpropobjects**
+* **/objectsettings**
+* **/objectpickups**
+
 ---
 
 ## Object Setting Commands
+
+* **/sense**
+* **/arrows**
+* **/wasd**
+* **/setobjecttype**
+* **/setobjectpickup**
+* **/changeobjectalpha**
+* **/changeobjectpos**
+* **/changeobjectpos2-3**
+* **/changeobjectrotation**
+* **/changeobjectrotation2-3**
+
 ---
 
 # Pickup Commands
@@ -415,15 +479,97 @@
 ---
 ## General NPC Commands
 
+* **/addpropnpc**
+* **/gotonpc**
+* **/npcdistance**
+* **/addnpccheckpoint**
+* **/removenpccheckpoint**
+* **/removepropnpc**
+* **/removeallpropnpc**
+* **/npcsettings**
+* **/npcpickups**
+
+
 ---
 
 ## NPC Setting Commands
 
+* **/setnpcteam**
+* **/setnpcmodel**
+* **/setnpcpos**
+* **/setnpcname**
+* **/setnpcrespawntime**
+* **/setnpchealth**
+* **/setnpcdamage**
+* **/setnpccash**
+* **/setnpcupgrade**
+* **/setnpcdetectdistance**
+* **/setnpcattackdistance**
+* **/setnpcrundistance**
+* **/setnpcmaxzview**
+* **/setnpcminzview**
+* **/setnpcdeathmessage**
+* **/setnpccantmove**
+* **/setnpcfullvision**
+* **/setnpcattacksetting**
+* **/setnpcattacktype**
+* **/setnpccheckpointtype**
+* **/setnpcspeed**
+* **/setnpctype**
+* **/setnpcpickup**
+
 ---
 # Message Commands
+
+* **/convguide**
+* **/addconv**
+* **/removeconv**
+* **/convinfo**
+* **/setconvdialogue**
+* **/setconvtime**
+* **/setconvpickup**
+* **/messagepickups**
+
+
 ---
 # Label Commands
+
+* **/addlabel**
+* **/editlabel**
+* **/findlabel**
+* **/removelabel**
+* **/labelpickups**
+
 ---
 # Upgrade Commands
+
+* **myupgrades**
+* **/propupgradehelp**
+* **/setpropstats**
+* **/setpropstatssave**
+* **/allpropupgrades**
+* **/propupgrades**
+* **/addupgrade**
+* **/removeupgrade**
+* **/changepickupupgrade**
+* **/setnpcupgrade**
+* **/setpropvehupgrade**
+* **/upgradepickups**
+* **/statspickups**
+
 ---
+
 # Variable Commands
+
+* **/debugmode**
+* **/varlist**
+* **/servervarlist**
+* **/playervarlist**
+* **/mypropvariables**
+* **/mypropplayervariables**
+* **/mypropconditions**
+* **/changepickupcondition**
+* **/andorlist**
+* **/conditionlist**
+* **/variablepickups**
+
