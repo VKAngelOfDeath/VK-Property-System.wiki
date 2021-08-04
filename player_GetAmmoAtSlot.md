@@ -1,6 +1,5 @@
 * [Variable Name List](Variable-Name-List)
 ## Syntax
----
 `**player_GetAmmoAtSlot_\<0-8\>**`
 ---
 ## Description
