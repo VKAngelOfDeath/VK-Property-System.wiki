@@ -1,23 +1,22 @@
-- [Command List](#command-list)
-- [General Commands](#general-commands)
+- [Pickup Command List](#pickup-command-list)
+- [General Pickup Commands](#general-pickup-commands)
 - [Pickup Setting commands](#pickup-setting-commands)
 - [Create Pickup Commands](#create-pickup-commands)
-  * [Message/Conversation Pickup Commands](#message-conversation-pickup-commands)
-  * [Object Pickup Commands](#object-pickup-commands)
-  * [Player Pickup Commands](#player-pickup-commands)
-  * [Stats/Upgrade Pickup Commands](#stats-upgrade-pickup-commands)
-  * [Property Pickup Commands](#property-pickup-commands)
-  * [Pickup Commands](#pickup-commands)
-  * [NPC Pickup Commands](#npc-pickup-commands)
-  * [Trigger Pickup Commands](#trigger-pickup-commands)
-  * [Vehicle Pickup Commands](#vehicle-pickup-commands)
-  * [Label Pickup Commands](#label-pickup-commands)
-  * [Variable Pickup Commands](#variable-pickup-commands)
-
+  * [Message Pickups](#message-pickups)
+  * [Object Pickups](#object-pickups)
+  * [Player Pickups](#player-pickups)
+  * [Stats and Upgrade Pickups](#stats-and-upgrade-pickups)
+  * [Property Pickups](#property-pickups)
+  * [Pickup Pickups](#pickup-pickups)
+  * [NPC Pickups](#npc-pickups)
+  * [Trigger Pickups](#trigger-pickups)
+  * [Vehicle Pickups](#vehicle-pickups)
+  * [Label Pickups](#label-pickups)
+  * [Variable Pickups](#variable-pickups)
 
 ---
 
-# Command List
+# Pickup Command List
 ---
 * **/genpickupcmds**
 * **/pickupsettings**
@@ -34,7 +33,7 @@
 * **/variablepickups**
 * **/addpickupcmds**
 ---
-# General Commands
+# General Pickup Commands
 ---
 * **/findpickups**
 * **/removepickup**
