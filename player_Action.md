@@ -2,16 +2,16 @@
 ---
 
 ## Syntax
----
+
 `$player_Action$`
 
-
+---
 
 ## Description
----
+
 Displays the action ID of the player. Some IDs of interest: 12, 16 and 17 are for when aiming. 42 & 43 are for when a player gets knocked down.
 
-
+---
 
 ## Display
 ---
@@ -19,9 +19,9 @@ Displaying the variable using a [Message Pickup](Property-Commands#message-picku
 
 `/addmsgpickup action ID: $player_action$`
 
+---
 
 ## Condition Examples
----
 Condition that a player has to be shooting to use the pickup index. 
 
 `/changepickupcondition <Pickup Index> player_action == 12 or player_action == 16 or player_action == 17`
