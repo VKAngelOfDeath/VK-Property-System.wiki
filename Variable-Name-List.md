@@ -73,8 +73,8 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **player\_Index**: Is the index of the player in the property starting from 0. If a player rejoins the property he will be assigned a different index. The index counting reset (start from 0 again) when all players leave the property. The variable can also display the value -1, but that should not be possible unless the player entered the property using /setworld or other administrative commands.
 * **player\_\<player ID\>\_\<player Variable Name\>**: This command allows you to execute the same functions as above but with a different player ID than the person entering the pickup. Example: player\_0\_Name displays the name of player with ID 0!
 * **player2\_\<player Index\>\_\<player Variable Name\>**: Same as the one above but uses player\_index instead of player\_id !
-* **player@/\<player ID/Variable Name\>/\<player Variable Name\>**: This function allows you to get a variable value from a player like for example: player\_health, var\_IsHeDumb (a custom variable from /addplayervariablepickup), using his name, ID or a variable that stores the ID/name. Examples: player@var\_player/player\_health or player@var\_player/var\_test. Note: You can also do: player@var\_player/health and the script will assume you want player\_ by default!
-* **player2@/\<player Index/Variable Name\>/\<player Variable Name\>**: This function works just like the one above but it uses player\_index instead of player\_id. It also allows you to use a player's name or part of his name! 
+* **player@/\<player ID or Variable Name\>/\<player Variable Name\>**: This function allows you to get a variable value from a player like for example: player\_health, var\_IsHeDumb (a custom variable from /addplayervariablepickup), using his name, ID or a variable that stores the ID/name. Examples: player@var\_player/player\_health or player@var\_player/var\_test. Note: You can also do: player@var\_player/health and the script will assume you want player\_ by default!
+* **player2@/\<player Index or Variable Name\>/\<player Variable Name\>**: This function works just like the one above but it uses player\_index instead of player\_id. It also allows you to use a player's name or part of his name! 
 * **player\_random\_\<player Variable Name\>**: Allows you get values from a random player in your property. Returns NO\_VALUE if no player is found. For example: $player\_random\_name$ will display a random name of a player in your property. A good usage: /addvariablepickup var\_killer $random\_player\_name$ to save the name of a killer that is randomly selected so you can then use player@var\_killer/\<player\_variable\> to get any information about the killer.
 * **player\_cond@/\<Argument 1\>/\<Argument 2\>/\<Argument 3\>/../\<Argument n-1\>/\<Argument n\>**: The usage of this command is extremely advanced ignore it unless you want to know how to select a random player based on a certain condition. If you've used /changepickupcondition this command basically selects the name of a random player in the property in the same syntax as cond@ from /servervariablelist. The command returns NO\_VALUE if it can not find a player that meets the condition. Usage of this command is recommended with player@ or to check if there exists ONE player that meets a certain condition for example if you want to do a message saying everyone is dead. You could add the /changepickupcondition \<Pickup Index\> player\_cond@player\_isspawned/==/true == NO\_VALUE.
 
@@ -109,7 +109,7 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **Vehicle\_\<Vehicle Index\>\_SpawnPos\_\<x,y,z\>**: Displays the spawn position of the vehicle in each coordinate.";
 * **Vehicle\_\<Vehicle Index\>\_Speed\_\<x,y,z\>**: Displays the speed of the vehicle in each coordinate.";
 * **Vehicle\_\<Vehicle Index\>\_Pos\_\<x,y,z\>**: Displays the position of the vehicle in each coordinate. ";
-* **Vehicle@\<Vehicle Index/Variable\>/\<Vehicle Variable\>**: This function allows you to execute the variables starting with Vehicle\_\<Vehicle Index\> with a variable for your vehicle index!. Example: Vehicle@var\_vehicle/health or Vehicle@var\_vehicle/vehicle\_health displays the health of vehicle with index var\_vehicle that you define with /addvariablepickup. The function shows in /debugmode! \n";
+* **Vehicle@\<Vehicle Index or Variable\>/\<Vehicle Variable\>**: This function allows you to execute the variables starting with Vehicle\_\<Vehicle Index\> with a variable for your vehicle index!. Example: Vehicle@var\_vehicle/health or Vehicle@var\_vehicle/vehicle\_health displays the health of vehicle with index var\_vehicle that you define with /addvariablepickup. The function shows in /debugmode! \n";
 
 ---
 
@@ -121,7 +121,7 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **Object\_\<Object Index\>\_Model**: Display the model of the object.
 * **Object\_\<Object Index\>\_Pos\_\<x,y,z\>**: Displays the position of the vehicle in each coordinate.
 * **Object\_\<Object Index\>\_RotationEuler\_\<x,y,z\>**: Displays the position of the vehicle in each coordinate.
-* **Object@/\<Object Index/Variable Name\>/\<Object Variable Name\>**: This function allows you to execute the variables starting with Object\_\<Object Index\> with a variable for your object index!. Example: Object@var\_object/model displays the model of object with index var\_object that you define with /addvariablepickup. The function shows in /debugmode! 
+* **Object@/\<Object Index or Variable Name\>/\<Object Variable Name\>**: This function allows you to execute the variables starting with Object\_\<Object Index\> with a variable for your object index!. Example: Object@var\_object/model displays the model of object with index var\_object that you define with /addvariablepickup. The function shows in /debugmode! 
 
 
 ---
@@ -133,7 +133,7 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **NPC\_\<NPC Index\>\_Angle2**: Displays the upward and downward angle for an NPC that is only used for vehicles.
 * **NPC\_\<NPC Index\>\_DeathTime**: Displays the time since the NPC died, if the NPC hasn't died since reloading the property the value will match server\_time.
 * **NPC\_\<NPC Index\>\_DetectedSomeone**: Displays 0 if the NPC hasn't detected anyone and 1 when it has. Note that this is an internal value used in the conversation system and it doesn't go back to zero normally! detecttime can be more useful than this one.
-* **NPC\_\<NPC Index\>\_DetectTime**: Displays the time since a player was last detected. In VKs an NPC considers you detected if you're standing infront of it in the right distance (/setnpcdetectdistance). Interesting notes: If you're standing infront of an NPC with team ID 256 or the same team ID as you this value remains between 0 to 2 until you move away from its sight, after which the detecttime increases past 0-2. However if the NPC attacks you on sight (team ID 255 or any other) the time will always increase from when you entered combat. You can however use /setnpcattacktype \<NPC Index\> 26 on team ID 255 to make it replicate a team ID 256 NPC, just make sure you set the HP high if you don't want the NPC to die from hits.
+* **NPC\_\<NPC Index\>\_DetectTime**: Displays the time since a player was last detected. In VKs an NPC considers you detected if you're standing infront of it at the right distance (/setnpcdetectdistance). Interesting notes: If you're standing infront of an NPC with team ID 256 or the same team ID as you this value remains between 0 to 2 until you move away from its sight, after which the detecttime increases past 0-2. However if the NPC attacks you on sight (team ID 255 or any other) the time will always increase from when you entered combat. You can however use /setnpcattacktype \<NPC Index\> 26 on team ID 255 to make it replicate a team ID 256 NPC, just make sure you set the HP high if you don't want the NPC to die from hits.
 * **NPC\_\<NPC Index\>\_FightTime**: Displays the time since the NPC last left combat or fought someone, if the NPC hasn't entered combat or fought someone since reloading the property the value will match server\_time.
 * **NPC\_\<NPC Index\>\_Immunity**: Displays the immunity of the NPC.
 * **NPC\_\<NPC Index\>\_Index**: Displays the index of the NPC. Kinda pointless in this context but in player\_npcshot\_index or player\_npcbump\_index it can be useful see /playervariables for that.
@@ -147,7 +147,7 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **NPC\_\<NPC Index\>\_Target**: Displays the name of the player the NPC is targetting. If he is not fighting it displays NO\_VALUE.
 * **NPC\_\<NPC Index\>\_Pos\_\<x, y, z\>**: Displays the position of the NPC in x, y, z. Note that when an NPC is walking to a checkpoint his position of will be that of the checkpoint.
 
-* **NPC@/\<NPC Index/Variable Name\>/\<NPC Variable Name\>**: This function allows you to execute the variables starting with NPC\_\<NPC Index\> with a variable for your NPC index!. Example: NPC@var\_npc/health or NPC@var\_npc/npc\_health displays the health of NPC with index var\_npc that you define with /addvariablepickup. The function shows in /debugmode! 
+* **NPC@/\<NPC Index or Variable Name\>/\<NPC Variable Name\>**: This function allows you to execute the variables starting with NPC\_\<NPC Index\> with a variable for your NPC index!. Example: NPC@var\_npc/health or NPC@var\_npc/npc\_health displays the health of NPC with index var\_npc that you define with /addvariablepickup. The function shows in /debugmode! 
 
 ---
 
@@ -180,7 +180,7 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 
 
 * **Pickup\_\<Pickup Index\>\_\<Pickup Variable\>**: This command allows you to execute the same functions as above but with a different pickup index than that of the pickup you enter. Example: Pickup\_10\_Model displays the model of pickup index 10!
-* **Pickup@/\<Pickup Index/Variable Name\>/\<Pickup Variable Name\>**: This function allows you to execute the variables starting with Pickup\_\<Pickup Index\> with a variable for your pickup index!. Example: Pickup@var\_pickup/model or Pickup@var\_pickup/pickup\_model displays the model of pickup with index var\_pickup that you define with /addvariablepickup. The function shows in /debugmode! 
+* **Pickup@/\<Pickup Index or Variable Name\>/\<Pickup Variable Name\>**: This function allows you to execute the variables starting with Pickup\_\<Pickup Index\> with a variable for your pickup index!. Example: Pickup@var\_pickup/model or Pickup@var\_pickup/pickup\_model displays the model of pickup with index var\_pickup that you define with /addvariablepickup. The function shows in /debugmode! 
 
 ---
 
