@@ -27,9 +27,9 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **player\_Event\_Level**: Returns the event level of a player. Event staff levels start from level 1. 
 * **player\_FPS**: Displays the players FPS.
 * **player\_Frozen**: Displays the text true if the player is frozen, otherwise false.
-* **player\_GetAmmoAtSlot\_\<0-8\>**: Displays the ammo the player has in his weapon slot x, which is any value between 0 to 8. Slot 0: Hats, unarmed, Brass, etc... Slot 1: Katana, chainsaw, hammer, etc... Slot 2: Grenades, molotov, tear gas, etc... Slot 3: Colt45, Python, etc... Slot 4: Stubby, Spaz, Shotgun, etc... Slot 5: Uzi, MP5, Ingram, etc... Slot 6: M4, Ruger, etc... Slot 7: M60, RPG, Minigun, etc... Slot 8: Laser sniper, sniper, etc...
+* **[player\_GetAmmoAtSlot\_\<0-8\>](player_GetAmmoAtSlot)**: Displays the ammo the player has in his weapon slot x, which is any value between 0 to 8. Slot 0: Hats, unarmed, Brass, etc... Slot 1: Katana, chainsaw, hammer, etc... Slot 2: Grenades, molotov, tear gas, etc... Slot 3: Colt45, Python, etc... Slot 4: Stubby, Spaz, Shotgun, etc... Slot 5: Uzi, MP5, Ingram, etc... Slot 6: M4, Ruger, etc... Slot 7: M60, RPG, Minigun, etc... Slot 8: Laser sniper, sniper, etc...
 * **player\_GetCount**: Displays the number of players in a property (this variable is technically a server variable and appears in /servervariablelist, but it was added here to make it easier to find).
-* **player\_GetWeaponAtSlot\_\<0-8\>**: Same as ammo but displays the weapon ID instead.
+* **[player\_GetWeaponAtSlot\_\<0-8\>](player_GetWeaponAtSlot)**: Same as ammo but displays the weapon ID instead.
 * **player\_Has\_PropUpgrade\_\<ID\>**: Returns the text true if the player has the property upgrade \<ID\> otherwise returns the text false.
 * **player\_Health**: Displays the health of the player who enters the pickup.
 * **player\_ID**: Displays the ID of the player in F5.
