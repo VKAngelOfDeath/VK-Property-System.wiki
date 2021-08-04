@@ -78,7 +78,7 @@
 
 # Create Pickup Commands
 ---
-## Message/Conversation Pickup Commands
+## Message Pickups
 * **/addmsgpickup**
 * **/addmsgpickup2**
 * **/addmsgallpickup**
@@ -93,7 +93,7 @@
 
 ---
 
-## Object Pickup Commands
+## Object Pickups
 * **/addobjectanimpickup**
 * **/addobjectanimpickup2**
 * **/addobjectmove3pickup**
@@ -108,7 +108,7 @@
 
 ---
 
-## Player Pickup Commands
+## Player Pickups
 * **/addcheckpointpickup**
 * **/addskinpickup**
 * **/addtelepickup**
@@ -151,7 +151,7 @@
 * **/pickuppass**
 ---	
 
-## Stats/Upgrade Pickup Commands
+## Stats and Upgrade Pickups
 * **/addclearstatspickup**
 * **/addclearcashpickup**
 * **/addclearupgradespickup**
@@ -166,7 +166,7 @@
 
 ---
 
-## Property Pickup Commands
+## Property Pickups
 * **/addfirepickup**
 * **/addbombpickup**
 * **/addbompickup2**
@@ -180,7 +180,7 @@
 
 ---
 
-## Pickup Commands
+## Pickup Pickups
 * **/addmovepickup**
 * **/addmovepickup2**
 * **/addmovebypickup**
@@ -204,7 +204,7 @@
 
 ---
 
-## NPC Pickup Commands
+## NPC Pickups
 * **/addnpcanimpickup**
 * **/addnpcanimpickup2**
 * **/addnpcrespawnpickup**
@@ -219,7 +219,7 @@
 * **/addnpcattackpickup**
 ---
 
-## Trigger Pickup Commands
+## Trigger Pickups
 * **/addtriggerpickup**
 * **/addtriggerpickup2**
 * **/addtriggerallpickup**
@@ -229,7 +229,7 @@
 * **/addautotriggerpickup2**
 ---	
 
-## Vehicle Pickup Commands
+## Vehicle Pickups
 * **/addfixpickup**
 * **/addvehmovepickup**
 * **/addvehmovepickup2**
@@ -246,13 +246,13 @@
 
 ---
 
-## Label Pickup Commands
+## Label Pickups
 * **/addlabelpickup**
 * **/addlabelalphapickup**
 
 ---
 
-## Variable Pickup Commands
+## Variable Pickups
 * **/addvarpickup**
 * **/addplayervarpickup**
 * **/addchangevarpickup**
