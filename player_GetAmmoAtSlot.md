@@ -15,6 +15,8 @@ Displays the ammo the player has in his weapon slot depending on the value 0 to 
 | 7    | M60, RPG, Minigun, etc...           |
 | 8    | Laser sniper, sniper, etc...        |
 
+http://wiki.thijn.ovh/index.php?title=Weapons
+
 ---
 ## Conditions
 Condition that a player 
