@@ -2,8 +2,8 @@
 - [General Property Commands](#general-property-commands)
 - [Property Setting Commands](#property-setting-commands)
 - [Vehicle Commands](#vehicle-commands)
-- [General Vehicle Commands](#general-vehicle-commands)
-- [Vehicle Setting Commands](#vehicle-setting-commands)
+  * [General Vehicle Commands](#general-vehicle-commands)
+  * [Vehicle Setting Commands](#vehicle-setting-commands)
 - [Player Commands](#player-commands)
 - [Object Commands](#object-commands)
   * [General Object Commands](#general-object-commands)
@@ -128,11 +128,11 @@
 
 ---
 
-# General Vehicle Commands
+## General Vehicle Commands
 
 ---
 
-# Vehicle Setting Commands
+## Vehicle Setting Commands
 
 
 
