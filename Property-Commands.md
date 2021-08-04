@@ -115,12 +115,33 @@
 * **/propspectatedisable (setpropspec)**
 
 ---
+
 # Vehicle Commands
+
+---
+
+# General Vehicle Commands
+
+---
+
+# Vehicle Setting Commands
+
+
+
 ---
 # Player Commands
 ---
 # Object Commands
+
 ---
+
+## General Object Commands
+
+---
+
+## Object Setting Commands
+---
+
 # Pickup Commands
 ---
 
@@ -383,6 +404,13 @@
 * **/triggerpickups**
 ---
 # NPC Commands
+---
+## General NPC Commands
+
+---
+
+## NPC Setting Commands
+
 ---
 # Message Commands
 ---
