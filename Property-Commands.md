@@ -1,3 +1,7 @@
+- [Property Setting Commands](#property-setting-commands)
+- [Vehicle Commands](#vehicle-commands)
+- [Player Commands](#player-commands)
+- [Object Commands](#object-commands)
 - [Pickup Commands](#pickup-commands)
   * [Pickup Command List](#pickup-command-list)
   * [General Pickup Commands](#general-pickup-commands)
@@ -14,17 +18,21 @@
     + [Vehicle Pickups](#vehicle-pickups)
     + [Label Pickups](#label-pickups)
     + [Variable Pickups](#variable-pickups)
+- [NPC Commands](#npc-commands)
+- [Message Commands](#message-commands)
+- [Label Commands](#label-commands)
+- [Upgrade Commands](#upgrade-commands)
+- [Variable Commands](#variable-commands)
 
 
-
 ---
-# settings 
+# Property Setting Commands 
 ---
-# vehcmds
+# Vehicle Commands
 ---
-# playercmds
+# Player Commands
 ---
-# objectcmds
+# Object Commands
 ---
 # Pickup Commands
 ---
@@ -291,12 +299,12 @@
 * **/vehiclepickups**
 * **/triggerpickups**
 ---
-# npccmds
+# NPC Commands
 ---
-# messagecmds
+# Message Commands
 ---
-# labelcmds
+# Label Commands
 ---
-# upgradecmds
+# Upgrade Commands
 ---
-# varcmds
+# Variable Commands
