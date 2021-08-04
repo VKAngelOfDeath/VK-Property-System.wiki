@@ -1,3 +1,4 @@
+* [Variable Name List](Variable-Name-List)
 ---
 ## Description
 Returns the admin level of a player.
