@@ -13,10 +13,11 @@
   * [Vehicle Pickups](#vehicle-pickups)
   * [Label Pickups](#label-pickups)
   * [Variable Pickups](#variable-pickups)
-
+---
+# Pickup Commands
 ---
 
-# Pickup Command List
+## Pickup Command List
 ---
 * **/genpickupcmds**
 * **/pickupsettings**
@@ -33,7 +34,7 @@
 * **/variablepickups**
 * **/addpickupcmds**
 ---
-# General Pickup Commands
+## General Pickup Commands
 ---
 * **/findpickups**
 * **/removepickup**
@@ -51,7 +52,7 @@
 * **/gotoc**
 
 ---
-# Pickup Setting commands
+## Pickup Setting commands
 * **changepickupalpha**
 * **/changepickupmodel**
 * **/changepickuppos**
@@ -75,9 +76,9 @@
 
 ---
 
-# Create Pickup Commands
+## Create Pickup Commands
 ---
-## Message Pickups
+### Message Pickups
 * **/addmsgpickup**
 * **/addmsgpickup2**
 * **/addmsgallpickup**
@@ -92,7 +93,7 @@
 
 ---
 
-## Object Pickups
+### Object Pickups
 * **/addobjectanimpickup**
 * **/addobjectanimpickup2**
 * **/addobjectmove3pickup**
@@ -107,7 +108,7 @@
 
 ---
 
-## Player Pickups
+### Player Pickups
 * **/addcheckpointpickup**
 * **/addskinpickup**
 * **/addtelepickup**
@@ -150,7 +151,7 @@
 * **/pickuppass**
 ---	
 
-## Stats and Upgrade Pickups
+### Stats and Upgrade Pickups
 * **/addclearstatspickup**
 * **/addclearcashpickup**
 * **/addclearupgradespickup**
@@ -165,7 +166,7 @@
 
 ---
 
-## Property Pickups
+### Property Pickups
 * **/addfirepickup**
 * **/addbombpickup**
 * **/addbompickup2**
@@ -179,7 +180,7 @@
 
 ---
 
-## Pickup Pickups
+### Pickup Pickups
 * **/addmovepickup**
 * **/addmovepickup2**
 * **/addmovebypickup**
@@ -203,7 +204,7 @@
 
 ---
 
-## NPC Pickups
+### NPC Pickups
 * **/addnpcanimpickup**
 * **/addnpcanimpickup2**
 * **/addnpcrespawnpickup**
@@ -218,7 +219,7 @@
 * **/addnpcattackpickup**
 ---
 
-## Trigger Pickups
+### Trigger Pickups
 * **/addtriggerpickup**
 * **/addtriggerpickup2**
 * **/addtriggerallpickup**
@@ -228,7 +229,7 @@
 * **/addautotriggerpickup2**
 ---	
 
-## Vehicle Pickups
+### Vehicle Pickups
 * **/addfixpickup**
 * **/addvehmovepickup**
 * **/addvehmovepickup2**
@@ -245,13 +246,13 @@
 
 ---
 
-## Label Pickups
+### Label Pickups
 * **/addlabelpickup**
 * **/addlabelalphapickup**
 
 ---
 
-## Variable Pickups
+### Variable Pickups
 * **/addvarpickup**
 * **/addplayervarpickup**
 * **/addchangevarpickup**
