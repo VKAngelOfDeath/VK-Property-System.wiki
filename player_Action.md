@@ -3,7 +3,7 @@
 
 ## Syntax
 
-`$player_action`
+`$player_action$`
 
 ---
 ## Description
