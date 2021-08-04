@@ -1,7 +1,21 @@
 * [Variable Name List](Variable-Name-List)
 ---
+
+## Syntax
+
+`$player_Admin_Level$`
+
+---
+
 ## Description
 Returns the admin level of a player.
+
+---
+
+## Display
+Displaying the variable using a [Message Pickup](Property-Commands#message-pickups).
+
+`/addmsgpickup Admin Level: $player_Admin_Level$.`
 
 ---
 ## Conditions
