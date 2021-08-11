@@ -34,4 +34,4 @@ Adding Condition using [/changepickupcondition](/changepickupcondition).
 
 A condition that an Object with an index stored inside the var_door_index variable must have a model ID 311 to enter the pickup with index \<Pickup Index\>.
 
-`/changepickupcondition <Pickup Index> Object@/var_boss_index/Model == 311`
+`/changepickupcondition <Pickup Index> Object@/var_door_index/Model == 311`
