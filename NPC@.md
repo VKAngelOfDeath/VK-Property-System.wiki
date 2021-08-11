@@ -10,7 +10,7 @@
 
 ## Description
 
-This function allows you to get the value of variables starting with NPC\_\<NPC Index\> by putting a variable instead of a number into \<NPC Index\>.
+This function allows you to get the value of variables starting with NPC\_\<NPC Index\> by putting a variable instead of a number into \<NPC Index\> of the NPC@ function.
 
 A list of NPC variables can be found here: [NPC Variable Name List](Variable-Name-List#npc-variables)
 
