@@ -42,9 +42,9 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **player\_IsSpawned**: Displays the text true if a player is spawned, otherwise false.
 * **player\_Name**: Displays the name of the player who enters the pickup.
 * **player\_NPCBump\_Index**: Returns the NPC index you've bumped into. Returns NO\_VALUE if no NPC.
-* **player\_NPCBump\_\<Functions\>**: Example (see /servervariablelist for NPC): player\_NPCBump\_Model, player\_NPCBump\_Pos\_x, etc... Returns the NPC that the player last bumped into (touched). Returns NO\_VALUE if the player hasn't bumped any NPC.
+* **[player\_NPCBump\_\<Functions\>](player_NPCBump)**: Example (see /servervariablelist for NPC): player\_NPCBump\_Model, player\_NPCBump\_Pos\_x, etc... Returns the NPC that the player last bumped into (touched). Returns NO\_VALUE if the player hasn't bumped any NPC.
 * **player\_NPCShot\_Index**: Returns the NPC index you've shot. Returns NO\_VALUE if no NPC.
-* **player\_NPCShot\_\<Functions\>**: Example (see /servervariablelist for objects): player\_NPCShot\_Model, player\_NPCShot\_Pos\_x, etc... Returns the NPC that the player last shot.. Returns NO\_VALUE if the player hasn't shot any NPC.
+* **[player\_NPCShot\_\<Functions\>](player_NPCShot)**: Example (see /servervariablelist for objects): player\_NPCShot\_Model, player\_NPCShot\_Pos\_x, etc... Returns the NPC that the player last shot.. Returns NO\_VALUE if the player hasn't shot any NPC.
 * **player\_ObjectBump\_Index**: Returns the object index you've bumped into only works on custom propety objects. Returns NO\_VALUE if no object.
 * **player\_ObjectBump\_\<Functions\>**: Example (see /servervariablelist for objects): player\_ObjectBump\_Model, player\_ObjectBump\_Pos\_x, etc... Returns the object that the player last bumped into (touched) only works on custom propety objects. Returns NO\_VALUE if the player hasn't bumped any object.
 * **player\_ObjectShot\_Index**: Returns the object index you've shot only works on custom property objects. Returns NO\_VALUE if no object.
