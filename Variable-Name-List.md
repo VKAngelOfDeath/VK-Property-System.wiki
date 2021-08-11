@@ -60,6 +60,8 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **player\_Name\_Colored**: Displays the name of the player who enters the pickup in his team color similar to server messages.
 * **player\_Index**: Is the index of the player in the property starting from 0. If a player rejoins the property he will be assigned a different index. The index counting reset (start from 0 again) when all players leave the property. The variable can also display the value -1, but that should not be possible unless the player entered the property using /setworld or other administrative commands.
 
+# Advanced
+
 ---
 
 ## Command Variables
