@@ -65,7 +65,7 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **player\_Team**: Display the team id of the player. Use /teamids to see a list of teams.
 * **player\_Vehicle**: Displays the text: IN\_VEHICLE if the player is in a vehicle, ON\_FOOT if the player is not in a vehicle.
 * **player\_Vehicle\_Index**: Returns the index of vehicle the player is in. If the player is not in a property vehicle it returns NO\_VALUE.
-* **player\_Vehicle\_\<Functions\>**: Example (see /servervariablelist for vehicles): player\_Vehicle\_Model, player\_Vehicle\_Pos\_x, etc... The only difference is that this command returns values for the players vehicle that he is in and NO\_VALUE if the player is not in a vehicle.
+* **player\_Vehicle\_\<Vehicle Variable\>**: Example (see /servervariablelist for vehicles): player\_Vehicle\_Model, player\_Vehicle\_Pos\_x, etc... The only difference is that this command returns values for the players vehicle that he is in and NO\_VALUE if the player is not in a vehicle.
 * **player\_WantedLevel**: Displays the wanted level of the player from 0-6.
 * **player\_Weapon**: Displays what weapon ID the player is currently using.
 * **player\_World**: Displays what world ID the player is in.
