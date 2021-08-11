@@ -20,7 +20,7 @@ Displaying the variable using a [Message Pickup](Property-Commands#Upgrade-Comma
 Displays if a player has upgrade ID 5.
 `/addmsgpickup player_Has_PropUpgrade_5`
 
-See [Upgrade Commands](Property-Commands#) for a list of upgrade commands. 
+See [Upgrade Commands](Property-Commands#Upgrade-Commands) for a list of upgrade commands. 
 
 ---
 
