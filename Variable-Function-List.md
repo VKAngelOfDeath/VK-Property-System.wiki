@@ -2,6 +2,7 @@
 ## Syntax help
 Everything between and including **\<** and **\>** needs to be replaced with a text/number. For example **Vehicle\_\<Vehicle Index\>\_Health** means that **\<Vehicle Index\>** should be replaced by the index number of a particular vehicle to see its health. Example: **Vehicle\_5\_Health** displays the health of vehicle with index 5!
 
+---
 ## Player Functions
 
 * **[player\_\<player ID\>\_\<Player Variable Name\>]**: 
