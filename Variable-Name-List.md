@@ -104,6 +104,18 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **Object\_\<Object Index\>\_Pos\_\<x,y,z\>**: Displays the position of the vehicle in each coordinate.
 * **Object\_\<Object Index\>\_RotationEuler\_\<x,y,z\>**: Displays the position of the vehicle in each coordinate.
 
+### Object Shot Variables
+* **player\_ObjectShot\_Index**: Gets the Object index for the object the player last shot. Gives the value NO\_VALUE if no object has been shot. 
+* **player\_ObjectShot\_\<Object Variable\>**: Gets the variable value of the Object the player last shot. Works the same as [Object Variables](#object-variables) but the **Object_\<Object Index\>** is replaced with **player\_ObjectShot**. 
+
+### Object Bump Variables
+* **player\_ObjectBump\_Index**: Gets the Object index for the object the player last bumped or ran into. Gives the value NO\_VALUE if no object has bumped into. 
+* **player\_ObjectBump\_\<Object Variable\>**: Gets the variable value of the Object the player last bumped or ran into. Works the same as [Object Variables](#object-variables) but the **Object_\<Object Index\>** is replaced with **player\_ObjectBump**. 
+
+### Object Standing on Variables
+* **player\_StandingOnObject\_Index**: Gets the Object index for the object the player is standing on. Gives the value NO\_VALUE if the player is not standing on an object
+* **player\_StandingOnObject\_\<Object Variable\>**: Gets the variable value of the Object the player is standing on. Works the same as [Object Variables](#object-variables) but the **Object_\<Object Index\>** is replaced with **player\_StandingOnObject**. 
+
 ---
 
 ## NPC Variables
