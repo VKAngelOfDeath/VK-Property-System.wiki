@@ -60,7 +60,7 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **player\_WantedLevel**: Displays the wanted level of the player from 0-6.
 * **player\_Weapon**: Displays what weapon ID the player is currently using.
 * **player\_World**: Displays what world ID the player is in.
-#
+
 ### Advanced
 * **player\_cond@/\<Argument 1\>/\<Argument 2\>/\<Argument 3\>/../\<Argument n-1\>/\<Argument n\>**: The usage of this command is extremely advanced ignore it unless you want to know how to select a random player based on a certain condition. If you've used /changepickupcondition this command basically selects the name of a random player in the property in the same syntax as cond@ from /servervariablelist. The command returns NO\_VALUE if it can not find a player that meets the condition. Usage of this command is recommended with player@ or to check if there exists ONE player that meets a certain condition for example if you want to do a message saying everyone is dead. You could add the /changepickupcondition \<Pickup Index\> player\_cond@player\_isspawned/==/true == NO\_VALUE.
 * **player@/\<player ID or Variable Name\>/\<Player Variable\>**: This function allows you to get a variable value from a player like for example: player\_health, var\_IsHeDumb (a custom variable from /addplayervariablepickup), using his name, ID or a variable that stores the ID/name. Examples: player@var\_player/player\_health or player@var\_player/var\_test. Note: You can also do: player@var\_player/health and the script will assume you want player\_ by default!
