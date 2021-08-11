@@ -19,8 +19,9 @@ A list of NPC variables can be found here: [NPC Variable Name List](Variable-Nam
 ## Usage
 Displaying the health of all NPCs between index 0 to 99 using a [Message Pickup](Property-Commands#message-pickups) and /addforpickup. 
 
-`/addmsgpickup NPC Index: $server_i$. Health: $NPC@/server_i/Health$.\
-/addforpickup 0 99 <Message pickup Index>`
+`/addmsgpickup NPC Index: $server_i$. Health: $NPC@/server_i/Health$.`
+\
+`/addforpickup 0 99 <Message pickup Index>`
 
 
 ---
