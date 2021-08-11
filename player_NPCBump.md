@@ -18,7 +18,7 @@ Gets the variable value of the NPC the player last bumped or ran into.
 
 A list of NPC variables can be found here: [NPC Variable Name List](Variable-Name-List#npc-variables)
 
-Simply replace NPC\_\<NPC\>\ with player\_NPCBump\ like below:
+Simply replace NPC\_\<NPC\> with player\_NPCBump like below:
 
 * **player\_NPCBump\_Angle**
 * **player\_NPCBump\_Angle2**
