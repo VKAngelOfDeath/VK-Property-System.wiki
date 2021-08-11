@@ -42,13 +42,13 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **player\_IsSpawned**: Displays the text true if a player is spawned, otherwise false.
 * **player\_Name**: Displays the name of the player who enters the pickup.
 * **player\_NPCBump\_Index**: Returns the NPC index you've bumped into. Returns NO\_VALUE if no NPC.
-* **[player\_NPCBump\_\<Functions\>](player_NPCBump)**: Example (see /servervariablelist for NPC): player\_NPCBump\_Model, player\_NPCBump\_Pos\_x, etc... Returns the NPC that the player last bumped into (touched). Returns NO\_VALUE if the player hasn't bumped any NPC.
+* **[player\_NPCBump\_\<NPC Variable\>](player_NPCBump)**: Example (see /servervariablelist for NPC): player\_NPCBump\_Model, player\_NPCBump\_Pos\_x, etc... Returns the NPC that the player last bumped into (touched). Returns NO\_VALUE if the player hasn't bumped any NPC.
 * **player\_NPCShot\_Index**: Returns the NPC index you've shot. Returns NO\_VALUE if no NPC.
-* **[player\_NPCShot\_\<Functions\>](player_NPCShot)**: Example (see /servervariablelist for objects): player\_NPCShot\_Model, player\_NPCShot\_Pos\_x, etc... Returns the NPC that the player last shot.. Returns NO\_VALUE if the player hasn't shot any NPC.
+* **[player\_NPCShot\_\<NPC Variable\>](player_NPCShot)**: Example (see /servervariablelist for objects): player\_NPCShot\_Model, player\_NPCShot\_Pos\_x, etc... Returns the NPC that the player last shot.. Returns NO\_VALUE if the player hasn't shot any NPC.
 * **player\_ObjectBump\_Index**: Returns the object index you've bumped into only works on custom propety objects. Returns NO\_VALUE if no object.
-* **player\_ObjectBump\_\<Functions\>**: Example (see /servervariablelist for objects): player\_ObjectBump\_Model, player\_ObjectBump\_Pos\_x, etc... Returns the object that the player last bumped into (touched) only works on custom propety objects. Returns NO\_VALUE if the player hasn't bumped any object.
+* **player\_ObjectBump\_\<Object Variable\>**: Example (see /servervariablelist for objects): player\_ObjectBump\_Model, player\_ObjectBump\_Pos\_x, etc... Returns the object that the player last bumped into (touched) only works on custom propety objects. Returns NO\_VALUE if the player hasn't bumped any object.
 * **player\_ObjectShot\_Index**: Returns the object index you've shot only works on custom property objects. Returns NO\_VALUE if no object.
-* **player\_ObjectShot\_\<Functions\>**: Example (see /servervariablelist for objects): player\_ObjectShot\_Model, player\_ObjectShot\_Pos\_x, etc... Returns the object that the player last shot only works on custom propety objects. Returns NO\_VALUE if the player hasn't shot any object.
+* **player\_ObjectShot\_\<Object Variable\>**: Example (see /servervariablelist for objects): player\_ObjectShot\_Model, player\_ObjectShot\_Pos\_x, etc... Returns the object that the player last shot only works on custom propety objects. Returns NO\_VALUE if the player hasn't shot any object.
 * **player\_Ping**: Displays the ping of the player.
 * **player\_Pos\_\<x,y,z\>**: Displays the player's x coordinate, y coordinate or z coordinate. Coordinates can be viewed with /s.
 * **player\_Property\_Cash**: Displays how much property cash the player has if your property got /setpropstats on.
@@ -59,7 +59,7 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **player\_Skin**: Displays the skin of the player (/skin).
 * **player\_Speed\_\<x,y,z\>**: Displays the speed of the player in terms of x, y and z coordinate change.
 * **player\_StandingOnObject\_Index**: Returns the object index you're standing on. Returns NO\_VALUE if you're not standing on any object.
-* **player\_StandingOnObject\_\<Functions\>**: Example (see /servervariablelist for objects): player\_StandingOnObject\_Model, player\_StandingOnObject\_Pos\_x, etc.. Returns the object you're standing on. Returns NO\_VALUE if you're not standing on any object.
+* **player\_StandingOnObject\_\<Object Variable\>**: Example (see /servervariablelist for objects): player\_StandingOnObject\_Model, player\_StandingOnObject\_Pos\_x, etc.. Returns the object you're standing on. Returns NO\_VALUE if you're not standing on any object.
 * **player\_State**: Displays the state of the player. ID 0 = Doing nothing. 1 = OnFoot. 2 = Aim. 3 = Driver. 4 = Passenger. 5 = Enter vehicle. 6 = Enter Passenger. 7 = Exit vehicle. 8 = not spawned.
 * **player\_Typing**: Displays the text true if a player is typing, otherwise false.
 * **player\_Team**: Display the team id of the player. Use /teamids to see a list of teams.
