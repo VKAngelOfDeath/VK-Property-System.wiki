@@ -47,7 +47,7 @@ Other Variables
 ---
 
 ## NPC Functions
-* **[NPC@/\<NPC Index\>/\<NPC Variable Name\>](NPC@)**: This function allows you to execute the variables starting with NPC\_\<NPC Index\> with a variable for your NPC index!
+* **[NPC@/\<NPC Index\>/\<NPC Variable Name\>](NPC@)**: This function allows you to get the value of variables starting with NPC\_\<NPC Index\> by putting a variable instead of a number into \<NPC Index\>.
 * **player\_NPCBump\_Index**: Gets the NPC index for the NPC the player last bumped or ran into. Gives the value NO\_VALUE if no NPC has been bumped into
 * **[player\_NPCBump\_\<NPC Variable Name\>](player_NPCBump)**: Gets the variable value of the NPC the player last bumped or ran into. 
 * **player\_NPCShot\_Index**: Gets the NPC index for the NPC the player last shot. 
