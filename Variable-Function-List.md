@@ -20,14 +20,14 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 ## Command Functions
 
 
-* **command\_User\_\<player variable\>**: This command allows you return variables of the latest player who typed a /p command. Recommended uses is with /p. Example: command\_user\_name\_colored returns the colored name of the command user!
+* **[command\_User\_\<player variable\>](command_User)**: This command allows you return variables of the latest player who typed a /p command. Recommended uses is with /p. Example: command\_user\_name\_colored returns the colored name of the command user!
 
 ---
 ## Vehicle Variables
 
 * **[Vehicle@\<Vehicle Index or Variable\>/\<Vehicle Variable\>](Vehicle@)**: This function allows you to get the value of variables starting with Vehicle\_\<Vehicle Index\> by putting a variable instead of a number into \<Vehicle Index\>.
 * **player\_Vehicle\_Index**: Gets the Vehicle index of the Vehicle the player is in. Gives the value NO\_VALUE if a player is not in a vehicle.
-* **[player\_Vehicle\_\<Vehicle Variable Name\>]**: Gets the variable value of the Vehicle the player is in. 
+* **[player\_Vehicle\_\<Vehicle Variable Name\>](player_Vehicle)**: Gets the variable value of the Vehicle the player is in. 
 
 
 ---
@@ -41,7 +41,7 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **player\_ObjectShot\_Index**: Gets the Object index for the object the player last shot. Gives the value NO\_VALUE if no object has been shot. 
 * **[player\_ObjectShot\_\<Object Variable\>](player_ObjectShot)**: Gets the variable value of the Object the player last shot.
 * **[player\_StandingOnObject\_Index]**: Gets the Object index for the object the player is standing on. Gives the value NO\_VALUE if the player is not standing on an object
-* **[player\_StandingOnObject\_\<Object Variable\>]**: Gets the variable value of the Object the player is standing on. 
+* **[player\_StandingOnObject\_\<Object Variable\>](player_StandingOnObject)**: Gets the variable value of the Object the player is standing on. 
 
 ---
 
