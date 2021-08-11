@@ -92,8 +92,6 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **Vehicle\_\<Vehicle Index\>\_Speed\_\<x,y,z\>**: Displays the speed of the vehicle in each coordinate.
 * **Vehicle\_\<Vehicle Index\>\_Pos\_\<x,y,z\>**: Displays the position of the vehicle in each coordinate. 
 * **Vehicle@\<Vehicle Index or Variable\>/\<Vehicle Variable\>**: This function allows you to execute the variables starting with Vehicle\_\<Vehicle Index\> with a variable for your vehicle index!. Example: Vehicle@var\_vehicle/health or Vehicle@var\_vehicle/vehicle\_health displays the health of vehicle with index var\_vehicle that you define with /addvariablepickup. The function shows in /debugmode! 
-
-### Player Vehicle Variables
 * **player\_Vehicle\_Index**: Gets the Vehicle index of the Vehicle the player is in. Gives the value NO\_VALUE if a player is not in a vehicle.
 * **player\_Vehicle\_\<Vehicle Variable\>**: Gets the variable value of the Vehicle the player is in. Works the same as [Vehicle Variables](#vehicle-variables) but the **Vehicle_\<Vehicle Index\>** is replaced with **player\_Vehicle**. 
 
