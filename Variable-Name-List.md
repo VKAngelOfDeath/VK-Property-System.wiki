@@ -96,6 +96,7 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 ---
 
 ## Object Variables
+### Object  Variables
 * **Object\_GetCount**: Displays the number of objects in your property.
 * **Object\_Max\_Index**: Displays the maximum index for all the objects, which is basically the Count value minus 1.
 * **Object\_\<Object Index\>\_Alpha**: Display the alpha of the object.
