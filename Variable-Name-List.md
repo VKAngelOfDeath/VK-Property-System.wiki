@@ -34,13 +34,16 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **player\_Health**: Displays the health of the player who enters the pickup.
 * **player\_ID**: Displays the ID of the player in F5.
 * **player\_Immunity**: Displays the immunity ID of the player. Check /addimmunitypickup.
+* **player\_Index**: Is the index of the player in the property starting from 0. If a player rejoins the property he will be assigned a different index. The index counting reset (start from 0 again) when all players leave the property. The variable can also display the value -1, but that should not be possible unless the player entered the property using /setworld or other administrative commands.
 * **player\_IsCrouching**: Displays the text true if a player is crouching, otherwise false. 
 * **player\_IsDrowning**: Returns the text true if the player is drowning otherwise returns the text false.
 * **player\_IsDrunk**: Displays the text true if a player is drunk, otherwise false. Note the variable can't determine if the human in control of the player is drunk.
 * **player\_IsOnFire**: Displays the text true if a player is on fire, otherwise false
 * **player\_IsOnRadar**: Displays the text true if a player is on the radar (/radaron), otherwise false
 * **player\_IsSpawned**: Displays the text true if a player is spawned, otherwise false.
+* **player\_Max\_Index**: Displays the number of players in your property minus 1 (useful for certain events).
 * **player\_Name**: Displays the name of the player who enters the pickup. 
+* **player\_Name\_Colored**: Displays the name of the player who enters the pickup in his team color similar to server messages.
 * **player\_Ping**: Displays the ping of the player.
 * **player\_Pos\_\<x,y,z\>**: Displays the player's x coordinate, y coordinate or z coordinate. Coordinates can be viewed with /s.
 * **player\_Property\_Cash**: Displays how much property cash the player has if your property got /setpropstats on.
@@ -57,9 +60,7 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **player\_WantedLevel**: Displays the wanted level of the player from 0-6.
 * **player\_Weapon**: Displays what weapon ID the player is currently using.
 * **player\_World**: Displays what world ID the player is in.
-* **player\_Name\_Colored**: Displays the name of the player who enters the pickup in his team color similar to server messages.
-* **player\_Index**: Is the index of the player in the property starting from 0. If a player rejoins the property he will be assigned a different index. The index counting reset (start from 0 again) when all players leave the property. The variable can also display the value -1, but that should not be possible unless the player entered the property using /setworld or other administrative commands.
-
+  
 ---
 
 ## Command Variables
@@ -91,9 +92,6 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **Vehicle\_\<Vehicle Index\>\_SpawnPos\_\<x,y,z\>**: Displays the spawn position of the vehicle in each coordinate.
 * **Vehicle\_\<Vehicle Index\>\_Speed\_\<x,y,z\>**: Displays the speed of the vehicle in each coordinate.
 * **Vehicle\_\<Vehicle Index\>\_Pos\_\<x,y,z\>**: Displays the position of the vehicle in each coordinate. 
-* **Vehicle@\<Vehicle Index or Variable\>/\<Vehicle Variable\>**: This function allows you to execute the variables starting with Vehicle\_\<Vehicle Index\> with a variable for your vehicle index!. Example: Vehicle@var\_vehicle/health or Vehicle@var\_vehicle/vehicle\_health displays the health of vehicle with index var\_vehicle that you define with /addvariablepickup. The function shows in /debugmode! 
-* **player\_Vehicle\_Index**: Gets the Vehicle index of the Vehicle the player is in. Gives the value NO\_VALUE if a player is not in a vehicle.
-* **player\_Vehicle\_\<Vehicle Variable\>**: Gets the variable value of the Vehicle the player is in. Works the same as [Vehicle Variables](#vehicle-variables) but the **Vehicle_\<Vehicle Index\>** is replaced with **player\_Vehicle**. 
 
 ---
 
@@ -105,8 +103,6 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **Object\_\<Object Index\>\_Model**: Display the model of the object.
 * **Object\_\<Object Index\>\_Pos\_\<x,y,z\>**: Displays the position of the vehicle in each coordinate.
 * **Object\_\<Object Index\>\_RotationEuler\_\<x,y,z\>**: Displays the position of the vehicle in each coordinate.
-* **Object@/\<Object Index or Variable Name\>/\<Object Variable Name\>**: This function allows you to execute the variables starting with Object\_\<Object Index\> with a variable for your object index!. Example: Object@var\_object/model displays the model of object with index var\_object that you define with /addvariablepickup. The function shows in /debugmode! 
-
 
 ---
 
@@ -130,8 +126,6 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **NPC\_\<NPC Index\>\_TeamID**: Displays the team ID of the NPC.
 * **NPC\_\<NPC Index\>\_Target**: Displays the name of the player the NPC is targetting. If he is not fighting it displays NO\_VALUE.
 * **NPC\_\<NPC Index\>\_Pos\_\<x, y, z\>**: Displays the position of the NPC in x, y, z. Note that when an NPC is walking to a checkpoint his position of will be that of the checkpoint.
-
-* **NPC@/\<NPC Index or Variable Name\>/\<NPC Variable Name\>**: This function allows you to execute the variables starting with NPC\_\<NPC Index\> with a variable for your NPC index!. Example: NPC@var\_npc/health or NPC@var\_npc/npc\_health displays the health of NPC with index var\_npc that you define with /addvariablepickup. The function shows in /debugmode! 
 
 ---
 
@@ -164,25 +158,14 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 
 
 * **Pickup\_\<Pickup Index\>\_\<Pickup Variable\>**: This command allows you to execute the same functions as above but with a different pickup index than that of the pickup you enter. Example: Pickup\_10\_Model displays the model of pickup index 10!
-* **Pickup@/\<Pickup Index or Variable Name\>/\<Pickup Variable Name\>**: This function allows you to execute the variables starting with Pickup\_\<Pickup Index\> with a variable for your pickup index!. Example: Pickup@var\_pickup/model or Pickup@var\_pickup/pickup\_model displays the model of pickup with index var\_pickup that you define with /addvariablepickup. The function shows in /debugmode! 
 
 ---
 
 ## Other Variables
+* **Date\_\<Argument\>**: Returns a text format of current date. Available formats: date\_sec, date\_min, date\_hour, date\_week\_day, date\_week\_day\_num (The week starts at 0 = Sunday, 1 = Monday, etc ..), date\_day, date\_month, date\_month\_num (0-11. 0 = january), date\_year\_day, date\_year, date\_text (/time and /lastjoined format).
+* **Random\_\<Value Start\>\_\<Value End\>**: Allows you to get a random value between start and end! There is a max value to this command do not enter too high numbers
 * **Server\_i**: This is a variable used only in /addforpickup the value is not accurate unless the variable is used only inside a variable pickup. For each repeat in /addforpickup this value increases by one (starting from \<Start Value\> and ends at \<End Value\>). If you do /addmsgpickup $server\_i$ and then put it inside a /addforpickup 50 100 \<Pickup Index\>. You will get 51 messages first message starting at 50 and the last one ending at 100.
 * **Server\_Time**: Returns a time value that increases for every second that passes.
-* **player\_GetCount**: Displays the number of players in your property.
-* **player\_Max\_Index**: Displays the number of players in your property minus 1 (useful for certain events). 
-* **Add@/\<Value 1 or Variable 1\>/\<Value 2 or Variable 2\>/../\<Value n-1 or Variable n-1\>/\<Value n or Variable n\>**: Sums together the values or variables you want. You can enter as many needed. The function shows in /debugmode!
-* **Cond@/\<Argument 1\>/\<Argument 2\>/\<Argument 3\>/../\<Argument n-1\>/\<Argument n\>**: Basically the same as /changepickupcondition but you have to add / instead of space! This can used in /changepickupconditions to make more advanced conditions, not recommended unless you require a very special condition! Do not use any space in your condition. Returns true/false
-* **Date\_\<Argument\>**: Returns a text format of current date. Available formats: date\_sec, date\_min, date\_hour, date\_week\_day, date\_week\_day\_num (The week starts at 0 = Sunday, 1 = Monday, etc ..), date\_day, date\_month, date\_month\_num (0-11. 0 = january), date\_year\_day, date\_year, date\_text (/time and /lastjoined format).
-* **Date\_\<Argument\>@\<Time\>**: Returns a text format of the time you enter into the function. Available formats: date\_week\_day (The week starts at 0 = Sunday, 1 = Monday, etc ..), date\_month.
-* **Neg@/\<Value or Variable\>**: This command basically performs a multiplication of -1 on the value/variable. What that means is that: -1 turns into 1. Similarly, 10 turns into -10 and so on. Can be useful if want to do substraction with variables in /addchangevariablepickup and you prefer to not use sub@. The function shows in /debugmode!
-* **Random\_\<Value Start\>\_\<Value End\>**: Allows you to get a random value between start and end! There is a max value to this command do not enter too high numbers.
-* **Random@/\<Value Start or Variable Start\>/\<Value End or Variable End\>/**: Like Random\_\<Value Start\>\_\<Value End\> but got support for variables!
-* **Sub@/\<Value Start or Variable Start\>/\<Value 2 or Variable 2\>/../\<Value n-1 or Variable n-1\>/\<Value n or Variable n\>**: Subtracts the other values/variables from the first value that is entered. The function shows in /debugmode!
-* **Time\_\<Argument\>@\<Time\>**: Returns a text format of the time. Available formats: time\_seconds, time\_minutes, time\_hours, time\_days, time\_text (day, hour, minute and second in one), time\_daily\_job (Used in /jobs), time\_race (Minute:Seconds format).
-* **Value@\<Variable Name Start\>/\<Added String or Variable\>/..**: Returns the value of the variable formed by the text. The first argument needs to start with var\_test and can only be a string. Examples: value@var\_test\_/var\_index/\_test assuming var\_index = 5. Gives you the value of var\_test\_5\_test. Useful for arrays. 
 
 ---
 
