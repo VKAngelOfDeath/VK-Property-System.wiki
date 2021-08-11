@@ -96,7 +96,7 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 ---
 
 ## Object Variables
-### Object Variables
+
 * **Object\_GetCount**: Displays the number of objects in your property.
 * **Object\_Max\_Index**: Displays the maximum index for all the objects, which is basically the Count value minus 1.
 * **Object\_\<Object Index\>\_Alpha**: Display the alpha of the object.
@@ -104,23 +104,10 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **Object\_\<Object Index\>\_Model**: Display the model of the object.
 * **Object\_\<Object Index\>\_Pos\_\<x,y,z\>**: Displays the position of the vehicle in each coordinate.
 * **Object\_\<Object Index\>\_RotationEuler\_\<x,y,z\>**: Displays the position of the vehicle in each coordinate.
-#
-### Object Shot Variables
-* **player\_ObjectShot\_Index**: Gets the Object index for the object the player last shot. Gives the value NO\_VALUE if no object has been shot. 
-* **player\_ObjectShot\_\<Object Variable\>**: Gets the variable value of the Object the player last shot. Works the same as [Object Variables](#object-variables) but the **Object_\<Object Index\>** is replaced with **player\_ObjectShot**. 
-#
-### Object Bump Variables
-* **player\_ObjectBump\_Index**: Gets the Object index for the object the player last bumped or ran into. Gives the value NO\_VALUE if no object has bumped into. 
-* **player\_ObjectBump\_\<Object Variable\>**: Gets the variable value of the Object the player last bumped or ran into. Works the same as [Object Variables](#object-variables) but the **Object_\<Object Index\>** is replaced with **player\_ObjectBump**. 
-#
-### Standing on Object Variables
-* **player\_StandingOnObject\_Index**: Gets the Object index for the object the player is standing on. Gives the value NO\_VALUE if the player is not standing on an object
-* **player\_StandingOnObject\_\<Object Variable\>**: Gets the variable value of the Object the player is standing on. Works the same as [Object Variables](#object-variables) but the **Object_\<Object Index\>** is replaced with **player\_StandingOnObject**. 
 
 ---
 
 ## NPC Variables
-### NPC Variables
 * **NPC\_GetCount**: Displays the number of NPCs in your property.
 * **NPC\_Max\_Index**: Displays the maximum index for all the NPCs, which is basically the Count value minus 1.
 * **NPC\_\<NPC Index\>\_Angle**: Displays the angle for the NPC that Angel uses to calculate their rotation.
@@ -140,16 +127,6 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **NPC\_\<NPC Index\>\_TeamID**: Displays the team ID of the NPC.
 * **NPC\_\<NPC Index\>\_Target**: Displays the name of the player the NPC is targetting. If he is not fighting it displays NO\_VALUE.
 * **NPC\_\<NPC Index\>\_Pos\_\<x, y, z\>**: Displays the position of the NPC in x, y, z. Note that when an NPC is walking to a checkpoint his position of will be that of the checkpoint.
-#
-### NPC Shot Variables
-* **player\_NPCShot\_Index**: Gets the NPC index for the NPC the player last shot. Gives the value NO\_VALUE if no NPC has been shot. 
-* **[player\_NPCShot\_\<NPC Variable\>](player_NPCShot)**: Gets the variable value of the NPC the player last shot. Works the same as [NPC Variables](#npc-variables) but the **NPC_\<NPC Index\>** is replaced with **player\_NPCShot**. 
-
-
-#
-### NPC Bump Variables
-* **player\_NPCBump\_Index**: Gets the NPC index for the NPC the player last bumped or ran into. Gives the value NO\_VALUE if no NPC has been bumped into
-* **[player\_NPCBump\_\<NPC Variable\>](player_NPCBump)**: Gets the variable value of the NPC the player last bumped or ran into. Works the same as [NPC Variables](#npc-variables) but the **NPC_\<NPC Index\>** is replaced with **player\_NPCBump**. 
 
 ---
 
