@@ -28,6 +28,6 @@ Displaying the health of all NPCs between index 0 to 99 using a [Message Pickup]
 ## Condition Examples
 Adding Condition using [/changepickupcondition](/changepickupcondition).
 
-A condition that an NPC with an index stored inside the var_boss_index variable must have 0 health or less to enter the pickup with index <Pickup Index>.
+A condition that an NPC with an index stored inside the var_boss_index variable must have 0 health or less to enter the pickup with index \<Pickup Index\>.
 
 `/changepickupcondition <Pickup Index> NPC@/var_boss_index/Health <= 0`
