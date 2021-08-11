@@ -10,7 +10,7 @@
 
 ## Description
 
-Gets the variable value of the NPC the player last bumped or ran into. 
+Gets the variable value of the NPC the player last shot. 
 
 ---
 
