@@ -37,7 +37,7 @@ Other Variables
 
 * **[Vehicle@\<Vehicle Index or Variable\>/\<Vehicle Variable\>](Vehicle@)**: This function allows you to get the value of variables starting with Vehicle\_\<Vehicle Index\> by putting a variable instead of a number into \<Vehicle Index\>.
 * **player\_Vehicle\_Index**: Gets the Vehicle index of the Vehicle the player is in. Gives the value NO\_VALUE if a player is not in a vehicle.
-* **[player\_Vehicle\_\<Vehicle Variable Name\>]**: Gets the variable value of the Vehicle the player is in. Works the same as [Vehicle Variables](#vehicle-variables) but the **Vehicle_\<Vehicle Index\>** is replaced with **player\_Vehicle**. 
+* **[player\_Vehicle\_\<Vehicle Variable Name\>]**: Gets the variable value of the Vehicle the player is in. 
 
 
 ---
@@ -47,11 +47,11 @@ Other Variables
 
 * **[Object@/\<Object Index or Variable Name\>/\<Object Variable Name\>](Object@)**: This function allows you to get the value of variables starting with Object\_\<Object Index\> by putting a variable instead of a number into \<Object Index\>.
 * **player\_ObjectBump\_Index**: Gets the Object index for the object the player last bumped or ran into. Gives the value NO\_VALUE if no object has bumped into. 
-* **[player\_ObjectBump\_\<Object Variable\>**: Gets the variable value of the Object the player last bumped or ran into. Works the same as [Object Variables](#object-variables) but the **Object_\<Object Index\>** is replaced with **player\_ObjectBump**. 
+* **[player\_ObjectBump\_\<Object Variable\>**: Gets the variable value of the Object the player last bumped or ran into.
 * **player\_ObjectShot\_Index**: Gets the Object index for the object the player last shot. Gives the value NO\_VALUE if no object has been shot. 
-* **[player\_ObjectShot\_\<Object Variable\>]**: Gets the variable value of the Object the player last shot. Works the same as [Object Variables](#object-variables) but the **Object_\<Object Index\>** is replaced with **player\_ObjectShot**. 
+* **[player\_ObjectShot\_\<Object Variable\>]**: Gets the variable value of the Object the player last shot.
 * **[player\_StandingOnObject\_Index]**: Gets the Object index for the object the player is standing on. Gives the value NO\_VALUE if the player is not standing on an object
-* **[player\_StandingOnObject\_\<Object Variable\>]**: Gets the variable value of the Object the player is standing on. Works the same as [Object Variables](#object-variables) but the **Object_\<Object Index\>** is replaced with **player\_StandingOnObject**. 
+* **[player\_StandingOnObject\_\<Object Variable\>]**: Gets the variable value of the Object the player is standing on. 
 
 ---
 
