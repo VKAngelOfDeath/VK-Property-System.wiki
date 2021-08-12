@@ -65,12 +65,15 @@ Put with the **NPC\_\<NPC Index\>** part removed. The values are below:
 ## Example 1 - Respawn NPCs command
 
 Adding the NPC respawn pickup.
+
 `/addnpcrespawnpickup $command_argument_1$ $command_argument_2$`
 
 Making the command.
+
 `/changepickupcommand <NPC Respawn Pickup Index> npcrespawn`
 
 NPCs can now be respawned using:
+
 `/p npcrespawn <Min Index> <Max Index>`
 
 ---
