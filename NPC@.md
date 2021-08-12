@@ -12,9 +12,13 @@
 
 This function is an alternative to [NPC Variable Name List](Variable-Name-List#npc-variables) with only one major advantage compared to the others: It allows you to define the **\<NPC Index\>** and **\<NPC Variable Name\>** using another variable. 
 
+The function is supported in /debugmode 1-2 and returns errors/warnings if you enter invalid values into the function
+
 ---
 
 ## NPC Index
+
+For the **\<NPC Index\>** you can enter a number or variable name. If you enter a variable name the function will use the value of the variable name for the index. 
 
 ---
 
@@ -42,7 +46,9 @@ Put with the **NPC\_\<NPC Index\>** part removed. The values are below:
 * **Target**
 * **Pos\_\<x, y, z\>**
 
-Note: The function also allows you to add NPC_\<The Variables listed here\> if you prefer that. 
+Note: 
+* The function also allows you to add NPC_\<The Variables listed here\> if you prefer that. 
+* You can also enter a variable name into the function. If you do the function takes the value of that variable. If your variable doesn't store any of the above values, it will return an error in /debugmode 1-2
 
 ## Example 1 - Displaying the health of a range of NPCs
 Displaying the health of all NPCs between index 0 to 99 using a [Message Pickup](Property-Commands#message-pickups).
