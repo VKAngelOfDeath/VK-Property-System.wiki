@@ -35,5 +35,6 @@ After you buy a property you will receive a property ID that can be found in /my
 * [Property Variables guide](Property-Variables-Guide)
 * [Variable Name List](Variable-Name-List)
 * [Variable Function List](Variable-Function-List)
+* [Todo List](todo-list)
 
 ----
