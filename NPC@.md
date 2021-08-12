@@ -10,28 +10,34 @@
 
 ## Description
 
-This function allows you to get the value of variables starting with NPC\_\<NPC Index\> by putting a variable instead of a number into \<NPC Index\> of the NPC@ function.
+This function is an alternative to [NPC Variable Name List](Variable-Name-List#npc-variables)
 
 A list of NPC variables can be found here: [NPC Variable Name List](Variable-Name-List#npc-variables)
 
 ---
 
-## Usage
-Displaying the health of all NPCs between index 0 to 99 using a [Message Pickup](Property-Commands#message-pickups).
+## NPC Variable List
 
-`/addmsgpickup NPC Index: $server_i$. Health: $NPC@/server_i/Health$.`
+The **\<NPC Variable Name\>** used for this function are the NPC values found here: [NPC Variable Name List](Variable-Name-List#npc-variables)
 
-Creating the /addforpickup to enter the pickup for all server_i values between 0 to 99.
+Put with the **NPC\_\<NPC Index\>** part removed. The values are below: 
 
-`/addforpickup 0 99 <Message pickup Index>`
+* **Angle**
+* **Angle2**
+* **DeathTime**
+* **DetectedSomeone**
+* **DetectTime**
+* **FightTime**
+* **Immunity**
+* **Index**
+* **IsFighting**
+* **Health**
+* **Model**
+* **Name**
+* **RespawnTime**
+* **Speed**
+* **TeamID**
+* **Target**
+* **Pos\_\<x, y, z\>**
 
-
----
-
-
-## Condition Examples
-Adding Condition using [/changepickupcondition](/changepickupcondition).
-
-A condition that an NPC with an index stored inside the var_boss_index variable must have 0 health or less to enter the pickup with index \<Pickup Index\>.
-
-`/changepickupcondition <Pickup Index> NPC@/var_boss_index/Health <= 0`
+Note: The function also allows you to add NPC_\<The Variables listed here\> if you prefer that. 
