@@ -10,11 +10,7 @@
 
 ## Description
 
-Gets the variable value of a random player in the property. In cases where the property is empty the function will always give the value NO\_VALUE. 
-
-Allows you get values from a random player in your property. Returns NO\_VALUE if no player is found. For example: $player\_random\_name$ will display a random name of a player in your property. A good usage: /addvariablepickup var\_killer $random\_player\_name$ to save the name of a killer that is randomly selected so you can then use player@var\_killer/\<player\_variable\> to get any information about the killer.
- 
-
+Gets the variable value of a random player in the property. In cases where the property is empty, the function will always give the value NO\_VALUE. 
 ---
 
 ## Player Variable List
@@ -70,5 +66,17 @@ By simply replacing **player** with **player\_Random** like below:
 * **player\_Random\_World**
 ---
 
-## Example 1 - Test
+## Example 1 - Random Killer Selection
 
+Creating a variable that stores the name of a randomly selected killer.
+
+`/addvariablepickup var\_killer $random\_player\_name$`
+
+Sending a message to a message to everyone about the killer using [Message Pickups](Property-Commands#message-pickups) and [player@](player@).
+
+`/addmsgallpickup The killer is: $var\_killer$. His ping is: $player@var\_killer/ping$. His FPS is: $player@var\_killer/FPS$`
+
+Creating an /addtriggerpickup2 so that both pickups are triggered/entered when entering the /addtriggerpickup2.
+
+`/addtriggerpickup2 <Variable Pickup Index> <Msgall Pickup Index>`
+ 
