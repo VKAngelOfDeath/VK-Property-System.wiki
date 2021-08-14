@@ -5,7 +5,7 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 ---
 ## Player Functions
 
-* **[player\_\<player ID\>\_\<Player Variable Name\>](player_player ID_Name)**: 
+* **[player\_\<player ID\>\_\<Player Variable Name\>](player_player-ID_Name)**: 
 * **player@/\<player ID\>/\<Player Variable Name\>**: This function allows you to get the value of player\_\<player ID\>\_\<Player Variable Name\> by putting a variable instead of a number into \<player ID\>.
 * **[player2\_\<player Index\>\_\<player Variable Name\>]**: Same as player\_\<player ID\>\_\<Player Variable Name\> above but uses player\_index instead of player\_id!
 * **player2@/\<player Index or Variable Name\>/\<Player Variable\>**: This function works just like player@/\<player ID\>/\<Player Variable Name\> but it uses player\_index instead of player\_id. It also allows you to use a player's name or part of his name! 
