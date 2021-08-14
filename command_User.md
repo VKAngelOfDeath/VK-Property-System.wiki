@@ -66,3 +66,27 @@ By simply replacing **player** with **command_User** like below:
 * **command_User\_Weapon**
 * **command_User\_World**
 
+---
+## Example 1 - Creating /p bringall
+
+Creating a teleport pickup to teleport a player who enters the pickup to the command user. 
+
+`/addtelepickup2 $command_user_pos_x$ $command_user_pos_y$ $command_user_pos_z$`
+
+Displaying a message for when a player is brought [Message Pickup](Property-Commands#message-pickups).
+
+`/addmsgpickup $command_user_name_colored$ brought you to his location.`
+
+Creating a /addtriggerallpickup to make all players trigger the message pickup and the teleport when the /addtriggerallpickup is entered.
+
+`/addtriggerallpickup <Message Pickup Index> <Teleport Pickup Index>`
+
+Defines a command using 
+
+`/changepickupcommand <Addtriggerall Index> bringall`
+
+So that the /addtriggerallpickup is triggered when someone types /p bringall
+
+Changing the level of the /addtriggerallpickup to 4 so that only shared owners of the property with a level of 4 can use the command. 
+
+`/changepickuplevel <Addtriggerall Index> 4`
