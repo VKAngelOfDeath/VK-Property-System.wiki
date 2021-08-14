@@ -10,7 +10,7 @@
 
 ## Description
 
-This command allows you to get player variables of the latest player who typed a /p command. Only recommended to be used on pickups entered/triggered with /changepickupcommand.
+Gets the variable values of the player who last typed a /p command. Only recommended to be used on pickups entered/triggered with /changepickupcommand.
 
 ---
 
