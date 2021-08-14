@@ -77,7 +77,7 @@ Displaying a message for when a player is brought [Message Pickup](Property-Comm
 
 `/addmsgpickup $command_user_name_colored$ brought you to his location.`
 
-Creating a /addtriggerallpickup to make all players trigger the message pickup and the teleport when the /addtriggerallpickup is entered.
+Creating a /addtriggerallpickup to make all players trigger the message pickup and the teleport pickup when the /addtriggerallpickup is entered.
 
 `/addtriggerallpickup <Message Pickup Index> <Teleport Pickup Index>`
 
