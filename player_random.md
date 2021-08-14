@@ -4,7 +4,7 @@
 
 ## Syntax
 
-`player_ObjectBump_<Object Variable Name>`
+`player\_random\_\<Player Variable\>`
 
 ---
 
