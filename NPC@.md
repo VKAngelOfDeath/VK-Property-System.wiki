@@ -65,7 +65,7 @@ Put with the **NPC\_\<NPC Index\>** part removed. The values are below:
 
 Adding the NPC respawn pickup.
 
-`/addnpcrespawnpickup $command_argument_1$ $command_argument_2$`
+`/addnpcrespawnpickup $npc@command_argument_1/Index$ $npc@command_argument_2/Index$`
 
 Making the command.
 
