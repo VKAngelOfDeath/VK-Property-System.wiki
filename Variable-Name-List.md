@@ -66,7 +66,7 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 ## Command Variables
 
 * **command\_Argument\_Text**: Returns the command text of the latest thing entered in /p. If you enter /p say hello test test, the command text will be: hello test test. If you enter just /p say, the command text will be: NO\_VALUE.
-* **command\_Argument\_\<Number\>**: Returns a specific argument of the command. If you enter: /p get test. command\_argument\_0 = get. command\_argument\_1 = test. Everything else will be in this case NO\_VALUE.
+* **[command\_Argument\_\<Number\>](command_argument)**: Returns a specific argument of the command. If you enter: /p get test. command\_argument\_0 = get. command\_argument\_1 = test. Everything else will be in this case NO\_VALUE.
 
 ---
 ## Vehicle Variables
