@@ -19,8 +19,7 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 
 ## Command Functions
 
-
-* **[command\_User\_\<player variable\>](command_User)**: This command allows you get player variables of the latest player who typed a /p command. Only recommended to be used on pickups entered/triggered with /changepickupcommand. 
+* **[command\_User\_\<Player Variable Name\>](command_User)**: This command allows you get player variables of the latest player who typed a /p command. Only recommended to be used on pickups entered/triggered with /changepickupcommand. 
 
 ---
 ## Vehicle Variables
