@@ -61,7 +61,7 @@ The values are below:
 * You can also enter a variable name into the function. If you do, the function takes the value of that variable. If your variable doesn't store any of the above values, it will return an error in /debugmode 1-2
 
 ---
-## Example 1 - Respawn NPCs command
+## Example 1 - Respawn NPCs command (NOT NEEDED as an example move to command_arguments?)
 
 Adding the NPC respawn pickup.
 
