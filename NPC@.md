@@ -32,7 +32,9 @@ For the **\<NPC Index\>** you can enter a number or variable name. If you enter 
 
 ## NPC Variable List
 
-The **\<NPC Variable Name\>** used for this function are the NPC values found here: [NPC Variable Name List](Variable-Name-List#npc-variables) but with the **NPC\_\<NPC Index\>** part removed. The values are below: 
+The **\<NPC Variable Name\>** used for this function are the NPC values found here: [NPC Variable Name List](Variable-Name-List#npc-variables) but with the **NPC\_\<NPC Index\>** part removed. 
+
+The values are below: 
 
 * **Angle**
 * **Angle2**
