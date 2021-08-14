@@ -60,23 +60,9 @@ The variables names you can use are below:
 * The function also allows you to add NPC_\<The Variables listed above\> if you prefer that. 
 * You can also enter a variable name into the function. If you do, the function takes the value of that variable. If your variable doesn't store any of the above values, it will return an error in /debugmode 1-2
 
----
-## Example 1 - Respawn NPCs command (NOT NEEDED as an example move to command_arguments?)
-
-Adding the NPC respawn pickup.
-
-`/addnpcrespawnpickup $npc@command_argument_1/Index$ $npc@command_argument_2/Index$`
-
-Making the command.
-
-`/changepickupcommand <NPC Respawn Pickup Index> npcrespawn`
-
-NPCs can now be respawned using:
-
-`/p npcrespawn <Min Index> <Max Index>`
 
 ---
-## Example 2 - Displaying the health of a range of NPCs
+## Example 1 - Displaying the health of a range of NPCs
 Displaying the health of all NPCs between index 0 to 99 using a [Message Pickup](Property-Commands#message-pickups).
 
 `/addmsgpickup NPC Index: $server_i$. Health: $NPC@/server_i/Health$.`
