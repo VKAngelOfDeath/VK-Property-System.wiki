@@ -75,7 +75,7 @@ Creating a variable that stores the name of a randomly selected killer.
 
 Sending a message to a message to everyone about the killer using [Message Pickups](Property-Commands#message-pickups) and [player@](player@).
 
-`/addmsgallpickup The killer is: $var_killer$. His ping is: $player@var_killer/ping$. His FPS is: $player@var\_killer/FPS$`
+`/addmsgallpickup The killer is: $var_killer$. His ping is: $player@var_killer/ping$. His FPS is: $player@var_killer/FPS$`
 
 Creating an /addtriggerpickup2 so that both pickups are triggered/entered when entering the /addtriggerpickup2.
 
