@@ -62,7 +62,19 @@ The variables names you can use are below:
 
 
 ---
-## Example 1 - Displaying the health of a range of NPCs
+## Example 1 - Displaying the name of an NPC from a variable value
+
+Adding a variable pickup with a value of 5 that has to be entered/trigger once.
+
+`/addvariablepickup var_npc_index 5`
+
+Displaying the name of the NPC with index **var\_npc\_index** using a [Message Pickup](Property-Commands#message-pickups).
+
+`/addmsgpickup Name of the NPC: $NPC@/var_npc_index/Name$.`
+
+
+---
+## Example 2 - Displaying the health of a range of NPCs
 Displaying the health of all NPCs between index 0 to 99 using a [Message Pickup](Property-Commands#message-pickups).
 
 `/addmsgpickup NPC Index: $server_i$. Health: $NPC@/server_i/Health$.`
