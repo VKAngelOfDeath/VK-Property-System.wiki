@@ -10,7 +10,7 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **[player2\_\<Player Index\>\_\<player Variable Name\>](player2)**: Same as player\_\<player ID\>\_\<Player Variable Name\> above but uses player\_index instead of player\_id!
 * **[player2@/\<Player Index or Variable Name\>/\<Player Variable\>](player2@)**: This function works just like player@/\<player ID\>/\<Player Variable Name\> but it uses player\_index instead of player\_id. It also allows you to use a player's name or part of his name! 
 * **[player\_cond@/\<Argument 1\>/\<Argument 2\>/\<Argument 3\>/../\<Argument n-1\>/\<Argument n\>](player_cond@)**: The usage of this command is extremely advanced ignore it unless you want to know how to select a random player based on a certain condition. If you've used /changepickupcondition this command basically selects the name of a random player in the property in the same syntax as cond@ from /servervariablelist. The command returns NO\_VALUE if it can not find a player that meets the condition. Usage of this command is recommended with player@ or to check if there exists ONE player that meets a certain condition for example if you want to do a message saying everyone is dead. You could add the /changepickupcondition \<Pickup Index\> player\_cond@player\_isspawned/==/true == NO\_VALUE.
-* **[player\_random\_\<Player Variable\>](player_random)**: Gets the variable value of a random player in the property. 
+* **[player\_random\_\<Player Variable Name\>](player_random)**: Gets the variable value of a random player in the property. 
 
 ---
 
