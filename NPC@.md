@@ -57,9 +57,8 @@ Put with the **NPC\_\<NPC Index\>** part removed. The values are below:
 #
 
 **Note:** 
-* The function also allows you to add NPC_\<The Variables listed here\> if you prefer that. 
-* You can also enter a variable name into the function. If you do the function takes the value of that variable. If your variable doesn't store any of the above values, it will return an error in /debugmode 1-2
-
+* The function also allows you to add NPC_\<The Variables listed above\> if you prefer that. 
+* You can also enter a variable name into the function. If you do, the function takes the value of that variable. If your variable doesn't store any of the above values, it will return an error in /debugmode 1-2
 
 ---
 ## Example 1 - Respawn NPCs command
