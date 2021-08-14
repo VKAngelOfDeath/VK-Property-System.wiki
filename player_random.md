@@ -4,7 +4,7 @@
 
 ## Syntax
 
-`player_random_<Player Variable>`
+`player_random_<Player Variable Name>`
 
 ---
 
