@@ -24,7 +24,7 @@ Using a [Message Pickup](Property-Commands#message-pickups) to display the resul
 
 ## Example 2 - Addition with a variable
 
-Creating a variable using a [Variable Pickup](Property-Commands#variable-pickups that gets increased by 1 every time someone enters/trigger the pickup.
+Creating a variable using a [Variable Pickup](Property-Commands#variable-pickups) that gets increased by 1 every time someone enters/trigger the pickup.
 
 `/addchangevariablepickup var_val1 10`
 
