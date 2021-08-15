@@ -10,7 +10,7 @@
 
 ## Description
 
-Gets the variable value of a random player in the property. In cases where the property is empty, the function will always give the value NO\_VALUE. 
+Gets the variable values of the player with the entered ID from F5. If the player ID is not found or the player is not in the property the value NO_VALUE is the returned value. 
 
 ---
 
@@ -65,6 +65,13 @@ By simply replacing **player** with **player_\<Player ID\>** like below:
 * **player_\<Player ID\>\_WantedLevel**
 * **player_\<Player ID\>\_Weapon**
 * **player_\<Player ID\>\_World**
+
 ---
+
+## Example
+
+The health of a player with ID 5 can be displayed using a [Message Pickup](Property-Commands#message-pickups).
+
+`/addmsgpickup $player_5_health$`
 
  
