@@ -18,6 +18,7 @@ Returns the text true if the player has the property upgrade **<ID>** otherwise 
 Displaying the variable using a [Message Pickup](Property-Commands#Upgrade-Commands).
 
 Displays if a player has upgrade ID 5.
+
 `/addmsgpickup player_Has_PropUpgrade_5`
 
 See [Upgrade Commands](Property-Commands#Upgrade-Commands) for a list of upgrade commands. 
