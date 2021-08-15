@@ -10,7 +10,9 @@
 
 ## Description
 
-Gets the variable values of the player with the entered property joining index. Index 0 is assigned to the first player who enters the property after it has been empty, index 1 the second one, etc. If the player is not found or the player is not in the property the value NO_VALUE is the returned value. 
+Gets the variable values of a player with the index you enter into the function. Index 0 always means the first player to enter the property after it has been empty, Index 1 means the second player who entered, etc...
+
+If the player is not found or the player is not in the property the value NO_VALUE is the returned value. 
 
 ---
 
