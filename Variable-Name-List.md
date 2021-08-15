@@ -157,7 +157,6 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **Pickup\_Value**: Displays if the value stored inside your pickup what the value stores differ from pickup type to pickup type, but it's usually the thing you put into /add...pickup. There are 120+ types so if you need any details ask VK.Angel.OfDeath.
 
 
-* **Pickup\_\<Pickup Index\>\_\<Pickup Variable\>**: This command allows you to execute the same functions as above but with a different pickup index than that of the pickup you enter. Example: Pickup\_10\_Model displays the model of pickup index 10!
 
 ---
 
