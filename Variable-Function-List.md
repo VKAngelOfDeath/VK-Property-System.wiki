@@ -60,14 +60,14 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 
 ## Other Functions
 
-* **Add@/\<Value 1 or Variable 1\>/\<Value 2 or Variable 2\>/../\<Value n-1 or Variable n-1\>/\<Value n or Variable n\>**: Sums together the values or variables you want. You can enter as many needed. The function shows in /debugmode!
-* **Cond@/\<Argument 1\>/\<Argument 2\>/\<Argument 3\>/../\<Argument n-1\>/\<Argument n\>**: Basically the same as /changepickupcondition but you have to add / instead of space! This can used in /changepickupconditions to make more advanced conditions, not recommended unless you require a very special condition! Do not use any space in your condition. Returns true/false
-* **Date\_\<Argument\>@\<Time\>**: Returns a text format of the time you enter into the function. Available formats: date\_week\_day (The week starts at 0 = Sunday, 1 = Monday, etc ..), date\_month.
-* **Neg@/\<Value or Variable\>**: This command basically performs a multiplication of -1 on the value/variable. What that means is that: -1 turns into 1. Similarly, 10 turns into -10 and so on. Can be useful if want to do substraction with variables in /addchangevariablepickup and you prefer to not use sub@. The function shows in /debugmode!
-* **Random@/\<Value Start or Variable Start\>/\<Value End or Variable End\>/**: Like Random\_\<Value Start\>\_\<Value End\> but got support for variables!
+* ** [Add@/\<Value 1 or Variable 1\>/\<Value 2 or Variable 2\>/../\<Value n-1 or Variable n-1\>/\<Value n or Variable n\>](add@)**: Sums together the values or variables you want. You can enter as many needed. The function shows in /debugmode!
+* **[Cond@/\<Argument 1\>/\<Argument 2\>/\<Argument 3\>/../\<Argument n-1\>/\<Argument n\>](cond@)**: Basically the same as /changepickupcondition but you have to add / instead of space! This can used in /changepickupconditions to make more advanced conditions, not recommended unless you require a very special condition! Do not use any space in your condition. Returns true/false
+* **[Date\_\<Argument\>@\<Time\>](date@)**: Returns a text format of the time you enter into the function. Available formats: date\_week\_day (The week starts at 0 = Sunday, 1 = Monday, etc ..), date\_month.
+* **[Neg@/\<Value or Variable\>](neg@)**: This command basically performs a multiplication of -1 on the value/variable. What that means is that: -1 turns into 1. Similarly, 10 turns into -10 and so on. Can be useful if want to do substraction with variables in /addchangevariablepickup and you prefer to not use sub@. The function shows in /debugmode!
+* **[Random@/\<Value Start or Variable Start\>/\<Value End or Variable End\>/](random@)**: Like Random\_\<Value Start\>\_\<Value End\> but got support for variables!
 * **Sub@/\<Value Start or Variable Start\>/\<Value 2 or Variable 2\>/../\<Value n-1 or Variable n-1\>/\<Value n or Variable n\>**: Subtracts the other values/variables from the first value that is entered. The function shows in /debugmode!
 * **Time\_\<Argument\>@\<Time\>**: Returns a text format of the time. Available formats: time\_seconds, time\_minutes, time\_hours, time\_days, time\_text (day, hour, minute and second in one), time\_daily\_job (Used in /jobs), time\_race (Minute:Seconds format).
-* **Value@\<Variable Name Start\>/\<Added String or Variable\>/..**: Returns the value of the variable formed by the text. The first argument needs to start with var\_test and can only be a string. Examples: value@var\_test\_/var\_index/\_test assuming var\_index = 5. Gives you the value of var\_test\_5\_test. Useful for arrays. 
+* **[Value@\<Variable Name Start\>/\<Added String or Variable\>/..](value@)**: Returns the value of the variable formed by the text. The first argument needs to start with var\_test and can only be a string. Examples: value@var\_test\_/var\_index/\_test assuming var\_index = 5. Gives you the value of var\_test\_5\_test. Useful for arrays. 
 
 ---
 
