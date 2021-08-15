@@ -10,7 +10,7 @@
 
 ## Description
 
-This function is used to select a random player in the property based on the inputted condition. The function gives the value NO_VALUE if it can not find a player that meets the condition. 
+Gets the name of a random player selected from the players in the property that meets the condition entered into the function. The function gives the value NO_VALUE if it can not find a player that meets the condition. 
 
 The inputs to the command are similar to [cond@](cond@). 
 
