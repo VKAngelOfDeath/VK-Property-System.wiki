@@ -18,7 +18,7 @@ Gets the sum of all numbers you enter into the function. You can enter as many n
 
 Using a [Message Pickup](Property-Commands#message-pickups) to display the result of 10+5.
 
-`/addmsgpickup 10+5 = $add@10/5`
+`/addmsgpickup 10+5 = $add@10/5$`
 
 The result will be 15. 
 
@@ -28,7 +28,7 @@ The result will be 15.
 
 Using a [Message Pickup](Property-Commands#message-pickups) to display the result of 10+5+4.
 
-`/addmsgpickup 10+5+4 = $add@10/5/4`
+`/addmsgpickup 10+5+4 = $add@10/5/4$`
 
 The result will be 19. 
 
@@ -42,5 +42,5 @@ Creating a variable using a [Variable Pickup](Property-Commands#variable-pickups
 
 Using a [Message Pickup](Property-Commands#message-pickups) to display the result of 10+var_val1+1.
 
-`/addmsgpickup 10+var_val1+1 = $add@10/var_val1/1`
+`/addmsgpickup 10+var_val1+1 = $add@10/var_val1/1$`
 
