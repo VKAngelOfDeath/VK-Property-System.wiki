@@ -60,7 +60,7 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 
 ## Other Functions
 
-* **[Add@/\<Value 1 or Variable 1\>/\<Value 2 or Variable 2\>/../\<Value n-1 or Variable n-1\>/\<Value n or Variable n\>](add@)**: Sums together the values or variables you want. You can enter as many needed. The function shows in /debugmode!
+* **[Add@/\<Value 1\>/\<Value 2\>/../\<Value n-1\>/\<Value n\>](add@)**: Gets the sum of all numbers you enter into the function.
 * **[Cond@/\<Argument 1\>/\<Argument 2\>/\<Argument 3\>/../\<Argument n-1\>/\<Argument n\>](cond@)**: This function is an alternative to /changepickupcondition. It gives the value true if a condition is true, otherwise it gives the value false.
 * **[Date\_\<Argument\>@\<Time\>](date@)**: Returns a text format of the time you enter into the function. Available formats: date\_week\_day (The week starts at 0 = Sunday, 1 = Monday, etc ..), date\_month.
 * **[Neg@/\<Value or Variable\>](neg@)**: This command basically performs a multiplication of -1 on the value/variable. What that means is that: -1 turns into 1. Similarly, 10 turns into -10 and so on. Can be useful if want to do substraction with variables in /addchangevariablepickup and you prefer to not use sub@. The function shows in /debugmode!
