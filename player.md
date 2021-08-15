@@ -4,7 +4,7 @@
 
 ## Syntax
 
-`player_\<Player ID\>_<Player Variable Name>`
+`player_<Player ID>_<Player Variable Name>`
 
 ---
 
