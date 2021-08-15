@@ -10,7 +10,7 @@
 
 ## Description
 
-Gets the variable values of the player with the entered property joining index. Index 0 is assigned to the first player who enters the property after a reset, index 1 the second one, etc. If the player is not found or the player is not in the property the value NO_VALUE is the returned value. 
+Gets the variable values of the player with the entered property joining index. Index 0 is assigned to the first player who enters the property after it has been empty, index 1 the second one, etc. If the player is not found or the player is not in the property the value NO_VALUE is the returned value. 
 
 ---
 
@@ -70,6 +70,6 @@ By simply replacing **player** with **player2_\<Player Index\>** like below:
 
 ## Example
 
-The health of a player with index 3 (the third player to enter the property after a reset) can be displayed using a [Message Pickup](Property-Commands#message-pickups).
+The health of a player with index 3 (the third player to enter the property after it has been empty) can be displayed using a [Message Pickup](Property-Commands#message-pickups).
 
 `/addmsgpickup $player2_3_health$`
