@@ -33,7 +33,7 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 
 
 * **[Object@/\<Object Index or Variable Name\>/\<Object Variable Name\>](Object@)**: This function allows you to get the value of variables starting with Object\_\<Object Index\> by putting a variable instead of a number into \<Object Index\>.
-* **player\_ObjectBump\_Index**: Gets the Object index for the object the player last bumped or ran into. Gives the value NO\_VALUE if no object has bumped into. 
+* **player\_ObjectBump\_Index**: Gets the Object index for the object the player last bumped or ran into. Gives the value NO\_VALUE if no object has been bumped into. 
 * **[player\_ObjectBump\_\<Object Variable\>](player_ObjectBump)**: Gets the variable value of the Object the player last bumped or ran into.
 * **player\_ObjectShot\_Index**: Gets the Object index for the object the player last shot. Gives the value NO\_VALUE if no object has been shot. 
 * **[player\_ObjectShot\_\<Object Variable\>](player_ObjectShot)**: Gets the variable value of the Object the player last shot.
