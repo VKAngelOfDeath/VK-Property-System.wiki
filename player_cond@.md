@@ -34,6 +34,7 @@ You want to select a random team member of team ID 5 using [Message Pickups](Pro
 ## Example 2 - Check so no one is AFK
 
 A condition all players must not be AFK to enter a pickup
+
 `/changepickupcondition <Pickup Index> player_cond@player_away/==/true == NO_VALUE`
 
 If player_cond@ returns the name of a player it means that at least one person is AFK. 
