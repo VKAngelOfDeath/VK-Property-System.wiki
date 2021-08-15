@@ -10,7 +10,7 @@
 
 ## Description
 
-Gets the variable values of the player with the entered ID from F5. If the player ID is not found or the player is not in the property the value NO_VALUE is the returned value. 
+Gets the variable values of a player with the ID you enter into the function. You can find the ID of a player by holding F5 and checking the player list. If the player ID is not found or the player is not in the property the value NO_VALUE is the returned value. 
 
 ---
 
