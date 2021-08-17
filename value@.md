@@ -59,7 +59,7 @@ Now we have the values of var_test[0] to var_test[10] set to 10.
 
 Next we use value@ to display the value of var_test[0] to var_test[10]
 
-`/addmsgpickup Value of var_test[$server_i$]: $value@var_test/var_test/[/server_i/]$`
+`/addmsgpickup Value of var_test[$server_i$]: $value@var_test/var_test[/server_i/]$`
 
 Which will send 10 messages displaying the value of var_test[0] to var_test[10].
 
