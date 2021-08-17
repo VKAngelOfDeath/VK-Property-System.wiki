@@ -156,12 +156,24 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **Pickup\_Upgrade**: Displays if the /changepickupupgrade of the pickup that was entered. Default value: 0.
 * **Pickup\_Value**: Displays if the value stored inside your pickup what the value stores differ from pickup type to pickup type, but it's usually the thing you put into /add...pickup. There are 120+ types so if you need any details ask VK.Angel.OfDeath.
 
+---
 
+## Date Variables
+* **Date\_Sec**: Displays the second of the day.
+* **Date\_Min**: Displays the minute of the day.
+* **Date\_Hour**: Displays the hour of the day. 
+* **Date\_Week\_Day**: Displays the day of the week (Monday to Sunday).
+* **Date\_Week\_Day\_Num**: Displays the weekday in number format between 0 to 6 where Sunday is the start of the week. 0 = Sunday. 6 = Saturday. 
+* **Date\_Day**: Displays the day of the month. 
+* **Date\_Month**: Display the month in text format (January to December). 
+* **Date\_Month\_Num**: Displays the month in number format between 0 to 11. 0 = January. 11 = December.
+* **Date\_Year_Day**: Displays the day of the year. 
+* **Date\_Year**: Displays the year.
+* **Date\_Text**: Displays a text of the date in the same format as /lastjoined and /time.
 
 ---
 
 ## Other Variables
-* **Date\_\<Argument\>**: Returns a text format of current date. Available formats: date\_sec, date\_min, date\_hour, date\_week\_day, date\_week\_day\_num (The week starts at 0 = Sunday, 1 = Monday, etc ..), date\_day, date\_month, date\_month\_num (0-11. 0 = january), date\_year\_day, date\_year, date\_text (/time and /lastjoined format).
 * **Random\_\<Value Start\>\_\<Value End\>**: Allows you to get a random value between start and end! There is a max value to this command do not enter too high numbers
 * **Server\_i**: This is a variable used only in /addforpickup the value is not accurate unless the variable is used only inside a variable pickup. For each repeat in /addforpickup this value increases by one (starting from \<Start Value\> and ends at \<End Value\>). If you do /addmsgpickup $server\_i$ and then put it inside a /addforpickup 50 100 \<Pickup Index\>. You will get 51 messages first message starting at 50 and the last one ending at 100.
 * **Server\_Time**: Returns a time value that increases for every second that passes.
