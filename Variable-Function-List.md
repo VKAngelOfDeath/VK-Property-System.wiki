@@ -56,18 +56,32 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **[Pickup@/\<Pickup Index\>/\<Pickup Variable Name\>](Pickup@)**: This function allows you to get the value of variables starting with Pickup\_\<Pickup Index\> by putting a variable instead of a number into \<Pickup Index\>.
 * **Pickup\_\<Pickup Index\>\_\<Pickup Variable\>**: This command allows you to execute the same functions as above but with a different pickup index than that of the pickup you enter. Example: Pickup\_10\_Model displays the model of pickup index 10!
 
+
+---
+
+## Date & Time Functions
+* **Date\_Week\_Day@<Value>**: Displays the day of the week (Monday to Sunday) depending on the input value 0 to 6. 
+* **Date\_Month@\<Value\>**: Display the month in text format (January to December) depending on the input value 0 to 11. 
+* **[time\_Text@\<Time\>](time_Text)**: Displays the number of seconds entered into \<Time\> in a text format telling you how many days, hours, minutes, and seconds it covers. 
+* **time\_Days@\<Time\>**:
+* **time\_Hour@\<Time\>**:
+* **time\_Minutes@\<Time\>**:
+* **time\_Seconds@\<Time\>**:
+* **time\_Race@\<Time\>**: Displays the number of seconds entered into \<Time\> in "Minutes:Seconds" format commonly used in races. 
+* **time\_daily\_job@\<Job Start Time\>**: Used in /jobs with a limited amount of jobs that reset every 24 hours to tell you how many hours, minutes, and seconds are remaining until you can start your next job based on the server_time 
+
+* **[Time\_\<Argument\>@\<Time\>](time@)**: Returns a text format of the time. Available formats: time\_seconds, time\_minutes, time\_hours, time\_days, time\_text (day, hour, minute and second in one), time\_daily\_job (Used in /jobs), time\_race (Minute:Seconds format).
+
 ---
 
 ## Other Functions
 
 * **[Add@/\<Value 1\>/\<Value 2\>/../\<Value n-1\>/\<Value n\>](add@)**: Gets the sum of all numbers you enter into the function.
 * **[Cond@/\<Argument 1\>/\<Argument 2\>/\<Argument 3\>/../\<Argument n-1\>/\<Argument n\>](cond@)**: This function is an alternative to /changepickupcondition. It gives the value true if a condition is true, otherwise it gives the value false.
-* **[Date\_\<Argument\>@\<Time\>](date@)**: Returns a text format of the time you enter into the function. Available formats: date\_week\_day (The week starts at 0 = Sunday, 1 = Monday, etc ..), date\_month.
 * **[Neg@/\<Value\>](neg@)**: Performs a multiplication of -1 on the value you enter into the command basically turning a negative number into a positive or a positive into a negative.
 * **Random\_\<Value Start\>\_\<Value End\>**: Allows you to get a random value between start and end! There is a max value to this command do not enter too high numbers
 * **[Random@/\<Value Start or Variable Start\>/\<Value End or Variable End\>/](random@)**: Like Random\_\<Value Start\>\_\<Value End\> but got support for variables!
 * **[Sub@/\<Start Value\>/\<Value 1\>/../\<Value n-1\>/\<Value n\>](sub@)**: Subtracts all the numbers you enter into the function from the start value. 
-* **[Time\_\<Argument\>@\<Time\>](time@)**: Returns a text format of the time. Available formats: time\_seconds, time\_minutes, time\_hours, time\_days, time\_text (day, hour, minute and second in one), time\_daily\_job (Used in /jobs), time\_race (Minute:Seconds format).
 * **[Value@\<Variable Name Start\>/\<Added String or Variable\>/..](value@)**: Returns the value of the variable formed by the text. The first argument needs to start with var\_test and can only be a string. Examples: value@var\_test\_/var\_index/\_test assuming var\_index = 5. Gives you the value of var\_test\_5\_test. Useful for arrays. 
 
 ---
