@@ -54,7 +54,7 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 ## Pickup Functions
 
 * **[Pickup@/\<Pickup Index\>/\<Pickup Variable Name\>](Pickup@)**: This function allows you to get the value of variables starting with Pickup\_\<Pickup Index\> by putting a variable instead of a number into \<Pickup Index\>.
-* **Pickup\_\<Pickup Index\>\_\<Pickup Variable\>**: This command allows you to execute the same functions as above but with a different pickup index than that of the pickup you enter. Example: Pickup\_10\_Model displays the model of pickup index 10!
+* **[Pickup\_\<Pickup Index\>\_\<Pickup Variable\>](Pickup)**: Gets the variable values of a pickup with the Index you enter into the function.
 
 
 ---
