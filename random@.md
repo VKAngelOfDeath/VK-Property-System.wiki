@@ -10,7 +10,7 @@
 
 ## Description
 
-Similar to [Random\_\<Value Start\>\_\<Value End\>](random) but you put variable names into the function and use their value as \<Value Start\> and \<Value End\>. 
+Similar to [Random\_\<Value Start\>\_\<Value End\>](random) but you put variable names into the function and use their value as **\<Value Start\>** and **\<Value End\>**. 
 
 ---
 
