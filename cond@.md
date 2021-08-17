@@ -45,10 +45,10 @@ The second condition requires a player to have upgrade 3 and 4 to enter a pickup
 
 `/changepickupcondition <Pickup Index> player_Has_PropUpgrade_3 == true AND player_Has_PropUpgrade_4 == true`
 
-Now if we want a condition where a have either needs to have upgrade 1 and 2, or 3 and 4 the following condition would not work.
+Now if we want a condition where you either needs to have upgrade 1 and 2, or 3 and 4 the following condition would not work.
 
 `(WRONG) /changepickupcondition <Pickup Index> player_Has_PropUpgrade_1 == true AND player_Has_PropUpgrade_2 == true OR player_Has_PropUpgrade_3 == true AND player_Has_PropUpgrade_4 == true`
 
-Instead we need to divide it up into two cond@ as follows
+Because it would not know which order to evaluate the AND and OR. Instead, we need to divide it up into two cond@ as follows
 
 `/changepickupcondition <Pickup Index> cond@player_Has_PropUpgrade_1/==/true/AND/player_Has_PropUpgrade_2 == true OR cond@player_Has_PropUpgrade_3/==/true/AND/player_Has_PropUpgrade_4 == true`
