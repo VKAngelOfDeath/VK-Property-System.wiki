@@ -1,5 +1,3 @@
-Examples: value@var\_test\_/var\_index/\_test assuming var\_index = 5. Gives you the value of var\_test\_5\_test. Useful for arrays. 
-
 * [Variable Function List](Variable-Function-List)
 
 ---
