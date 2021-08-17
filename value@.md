@@ -55,7 +55,7 @@ Creating an /addforpickup to trigger the variable pickup 10 times with a value o
 
 `/addforpickup 0 10 <Variable Pickup Index>`
 
-Now we values of var_test[0] to var_test[10] set to 10.
+Now we have the values of var_test[0] to var_test[10] set to 10.
 
 Next we use value@ to display the value of var_test[0] to var_test[10]
 
