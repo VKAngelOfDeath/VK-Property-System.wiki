@@ -76,7 +76,7 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **Random\_\<Value Start\>\_\<Value End\>**: Allows you to get a random value between start and end! 
 * **Random@/\<Value Start\>/\<Value End\>/**: Like Random\_\<Value Start\>\_\<Value End\> but got support for variables entered into 
 * **[Sub@/\<Start Value\>/\<Value 1\>/../\<Value n-1\>/\<Value n\>](sub@)**: Subtracts all the numbers you enter into the function from the start value. 
-* **[Value@\<Variable Name Start\>/\<Added String or Variable\>/..](value@)**: Returns the value of the variable formed by the text.
+* **[Value@\<Variable Name Start\>/\<Added String or Variable Name\>/..](value@)**: Returns the value of the variable name formed by the text.
 
 ---
 
