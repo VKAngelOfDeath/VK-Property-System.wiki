@@ -75,8 +75,8 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **[Add@/\<Value 1\>/\<Value 2\>/../\<Value n-1\>/\<Value n\>](add@)**: Gets the sum of all numbers you enter into the function.
 * **[Cond@/\<Argument 1\>/\<Argument 2\>/\<Argument 3\>/../\<Argument n-1\>/\<Argument n\>](cond@)**: This function is an alternative to /changepickupcondition. It gives the value true if a condition is true, otherwise it gives the value false.
 * **[Neg@/\<Value\>](neg@)**: Performs a multiplication of -1 on the value you enter into the command basically turning a negative number into a positive or a positive into a negative.
-* **[Random\_\<Value Start\>\_\<Value End\>](random)**: Allows you to get a random value between start and end! 
-* **[Random@/\<Value Start\>/\<Value End\>/](random@)**: Like Random\_\<Value Start\>\_\<Value End\> but got support for variables entered into 
+* **[Random\_\<Value Start\>\_\<Value End\>](random)**: Gets a random value between \<Value Start\> and \<Value End\>. Values must be a number.
+* **[Random@/\<Value Start\>/\<Value End\>/](random@)**: Similar to Random\_\<Value Start\>\_\<Value End\> but you put variable names into the function and use their value as \<Value Start\> and \<Value End\>. 
 * **[Sub@/\<Start Value\>/\<Value 1\>/../\<Value n-1\>/\<Value n\>](sub@)**: Subtracts all the numbers you enter into the function from the start value. 
 * **[Value@\<Variable Name Start\>/\<Added String or Variable Name\>/..](value@)**: Gets the value of the variable name formed by the text.
 
