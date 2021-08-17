@@ -28,11 +28,11 @@ Using a [Message Pickups](Property-Commands#message-pickups) to display the resu
 
 The result will be in order: 
 
-`"0 Days. 0 Hours. 0 Minutes. 50 Seconds."`
+`0 Days. 0 Hours. 0 Minutes. 50 Seconds.`
 
-`"0 Days. 0 Hours. 1 Minutes. 2 Seconds."`
+`0 Days. 0 Hours. 1 Minutes. 2 Seconds.`
 
-`"1 Days. 0 Hours. 1 Minutes. 10 Seconds."`
+`1 Days. 0 Hours. 1 Minutes. 10 Seconds.`
 
 ---
 
@@ -55,6 +55,7 @@ Using a [Message Pickups](Property-Commands#message-pickups) to display the resu
 `/addmsgpickup DAY:HOUR:MINUTE:SECOND - $time\_Days@86470$:$time\_Hours@86470$:$time\_Minutes@86470$:$time\_Seconds@86470$`
 
 The result will be:
-"DAY:HOUR:MINUTE:SECOND - 1:0:1:10"
+
+`DAY:HOUR:MINUTE:SECOND - 1:0:1:10`
 
 ---
