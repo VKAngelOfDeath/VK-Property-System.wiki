@@ -25,8 +25,11 @@ Using a [Message Pickups](Property-Commands#message-pickups) to display the resu
 `/addmsgpickup $time\_text@86470$`
 
 The result will be in order: 
+
 "0 Days. 0 Hours. 0 Minutes. 50 Seconds."
+
 "0 Days. 0 Hours. 1 Minutes. 2 Seconds."
+
 "1 Days. 0 Hours. 1 Minutes. 10 Seconds."
 
 ---
