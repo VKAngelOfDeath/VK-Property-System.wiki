@@ -1,6 +1,3 @@
-Similar to Random_<Value Start>_<Value End> but you put variable names into the function and use their value as <Value Start> and <Value End>.
-
-
 * [Variable Function List](Variable-Function-List)
 
 ---
