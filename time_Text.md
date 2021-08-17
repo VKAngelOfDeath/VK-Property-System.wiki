@@ -4,7 +4,7 @@
 
 ## Syntax
 
-`time\_Text@\<Seconds\>`
+`time_Text@<Seconds>`
 
 ---
 
