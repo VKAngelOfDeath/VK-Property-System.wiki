@@ -18,6 +18,6 @@ Similar to [Random\_\<Value Start\>\_\<Value End\>](random) but you put variable
 
 Using a [Message Pickup](Property-Commands#message-pickups) to display the result.
 
-`/addmsgpickup Random pickup Index: $random@0/pickup_max_index`
+`/addmsgpickup Random pickup Index: $random@0/pickup_max_index$`
 
 The result will be between 0 to [Pickup_Max_Index](Variable-Name-List#pickup-variables)
