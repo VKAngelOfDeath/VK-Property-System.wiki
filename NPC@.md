@@ -10,7 +10,7 @@
 
 ## Description
 
-This function is an alternative to [NPC Variable Name List](Variable-Name-List#npc-variables) with only one major advantage compared to the others: It allows you to define the **\<NPC Index\>** and **\<NPC Variable Name\>** using another variable. 
+This function is an alternative to [NPC Variable Name List](Variable-Name-List#npc-variables) with only one major advantage compared to the others: It allows you to define the **\<NPC Index\>** and **\<NPC Variable Name\>** using a variable. 
 
 The function is supported in /debugmode 1-2 and returns errors/warnings if you enter invalid values into the function
 
