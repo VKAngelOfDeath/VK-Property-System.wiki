@@ -60,7 +60,7 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 ---
 
 ## Date & Time Functions
-* **Date\_Week\_Day@<Value>**: Displays the day of the week (Monday to Sunday) depending on the input value 0 to 6. 
+* **Date\_Week\_Day@\<Value\>**: Displays the day of the week (Monday to Sunday) depending on the input value 0 to 6. 
 * **Date\_Month@\<Value\>**: Display the month in text format (January to December) depending on the input value 0 to 11. 
 * **[time\_Text@\<Sconds\>](time_Text)**: This function takes the value \<Seconds\> and converts it into a text displaying how many days, hours, minutes and extra seconds you can turn it into.
 * **time\_Race@\<Time\>**: Displays the number of seconds entered into \<Time\> in "Minutes:Seconds" format commonly used in races. 
