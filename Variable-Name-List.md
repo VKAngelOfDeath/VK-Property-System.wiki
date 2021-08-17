@@ -6,6 +6,7 @@
 - [Object Variables](#object-variables)
 - [NPC Variables](#npc-variables)
 - [Pickup Variables](#pickup-variables)
+- [Date Variables](#date-variables)
 - [Other Variables](#other-variables)
 
 
