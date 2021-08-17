@@ -133,7 +133,6 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 ## Pickup Variables
 * **Pickup\_GetCount**: Displays the number of pickups in your property.
 * **Pickup\_Max\_Index**: Displays the maximum index for all the pickups, which is basically the Count value minus 1.
-
 * **Pickup\_Alpha**: Displays the alpha for the pickup that was entered.
 * **Pickup\_Cash**: Displays /changepickupcash of a pickup. Default value: 0.
 * **Pickup\_Command**: Displays /changepickupcommand of a pickup. Default value: NO\_VALUE.
@@ -144,15 +143,10 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **Pickup\_Index**: Displays the index for the pickup that was entered.
 * **Pickup\_Key**: Displays the /changepickupkey for the pickup that was entered. Default value: 0.
 * **Pickup\_Limit**: Displays the /changepickuplimit for the pickup that was entered. Default value: 0.
-
 * **Pickup\_Level**: Displays the /changepickuplevel for the pickup that was entered. Default value: 0.
 * **Pickup\_Locked**: Displays if the pickup is locked or not. Default value: 0.
 * **Pickup\_Model**: Displays if the model of the pickup that was entered.
-
-
 * **Pickup\_Pos\_\<x, y, z\>**: Displays the position of the Pickup in x, y, z.
-
-
 * **Pickup\_State**: Displays if the /changepickupstate of the pickup that was entered. Default value: 0.
 * **Pickup\_Upgrade**: Displays if the /changepickupupgrade of the pickup that was entered. Default value: 0.
 * **Pickup\_Value**: Displays if the value stored inside your pickup what the value stores differ from pickup type to pickup type, but it's usually the thing you put into /add...pickup. There are 120+ types so if you need any details ask VK.Angel.OfDeath.
