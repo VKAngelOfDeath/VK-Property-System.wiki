@@ -174,7 +174,6 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 ---
 
 ## Other Variables
-* **Random\_\<Value Start\>\_\<Value End\>**: Allows you to get a random value between start and end! There is a max value to this command do not enter too high numbers
 * **Server\_i**: This is a variable used only in /addforpickup the value is not accurate unless the variable is used only inside a variable pickup. For each repeat in /addforpickup this value increases by one (starting from \<Start Value\> and ends at \<End Value\>). If you do /addmsgpickup $server\_i$ and then put it inside a /addforpickup 50 100 \<Pickup Index\>. You will get 51 messages first message starting at 50 and the last one ending at 100.
 * **Server\_Time**: Returns a time value that increases for every second that passes.
 
