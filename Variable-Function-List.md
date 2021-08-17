@@ -37,7 +37,7 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **[player\_ObjectBump\_\<Object Variable\>](player_ObjectBump)**: Gets the variable value of the Object the player last bumped or ran into.
 * **player\_ObjectShot\_Index**: Gets the Object index for the object the player last shot. Gives the value NO\_VALUE if no object has been shot. 
 * **[player\_ObjectShot\_\<Object Variable\>](player_ObjectShot)**: Gets the variable value of the Object the player last shot.
-* **[player\_StandingOnObject\_Index]**: Gets the Object index for the object the player is standing on. Gives the value NO\_VALUE if the player is not standing on an object
+* **player\_StandingOnObject\_Index**: Gets the Object index for the object the player is standing on. Gives the value NO\_VALUE if the player is not standing on an object
 * **[player\_StandingOnObject\_\<Object Variable\>](player_StandingOnObject)**: Gets the variable value of the Object the player is standing on. 
 
 ---
@@ -73,10 +73,10 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **[Add@/\<Value 1\>/\<Value 2\>/../\<Value n-1\>/\<Value n\>](add@)**: Gets the sum of all numbers you enter into the function.
 * **[Cond@/\<Argument 1\>/\<Argument 2\>/\<Argument 3\>/../\<Argument n-1\>/\<Argument n\>](cond@)**: This function is an alternative to /changepickupcondition. It gives the value true if a condition is true, otherwise it gives the value false.
 * **[Neg@/\<Value\>](neg@)**: Performs a multiplication of -1 on the value you enter into the command basically turning a negative number into a positive or a positive into a negative.
-* **Random\_\<Value Start\>\_\<Value End\>**: Allows you to get a random value between start and end! There is a max value to this command do not enter too high numbers
-* **[Random@/\<Value Start or Variable Start\>/\<Value End or Variable End\>/](random@)**: Like Random\_\<Value Start\>\_\<Value End\> but got support for variables!
+* **Random\_\<Value Start\>\_\<Value End\>**: Allows you to get a random value between start and end! 
+* **Random@/\<Value Start\>/\<Value End\>/**: Like Random\_\<Value Start\>\_\<Value End\> but got support for variables entered into 
 * **[Sub@/\<Start Value\>/\<Value 1\>/../\<Value n-1\>/\<Value n\>](sub@)**: Subtracts all the numbers you enter into the function from the start value. 
-* **[Value@\<Variable Name Start\>/\<Added String or Variable\>/..](value@)**: Returns the value of the variable formed by the text. The first argument needs to start with var\_test and can only be a string. Examples: value@var\_test\_/var\_index/\_test assuming var\_index = 5. Gives you the value of var\_test\_5\_test. Useful for arrays. 
+* **[Value@\<Variable Name Start\>/\<Added String or Variable\>/..](value@)**: Returns the value of the variable formed by the text.
 
 ---
 
