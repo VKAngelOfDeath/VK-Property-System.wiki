@@ -35,7 +35,7 @@ The result will be in order:
 
 If you're after a custom format to display this the 4 values: Days, Hours, Minutes and Seconds got their own function as follows:
 
-* **time\_Days@\<Seconds\>**: Returns only the "Days" number in the above example. ¨
+* **time\_Days@\<Seconds\>**: Returns only the "Days" number in the above example.
 * **time\_Hours@\<Seconds\>**: Returns only the "Hours" number in the above example. 
 * **time\_Minutes@\<Seconds\>**: Returns only the "Minutes" number in the above example. 
 * **time\_Seconds@\<Seconds\>**: Returns only the "Seconds" number in the above example. 
