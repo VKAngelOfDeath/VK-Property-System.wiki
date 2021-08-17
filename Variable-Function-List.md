@@ -64,6 +64,7 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **[Cond@/\<Argument 1\>/\<Argument 2\>/\<Argument 3\>/../\<Argument n-1\>/\<Argument n\>](cond@)**: This function is an alternative to /changepickupcondition. It gives the value true if a condition is true, otherwise it gives the value false.
 * **[Date\_\<Argument\>@\<Time\>](date@)**: Returns a text format of the time you enter into the function. Available formats: date\_week\_day (The week starts at 0 = Sunday, 1 = Monday, etc ..), date\_month.
 * **[Neg@/\<Value\>](neg@)**: Performs a multiplication of -1 on the value you enter into the command basically turning a negative number into a positive or a positive into a negative.
+* **Random\_\<Value Start\>\_\<Value End\>**: Allows you to get a random value between start and end! There is a max value to this command do not enter too high numbers
 * **[Random@/\<Value Start or Variable Start\>/\<Value End or Variable End\>/](random@)**: Like Random\_\<Value Start\>\_\<Value End\> but got support for variables!
 * **[Sub@/\<Start Value\>/\<Value 1\>/../\<Value n-1\>/\<Value n\>](sub@)**: Subtracts all the numbers you enter into the function from the start value. 
 * **[Time\_\<Argument\>@\<Time\>](time@)**: Returns a text format of the time. Available formats: time\_seconds, time\_minutes, time\_hours, time\_days, time\_text (day, hour, minute and second in one), time\_daily\_job (Used in /jobs), time\_race (Minute:Seconds format).
