@@ -62,10 +62,9 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 ## Date & Time Functions
 * **Date\_Week\_Day@<Value>**: Displays the day of the week (Monday to Sunday) depending on the input value 0 to 6. 
 * **Date\_Month@\<Value\>**: Display the month in text format (January to December) depending on the input value 0 to 11. 
-* **[time\_Text@\<Time\>](time_Text)**: Displays the number of seconds entered into \<Time\> in a text format telling you how many days, hours, minutes, and seconds it covers. 
+* **[time\_Text@\<Sconds\>](time_Text)**: This function takes the value \<Seconds\> and converts it into a text displaying how many days, hours, minutes and extra seconds you can turn it into.
 * **time\_Race@\<Time\>**: Displays the number of seconds entered into \<Time\> in "Minutes:Seconds" format commonly used in races. 
 * **time\_daily\_job@\<Job Start Time\>**: Used in /jobs with a limited amount of jobs that reset every 24 hours to tell you how many hours, minutes, and seconds are remaining until you can start your next job based on the server_time 
-* **[Time\_\<Argument\>@\<Time\>](time@)**: Returns a text format of the time. Available formats: time\_seconds, time\_minutes, time\_hours, time\_days, time\_text (day, hour, minute and second in one), time\_daily\_job (Used in /jobs), time\_race (Minute:Seconds format).
 
 ---
 
