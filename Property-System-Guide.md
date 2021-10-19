@@ -9,7 +9,7 @@ This guide will attempt to guide you through it. The guide is currently in progr
 
 ## Features
 
-The VK property system contains a lot of features. Some features of the property system includes:
+The VK property system contains a lot of features. The main features of the property system include:
 * An object system that allows you to create and place 200-400 of your own objects from the 6000+ models available. VKs also provide custom models between ID 6000 to 6100. 
 * A vehicle system that allows you to create, place, and color 50 of your own vehicles that are available both inside and outside your property. VKs also provide custom models between ID 6400 to 6499.
 * A NPC system that lets you add up to 150 of your own NPCs from 50+ available models. Note: The NPCs in VKs are custom-made objects, that try to simulate regular NPCs from singleplayer, but will not have any animation. 
