@@ -1,12 +1,12 @@
 Welcome to the VK Property System wiki! WIKI in progress.
 
-----
+
 
 ## Guides
 * [Property Guide](Property-System-Guide)
 * [Property Variables guide](Property-Variables-Guide)
 
-----
+
 
 ## Lists
 * [Variable Name List](Variable-Name-List)
@@ -14,4 +14,3 @@ Welcome to the VK Property System wiki! WIKI in progress.
 * [Property Commands](Property-Commands)
 * [Todo List](todo-list)
 
-----
