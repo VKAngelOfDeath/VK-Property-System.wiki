@@ -18,7 +18,7 @@ The function gives the value: NO_VALUE if an NPC is not found inside the propert
 
 ## NPC Index
 
-For the **\<NPC Index\>** you can enter a number or variable name. If you enter a variable name the function will use the value of the variable name for the index. 
+The **\<NPC Index\>** here is the index of the NPC you get with /propedit enable when you bump/walk into an NPC. You can also put a variable name into it. If you enter a variable name the function will use the value of the variable name for the index. 
 
 ---
 
