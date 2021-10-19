@@ -45,9 +45,9 @@ After these steps are complete you can now toggle editing mode using the command
 
 ## Adding/Removing Shared Owners
 
-Now that you have access to the editing mode a good first step is to learn how to give other players access to the editing mode in your property in case you wanna explore the system with a friend or want to get help from another player. 
+Now that you have access to the editing mode a good first step is to learn how to give other players access to the editing mode in your property as well. It can be good in case you wanna explore the system with a friend or want to get help from another player. 
 
-The first thing you need to know is that access in a property divided into several levels as defined by the table below 
+Access to the property is divided up into the following levels:
 
 | Level | Description |
 |-------|-------------|
@@ -57,13 +57,36 @@ The first thing you need to know is that access in a property divided into sever
 | 3     | Editor      |
 | 4     | Owner       |
 
+By default, the owner who buys the property is given access level 4, which can not be removed. Everyone else is access level 0. Access level 0 can only enter your property and interact with it. Level 3 can access editing mode. Level 4 can access editing mode and add other editors. 
+
+To give someone a higher access level they first have to be added to the shared owner list using the command:
+
+**/shareprop \<Property ID\> \<Player Name\> \<Level\>**
+
+where you replace **\<Property ID\>**, **\<Player Name\>**, **\<Level\>** with the correct values/text of your choosing. Be sure to not give someone an editor rank or higher, if you don't trust them. 
+
+If you've already added a player once, you can change their level using:
+
+**/changepropsettings \<Property ID\> \<Player Name\> \<Level\>**
+
+Finally, if you wanna remove a player completely you can use:
+
+**/delshareprop \<Property ID\> \<Player Name\>**
+
+----
+
+## Learning more basic commands
+
+You've already learned about how to add/remove more shared owners. But there are other basic commands you can do that are listed in: /genpropcmds and on the following section in the command page: [General Property Commands](Property-Commands#General-Property-Commands). 
+
+This section shows you some commands on how to lock & unlock the property as well some commands to ban/kick people from your property and much more that has been skipped in this guide. It's recommended that you look through the list and check them. But not all are that important. 
 
 ----
 
 
 ## Property Settings
 
-In each property there are more than 30 different settings that can be applied to the property. Settings are applied by editors & owners
+In each property, there are more than 30 different settings that can be applied to the property. Settings are applied by editors & owners
 [Setting Commands](Property-Commands#Property-Setting-Commands). 
 
 
