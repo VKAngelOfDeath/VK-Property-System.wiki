@@ -41,6 +41,11 @@ Once these steps are performed, all features of the property system can now be u
 
 ## Guides
 
-* [Object System](Object-System-Guide)
+* [Object System Guide](Object-System-Guide)
+* [Pickup System Guide](Pickup-System-Guide)
+* [Vehicle System Guide](Vehicle-System-Guide)
+* [NPC System Guide](NPC-System-Guide)
+* [Upgrade System Guide](Upgrade-System-Guide)
+* [Label System Guide](Label-System-Guide)
 
 
