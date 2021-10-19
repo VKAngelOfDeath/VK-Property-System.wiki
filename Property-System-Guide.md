@@ -14,8 +14,8 @@ The VK property system contains a lot of features. The main features of the prop
 * A vehicle system that allows you to create, place, and color 50 of your own vehicles that are available both inside and outside your property. VKs also provide custom models between ID 6400 to 6499.
 * A NPC system that lets you add up to 150 of your own NPCs from 50+ available models. Note: The NPCs in VKs are custom-made objects, that try to simulate regular NPCs from singleplayer, but will not have any animation. 
 * A pickup system that allows for 1000-10000 pickups with over 150 different types to choose from. Every pickup that a player interacts with got different effects. Some examples include a pickup that teleports a player, a pickup that sets a players health, etc...
-* A variable system (based on the squirrel plugin) that allows you to read, display and compare already existing VC-MP variables (ex: player health, position, etc...). Executing variables or writing to variables can also be done using the pickup system.
-* A 3D Label system (GUI) that lets player create their own 3D text, that can be updated using the label editor or the pickup system. 
+* A variable system (based on the squirrel plugin) that allows you to read, display and compare already existing VC-MP variables (ex: player health, position, etc...) as well as create your own variables. 
+* A 3D Label system (GUI) that lets players create their own 3D text, that can be updated using the label editor or the pickup system. 
 
 ----
 
