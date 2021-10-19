@@ -10,7 +10,7 @@
 
 ## Description
 
-This function is an alternative to [NPC Variable Name List](Variable-Name-List#npc-variables) with only one major advantage compared to the others: It allows you to define the **\<NPC Index\>** and **\<NPC Variable Name\>** using a variable. 
+This function is an alternative to [NPC Variable Name List](Variable-Name-List#npc-variables) with one major difference: you can put a variable name into **\<NPC Index\>** and **\<NPC Variable Name\>**. If a variable name is put into the function, the value of the variable will be used. 
 
 The function is supported in /debugmode 1-2 and returns errors/warnings if you enter invalid values into the function
 
@@ -20,7 +20,7 @@ The function is supported in /debugmode 1-2 and returns errors/warnings if you e
 
 * For when your minigame requires you to store NPC indexes inside a variable.
 * For when you want to utilize /addforpickup to get NPC values for a range of NPCs (Really useful in advanced scripts). 
-* For when you want to make NPC related commands using /changepickupcommand and utilizing [Command Variable Name List](Variable-Name-List#command-variables) inside your /npcpickups. 
+* For when you want to make NPC-related commands using /changepickupcommand and [Command Variable Name List](Variable-Name-List#command-variables) for your /npcpickups. 
 
 ---
 
