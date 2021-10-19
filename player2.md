@@ -4,11 +4,13 @@
 
 ## Syntax
 
-`player2_<Player Index>_<Player Variable Name>`
+`player2_<Player Index/Name>_<Player Variable Name>`
 
 ---
 
 ## Description
+
+This function is an alternative to [player ID/Name>_<Player Variable Name>](player)
 
 Gets the variable values of a player with the index you enter into the function. Index 0 always means the first player to enter the property after it has been empty, Index 1 means the second player who entered, etc...
 
