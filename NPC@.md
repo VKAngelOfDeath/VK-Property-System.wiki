@@ -54,13 +54,6 @@ The variables names you can use are below:
 * **Target**
 * **Pos\_\<x, y, z\>**
 
-#
-
-**Note:** 
-* The function also allows you to add NPC_\<The Variables listed above\> if you prefer that. 
-* You can also enter a variable name into the function. If you do, the function takes the value of that variable. If your variable doesn't store any of the above values, it will return an error in /debugmode 1-2
-
-
 ---
 ## Example 1 - Displaying the name of an NPC from a variable value
 
