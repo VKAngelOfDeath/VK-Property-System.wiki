@@ -10,7 +10,7 @@
 
 ## Description
 
-This function is an alternative to [player ID/Name>_<Player Variable Name>](player). It allows you to use the **player_index** instead of the **player_id** in your function. 
+This function is an alternative to [player\_\<Player ID/Name\>_\<Player Variable Name\>](player). It allows you to use the **player_index** instead of the **player_id** in your function. 
 
 ---
 
