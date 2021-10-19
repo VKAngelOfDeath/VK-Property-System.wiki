@@ -36,51 +36,49 @@
 ---
 # Property Command List
 
-* **/genpropcmds**
-* **/settings**
-* **/vehcmds**
-* **/playercmds**
-* **/objectcmds**
-* **/pickupcmds**
-* **/npccmds**
-* **/messagecmds**
-* **/labelcmds**
-* **/upgradecmds**
-* **/varcmds**
+* **/genpropcmds**: Displays a list of general property commands that a basic user should know.
+* **/settings**: Displays a list of commands for changing the settings of a property.
+* **/vehcmds**: Displays a list of commands for managing vehicles of a property.
+* **/playercmds**: Displays a list of commands for managing the players of a property.
+* **/objectcmds**: Displays a list of commands for managing the objects of a property.
+* **/pickupcmds**: Displays a list of commands for managing the pickups of a property.
+* **/npccmds**: Displays a list of commands for managing the NPCs of a property.
+* **/messagecmds**: Displays a list of commands related to creating messages & conversations in a property.
+* **/labelcmds**: Displays a list of commands for managing the 3D labels of a property.
+* **/upgradecmds**: Displays a list of commands for the upgrade system.
+* **/varcmds**: Displays a list of commands for the variable system.
 
 ---
 # General Property Commands 
 
-* **/myprops**
-* **/propertylist**
-* **/propinfo**
-* **/proploc**
-* **/dm**
-* **/map**
-* **/exitprop**
-* **/buyprop**
-* **/buycustomprop**
-* **/sellprop**
-* **/propedit**
-* **/saveprop**
-* **/lockprop**
-* **/lockprop2**
-* **/unlockprop**
-* **/addpropmember**
-* **/changepropsettings**
-* **/delpropmember**
-* **/propkick**
-* **/propkickall**
-* **/propban**
-* **/propunban**
-* **/propbans**
-* **/propdoor**
-* **/mapicons**
-* **/teamcolors**
-* **/teamids**
-* **/propertyhelp (might be outdated)**
-* **/disableinsert**
-* **/prophelpdisable**
+* **/myprops \<Property ID\>**: Displays your owned and shared properties. 
+* **/propertylist**: Displays a list of interesting properties. 
+* **/propinfo \<Property ID\>**: Displays information like name, ID, price, owner, shared owners of a property.
+* **/proploc \<Property ID\>**: Used to enter a property with the specified ID. 
+* **/dm**: Displays a list of common & simple DM properties created by the community
+* **/map**: Displays a list of a small fraction of the maps created by the community. 
+* **/leave**: Used to leave your current property.
+* **/buyprop \<Property ID\>**: Used to buy a property.
+* **/buycustomprop \<Name\>**: Used to buy a custom property.
+* **/sellprop**: Used to sell a property.
+* **/propedit**: Used to enable or disable editing in a property
+* **/saveprop \<Property ID\>**: Used to save the current /settings and shared owners of the property.
+* **/lockprop \<Property ID\>**: Used to lock the property for everyone.
+* **/lockprop2 \<Property ID\> \<Level\>**: Used to lock the property only for a specific level and lower. 
+* **/unlockprop \<Property ID\>**: Used to unlock the property for everyone. 
+* **/addpropmember \<Property ID\> \<Player Name\> \<Level\>**: Used to add a player into the shared owner list. Level 1 to 2: Minor access to certain commands. Level 3 is an editor with access to /propedit. Level 4 is an owner who can add other editors.
+* **/changepropsettings \<Property ID\> \<Player Name\> \<Level\>**: Used to change the level of a player who has already been added into /addpropmember.
+* **/delpropmember \<Property ID\> \<Player Name\>**: Remove a player from your shared owner list.
+* **/propkick \<Property ID\> \<Player Name\>**: Kicks a player a property.
+* **/propkickall \<Property ID\> \<1-3\>**: Kicks all players from a property. 1 = Kick everyone. 2 = Kick everyone except yourself. 3 = Kick all non members. 
+* **/propban \<Property ID\> \<Player Name\>**: Bans a user from entering the property until the next server restart.
+* **/propunban \<Property ID\> \<Player Name\>**: Unbans a user from the property.
+* **/propbans \<Property ID\>**: Displays a list of the players banned from a property.
+* **/propdoor \<Property ID\> \<Door ID\>**: Locks/Unlocks the doors of properties in world 1. 
+* **/mapicons**: Displays an image showing the map icons and their ID.
+* **/teamcolors**: Displays an image showing the team colors and their ID.
+* **/teamids**: Displays an image showing the team ID.
+* **/propertyhelp**: Contains some more info & help regarding the property commands (OUTDATED)
 
 ---
 # Property Setting Commands 
@@ -120,6 +118,8 @@
 * **/setproppm**
 * **/setpropcommand**
 * **/setpropcountdown**
+* **/disableinsert**
+* **/prophelpdisable**
 * **/propspectatedisable (setpropspec)**
 
 ---
