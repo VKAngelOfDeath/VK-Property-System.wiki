@@ -1,3 +1,6 @@
+- [Home](#home)
+
+* [Property Guide](Property-System-Guide)
 
 # Introduction
 
@@ -36,10 +39,8 @@ If you don't wanna create a map please perform the following steps to unlock the
 
 Once these steps are performed, all features of the property system can now be used. 
 
-
-
-
-
 ----
 
-## Placing your first object
+## Object System Guide
+
+For a full guide see: 
