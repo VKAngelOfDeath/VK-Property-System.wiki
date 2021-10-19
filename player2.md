@@ -12,7 +12,7 @@
 
 Gets the variable values of a player with the index you enter into the function. Index 0 always means the first player to enter the property after it has been empty, Index 1 means the second player who entered, etc...
 
-If the player is not found or the player is not in the property the value NO_VALUE is the returned value. 
+If the player is not found or if the player is not in the property the value NO_VALUE is the returned value. 
 
 ---
 
@@ -67,6 +67,13 @@ By simply replacing **player** with **player2_\<Player Index\>** like below:
 * **player2_\<Player Index\>\_WantedLevel**
 * **player2_\<Player Index\>\_Weapon**
 * **player2_\<Player Index\>\_World**
+
+
+---
+
+## player Index
+
+For the **\<Player Index\>** you can enter a number or variable name. If you enter a variable name the function will use the value of the variable name for the index. 
 
 ---
 
