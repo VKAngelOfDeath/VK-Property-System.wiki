@@ -30,9 +30,9 @@ After you buy a property you will receive a property ID that can be found in **/
 
 ## Enabling editing mode for the first time
 
-In order to edit your property, you need to be in edit mode. You enter and leave editing mode using the command **/propedit** or by pressing **F11**. In order to be allowed to enter editing mode at least 1 object needs to be created in the property. 
+In order to edit your property, you need to be in editing mode. You enter and leave editing mode using the command **/propedit** or by pressing **F11**. In order to be allowed to enter editing mode at least 1 object needs to be created in the property. 
 
-For beginners, it's recommended to follow this short guide on how to just place a random object below ground to get access to editing mode. However, you can also jump ahead to [Object System Guide](Object-System-Guide) if you prefer to learn how to place objects first and if you don't want to waste 1 out of 200-400 of your objects. 
+For beginners, it's recommended to follow this short guide on how to just place a random object below ground to get access to editing mode. However, you can also jump ahead to [Object System Guide](Object-System-Guide) if you prefer to learn how to place objects first and don't wanna waste a single object. 
 
 * Type **/addobject 2 344**. You should now see an object that is created.
 * Press **F2** and hold the **down arrow** on your keyboard for a few seconds. 
@@ -40,6 +40,18 @@ For beginners, it's recommended to follow this short guide on how to just place 
 * Type **/propedit** to exit editing mode. 
 
 Once these steps are performed, all features of the property system can now be used.
+
+----
+
+## Property Settings
+
+Each property has a certain set of rules and settings that the owner can very easily define using the [Property Setting Commands](Property-Commands#Property-Setting-Commands)
+
+----
+
+## Property Commands
+
+A list of all the property commands you can use can be found here: [Property Commands](Property-Commands)
 
 
 ----
