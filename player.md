@@ -10,7 +10,7 @@
 
 ## Description
 
-This function allows you to get the variable values of a specific player using an ID or name. 
+This function allows you to get the variable values of a specific player through an ID or name. 
 
 The function gives the value: NO_VALUE if a player is not found inside the property.
 
