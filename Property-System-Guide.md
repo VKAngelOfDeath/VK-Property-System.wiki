@@ -1,3 +1,12 @@
+
+## Introduction
+
+This is the official wiki for the property system of the VC-MP server VKs Official Server.
+
+The property system allows users to create their own world within the VC-MP server VKs Official Server. Within this world, players can create unique maps, minigames, jobs, mission/stories, and also make their own scripts using the variable system. 
+
+----
+
 ## Features
 
 Some features of the property system includes:
