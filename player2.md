@@ -70,7 +70,7 @@ By simply replacing **player** with **player2_\<Player Index\>** like below:
 
 ## Player Index
 
-For the **\<Player Index\>** you must enter a number. Index 0 means the first player to enter your property after it has been reset. Index 1 means the second player, Index 2 the third player, etc...
+For the **\<Player Index/Name\>** you must enter a player index or name. Index 0 means the first player to enter your property after it has been reset. Index 1 means the second player, Index 2 the third player, etc...
 
 ---
 
