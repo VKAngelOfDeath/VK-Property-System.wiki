@@ -10,11 +10,7 @@
 
 ## Description
 
-This function is an alternative to [player ID/Name>_<Player Variable Name>](player)
-
-Gets the variable values of a player with the index you enter into the function. Index 0 always means the first player to enter the property after it has been empty, Index 1 means the second player who entered, etc...
-
-If the player is not found or if the player is not in the property the value NO_VALUE is the returned value. 
+This function is an alternative to [player ID/Name>_<Player Variable Name>](player). It allows you to use the **player_index** instead of the **player_id** in your function. 
 
 ---
 
@@ -69,7 +65,6 @@ By simply replacing **player** with **player2_\<Player Index\>** like below:
 * **player2_\<Player Index\>\_WantedLevel**
 * **player2_\<Player Index\>\_Weapon**
 * **player2_\<Player Index\>\_World**
-
 
 ---
 
