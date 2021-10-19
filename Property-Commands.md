@@ -66,9 +66,9 @@
 * **/lockprop \<Property ID\>**: Used to lock the property for everyone.
 * **/lockprop2 \<Property ID\> \<Level\>**: Used to lock the property only for a specific level and lower. 
 * **/unlockprop \<Property ID\>**: Used to unlock the property for everyone. 
-* **/addpropmember \<Property ID\> \<Player Name\> \<Level\>**: Used to add a player into the shared owner list. Level 1 to 2: Minor access to certain commands. Level 3 is an editor with access to /propedit. Level 4 is an owner who can add other editors.
+* **/shareprop \<Property ID\> \<Player Name\> \<Level\>**: Used to add a player into the shared owner list. Level 1 to 2: Minor access to certain commands. Level 3 is an editor with access to /propedit. Level 4 is an owner who can add other editors.
 * **/changepropsettings \<Property ID\> \<Player Name\> \<Level\>**: Used to change the level of a player who has already been added into /addpropmember.
-* **/delpropmember \<Property ID\> \<Player Name\>**: Remove a player from your shared owner list.
+* **/delshareprop \<Property ID\> \<Player Name\>**: Remove a player from your shared owner list.
 * **/propkick \<Property ID\> \<Player Name\>**: Kicks a player a property.
 * **/propkickall \<Property ID\> \<1-3\>**: Kicks all players from a property. 1 = Kick everyone. 2 = Kick everyone except yourself. 3 = Kick all non members. 
 * **/propban \<Property ID\> \<Player Name\>**: Bans a user from entering the property until the next server restart.
