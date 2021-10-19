@@ -12,7 +12,7 @@
 
 This function is an alternative to [player\_\<Player ID/Name\>_\<Player Variable Name\>](player). It allows you to use the **player_index** instead of the **player_id** in your function. 
 
-The function returns the value: NO_VALUE if a player is not found inside the property.
+The function gives the value: NO_VALUE if a player is not found inside the property.
 
 ---
 
