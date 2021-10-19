@@ -12,7 +12,7 @@
 
 This function is an alternative to [NPC Variable Name List](Variable-Name-List#npc-variables) with one major difference: you can put a variable name into **\<NPC Index\>** and **\<NPC Variable Name\>**. If a variable name is put into the function, the value of the variable will be used. 
 
-You can debug the function using: /debugmode 1-2.
+The function gives the value: NO_VALUE if an NPC is not found inside the property. You can debug the function using: /debugmode 1-2.
 
 ---
 
