@@ -20,22 +20,27 @@ The VK property system contains a lot of features. The main features of the prop
 
 ----
 
-## Getting Started
+## Buying a property
 
 In order to start using the property system, you need to purchase a custom property using **/buycustomprop <Name>**. The price is 2.5 M cash (but the price gets lowered from time to time). You can also unlock a discount by playing **/lumberjack** and **/garbageman** for 1-3 days (refer to **/garbagemanrewards** and **/lumberjackrewards** in **/rewards**). 
 
 After you buy a property you will receive a property ID that can be found in **/myprops**. To enter your property use **/proploc <ID**> and to leave use **/leave** or **/exitprop**.
 
-In order to start editing your property, you're required to place 1 object to access the editing mode. If you are planning to make a map please move on to the next section. 
+----
 
-If you don't wanna create a map please perform the following steps to unlock the rest of the features of the property system:
+## Enabling editing mode for the first time
+
+In order to edit your property, you need to be in edit mode. You enter and leave editing mode using the command **/propedit** or by pressing **F11**. In order to be allowed to enter editing mode at least 1 object needs to be created in the property. 
+
+For beginners, it's recommended to follow this short guide on how to just place a random object below ground to get access to editing mode. However, you can also jump ahead to [Object System Guide](Object-System-Guide) if you prefer to learn how to place objects first and if you don't want to waste 1 out of 200-400 of your objects. 
 
 * Type **/addobject 2 344**. You should now see an object that is created.
 * Press **F2** and hold the **down arrow** on your keyboard for a few seconds. 
 * Once the object is underground and no longer visible, press **P** to save your object.
 * Type **/propedit** to exit editing mode. 
 
-Once these steps are performed, all features of the property system can now be used. 
+Once these steps are performed, all features of the property system can now be used.
+
 
 ----
 
