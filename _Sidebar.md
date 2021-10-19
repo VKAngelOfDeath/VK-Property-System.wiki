@@ -1,12 +1,8 @@
 - [Home](home)
 
-----
-
 ## Guides
 * [Property Guide](Property-System-Guide)
 * [Property Variables guide](Property-Variables-Guide)
-
-----
 
 ## Lists
 * [Variable Name List](Variable-Name-List)
