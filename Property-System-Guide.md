@@ -39,6 +39,8 @@ Once these steps are performed, all features of the property system can now be u
 
 ----
 
-## Object System Guide
+## Guides
 
-For a full guide see: 
+* [Object System](Object-System-Guide)
+
+
