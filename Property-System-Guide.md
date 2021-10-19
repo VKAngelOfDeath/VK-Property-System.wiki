@@ -1,5 +1,5 @@
 
-## Introduction
+# Introduction
 
 The property system allows users to create their own world within the VC-MP server: VKs Official Server. Within this world, players can create unique maps, minigames, jobs, mission/stories, and also make their own scripts using the VK variable system. 
 
@@ -7,7 +7,7 @@ This guide will attempt to guide you through it. The guide is currently in progr
 
 ----
 
-## Features
+# Features
 
 The VK property system contains a lot of features. The main features of the property system include:
 * An object system that allows you to create and place 200-400 of your own objects from the 6000+ models available. VKs also provide custom models between ID 6000 to 6100. 
@@ -21,6 +21,25 @@ The VK property system contains a lot of features. The main features of the prop
 
 ## Getting Started
 
-In order to start using the property system you need to purchase a custom property using /buycustomprop <Name>. The price is 2.5 M cash (but the price gets lowered from time to time). You can also unlock a discount by playing /lumberjack and /garbageman for 1-3 days (refer to /garbagemanrewards and /lumberjackrewards in /rewards). 
+In order to start using the property system, you need to purchase a custom property using **/buycustomprop <Name>**. The price is 2.5 M cash (but the price gets lowered from time to time). You can also unlock a discount by playing **/lumberjack** and **/garbageman** for 1-3 days (refer to **/garbagemanrewards** and **/lumberjackrewards** in **/rewards**). 
 
-After you buy a property you will receive a property ID that can be found in /myprops. To enter your property use /proploc <ID> and to leave use /leave or /exitprop.
+After you buy a property you will receive a property ID that can be found in **/myprops**. To enter your property use **/proploc <ID**> and to leave use **/leave** or **/exitprop**.
+
+In order to start editing your property, you're required to place 1 object to access the editing mode. If you are planning to make a map please move on to the next section. 
+
+If you don't wanna create a map please perform the following steps to unlock the rest of the features of the property system:
+
+* Type **/addobject 2 344**. You should now see an object that is created.
+* Press **F2** and hold the **down arrow** on your keyboard for a few seconds. 
+* Once the object is underground and no longer visible, press **P** to save your object.
+* Type **/propedit** to exit editing mode. 
+
+Once these steps are performed, all features of the property system can now be used. 
+
+
+
+
+
+----
+
+## Placing your first object
