@@ -1,6 +1,3 @@
-- [Home](home)
-
-
 Welcome to the VK Property System wiki! WIKI in progress.
 
 ----
