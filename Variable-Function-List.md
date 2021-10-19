@@ -7,10 +7,10 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 ---
 ## Player Functions
 
-* **[player\_\<Player ID\>\_\<Player Variable Name\>](player)**: Gets the variable values of a player with the ID you enter into the function.
-* **[player@/\<Player ID\>/\<Player Variable Name\>](player@)**: This function allows you to get the value of player\_\<player ID\>\_\<Player Variable Name\> by putting a variable instead of a number into \<player ID\>.
+* **[player\_\<Player ID/Name\>\_\<Player Variable Name\>](player)**: Gets the variable values of a player with the ID you enter into the function.
+* **[player@/\<Player ID/Name\>/\<Player Variable Name\>](player@)**: This function allows you to get the value of player\_\<player ID\>\_\<Player Variable Name\> by putting a variable instead of a number into \<player ID\>.
 * **[player2\_\<Player Index\>\_\<player Variable Name\>](player2)**: Gets the variable values of a player with the index you enter into the function.
-* **[player2@/\<Player Index or Variable Name\>/\<Player Variable\>](player2@)**: This function works just like player@/\<player ID\>/\<Player Variable Name\> but it uses player\_index instead of player\_id. It also allows you to use a player's name or part of his name! 
+* **[player2@/\<Player Index\>/\<Player Variable\>](player2@)**: This function works just like player@/\<player ID\>/\<Player Variable Name\> but it uses player\_index instead of player\_id. It also allows you to use a player's name or part of his name! 
 * **[player\_cond@/\<Argument 1\>/\<Argument 2\>/\<Argument 3\>/../\<Argument n-1\>/\<Argument n\>](player_cond@)**: Gets the name of a random player selected from the players in the property that meets the condition entered into the function.
 * **[player\_random\_\<Player Variable Name\>](player_random)**: Gets the variable value of a random player in the property. 
 
