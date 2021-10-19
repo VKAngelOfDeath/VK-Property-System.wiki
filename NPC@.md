@@ -12,15 +12,7 @@
 
 This function is an alternative to [NPC Variable Name List](Variable-Name-List#npc-variables) with one major difference: you can put a variable name into **\<NPC Index\>** and **\<NPC Variable Name\>**. If a variable name is put into the function, the value of the variable will be used. 
 
-The function is supported in /debugmode 1-2 and returns errors/warnings if you enter invalid values into the function
-
----
-
-## Use Cases
-
-* For when your minigame requires you to store NPC indexes inside a variable.
-* For when you want to utilize /addforpickup to get NPC values for a range of NPCs (Really useful in advanced scripts). 
-* For when you want to make NPC-related commands using /changepickupcommand and [Command Variable Name List](Variable-Name-List#command-variables) for your /npcpickups. 
+You can debug the function using: /debugmode 1-2.
 
 ---
 
@@ -75,6 +67,21 @@ Displaying the health of all NPCs between index 0 to 99 using a [Message Pickup]
 Creating the /addforpickup to enter the pickup for all server_i values between 0 to 99.
 
 `/addforpickup 0 99 <Message pickup Index>`
+
+---
+
+## Example 3 - Respawn NPC command
+Creating the /addnpcrespawnpickup using a [Command Variable](Variable-Name-List#command-variables)
+
+`/addnpcrespawnpickup $command_argument_1$ $command_argument_2$`
+
+Defining the command using /changepickupcommand.
+
+`/changepickupcommand <Pickup Index> npcrespawn`
+
+The NPCs can now be respawned using the below command. 
+
+`/p npcrespawn <Min Index> <Max Index>`
 
 
 
