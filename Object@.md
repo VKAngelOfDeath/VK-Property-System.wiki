@@ -52,7 +52,7 @@ Displaying the model of the Object with index **var\_Object\_index** using a [Me
 ## Example 2 - Displaying the model of a range of Objects
 Displaying the models of all Objects between index 0 to 50 using a [Message Pickup](Property-Commands#message-pickups).
 
-`/addmsgpickup Object Index: $server_i$. Health: $Object@/server_i/model$.`
+`/addmsgpickup Object Index: $server_i$. Model: $Object@/server_i/model$.`
 
 Creating the /addforpickup to enter the pickup for all server_i values between 0 to 50.
 
