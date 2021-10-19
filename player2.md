@@ -71,7 +71,7 @@ By simply replacing **player** with **player2_\<Player Index\>** like below:
 
 ---
 
-## player Index
+## Player Index
 
 For the **\<Player Index\>** you can enter a number or variable name. If you enter a variable name the function will use the value of the variable name for the index. 
 
