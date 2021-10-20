@@ -83,10 +83,10 @@
 ---
 # Property Setting Commands 
 
-* **/mypropsettings**
-* **/setproploc**
-* **/setpropname**
-* **/setpropstats**
+* **/mypropsettings**: Displays a list of most of the property settings defined in the property.
+* **/setproploc**: Changes the location your /proploc as well as the default spawn position. 
+* **/setpropname \<Name\>**: Changes the name of your property. 
+* **/setpropstats**: 
 * **/setpropstatssave**
 * **/setpropcashreward**
 * **/setpropweps**
