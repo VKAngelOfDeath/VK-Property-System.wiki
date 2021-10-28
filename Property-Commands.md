@@ -89,29 +89,29 @@
 * **/setpropstats \<Property ID\> \<On/Off\>**: Enables/Disables upgrades & player property stats (kills, deaths)
 * **/setpropstatssave \<Property ID\> \<On/Off\>**: Enables/Disables database saves of upgrades & variables with name: var_saved.
 * **/setpropcashreward \<Property ID\> \<Cash\>**: Defines the amount of cash gained per NPC or player kill. 
-* **/setpropweps \<Property ID\> \<Weapon List/Off\>**: Defines a list of weapons everyone in the property spawns with and also blocks /wep. Default off. 
-* **/setproptele \<Property ID\> \<0-4\>**: Defines which level a player needs to be to use /goto and /gotoloc. Default 0. 
-* **/setpropcarscmd \<Property ID\> \<0-4\>**: Defines which level a player needs to be to use /getcar and /getpropcar. 
-* **/setpropteam \<Property ID\> \<On/Off/Team ID\>**: Defines if teams are on or off in general. It can also be used to make everyone the same team. 
-* **/setpropattack**
-* **/setpropfpv**
-* **/setpropdriveby**
-* **/setpropheal**
-* **/setpropskin**
-* **/setpropradar**
-* **/setpropdistance**
-* **/setpropbuddy**
-* **/setprophp**
-* **/setpropmaxplayers**
-* **/setproparmour**
-* **/setpropimmunity**
-* **/setpropteamup**
-* **/setpropzlimit**
-* **/setpropspawnpickup**
-* **/setpropjoinpickup**
-* **/setpropleavepickup**
-* **/setpropkillpickup**
-* **/setpropdeathpickup**
+* **/setpropweps \<Property ID\> \<Weapon List/Off\>**: Defines a list of weapons everyone in the property spawns with. It also blocks /wep. Default off. 
+* **/setproptele \<Property ID\> \<0-4\>**: Sets the level required for /goto and /gotoloc. Default 0. 
+* **/setpropcarscmd \<Property ID\> \<0-4\>**: Sets the level required for /getcar and /getpropcar. 
+* **/setpropteam \<Property ID\> \<On/Off/Team ID\>**: Enables/Disables teams or defines a common team ID for players.
+* **/setpropattack \<Property ID\> \<On/Off\>***: Enables/Disables players from attacking each other.
+* **/setpropfpv \<Property ID\> \<On/Off\>**: Enables/Disables players from entering fpv (first person view). 
+* **/setpropdriveby \<Property ID\> \<On/Off\>**: Enables/Disables driveby from cars. 
+* **/setpropheal \<Property ID\> \<On/Off\>**: Enables/Disables the usage of the /heal command.
+* **/setpropskin \<Property ID\> \<Skin ID/Off>**: Defines a common skin ID for players or allows them to use any skins. 
+* **/setpropradar \<Property ID\> \<On/Off/Normal\>**: Enables/Disables players from showing up on the map or allow them to use /radaroff and /radaron themselves. 
+* **/setpropdistance \<Property ID\> \<On/Off\>**: Enables/Disables the usage of the /distance command used to get the distance between you and other players.
+* **/setpropbuddy**: Enables/Disables players from using NPC buddies/bodyguards. 
+* **/setprophp \<Property ID\> \<Health\>**: Defines the starting health of all players in the range of 2 to 255.
+* **/setpropmaxplayers \<Property ID\> \<Max Players\>**: Defines the max amount of players allowed in the property.
+* **/setproparmour \<Property ID\> \<Armour\>**: Defines the starting armour of all players in the range of 0 to 255.
+* **/setpropimmunity \<Property ID\> \<Immunity\>**: Sets a default immunity for all players. 1 = bulletproof, 2 = fireproof, 4 = explosion-proof, 8 = collision-proof, 16 = melee-proof, 32 = immune to falling down, 64 = immune to critical/fatal shots, 255 = almost immune to everything (no support from VC-MP exist for complete immunity). If you want a combination just add the values together. Example to get: bullet, explosion and fire immunity: 1+2+4 = 7.
+* **/setpropteamup \<Property ID\> \<On/Off\>**: Enables/Disables the usage of the /teamup command. 
+* **/setpropzlimit \<Property ID\> \<On/Off\>**: Sets the maximum height of the property world before players are teleported back to a spawn location.
+* **/setpropspawnpickup \<Property ID\> \<Pickup ID\>**: Sets the ID of the pickup everyone in the property will automatically interact with when spawning.
+* **/setpropjoinpickup \<Property ID\> \<Pickup ID\>**: Sets the ID of the pickup everyone in the property will automatically interact with when joining.
+* **/setpropleavepickup \<Property ID\> \<Pickup ID\>**: Sets the ID of the pickup everyone in the property will automatically interact with when leaving.
+* **/setpropkillpickup \<Property ID\> \<Pickup ID\>**: Sets the ID of the pickup everyone in the property will automatically interact with when killing another player.
+* **/setpropdeathpickup \<Property ID\> \<Pickup ID\>**: Sets the ID of the pickup everyone in the property will automatically interact with when dying.
 * **/setpropchat**
 * **/setpropchatdistance**
 * **/setpropdeathmessage**
