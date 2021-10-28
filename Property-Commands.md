@@ -84,12 +84,12 @@
 # Property Setting Commands 
 
 * **/mypropsettings**: Displays a list of most of the property settings defined in the property.
-* **/setproploc \<Property ID\>**: Changes the location your /proploc as well as the default spawn position. 
-* **/setpropname \<Property ID\> \<Name\>**: Changes the name of your property. 
+* **/setproploc \<Property ID\>**: Sets /proploc & spawn location of your property.
+* **/setpropname \<Property ID\> \<Name\>**: Sets the name of your property. 
 * **/setpropstats \<Property ID\> \<On/Off\>**: Enables/Disables upgrades & player property stats (kills, deaths)
 * **/setpropstatssave \<Property ID\> \<On/Off\>**: Enables/Disables database saves of upgrades & variables with name: var_saved.
-* **/setpropcashreward \<Property ID\> \<Cash\>**: Defines the amount of cash gained per NPC or player kill. 
-* **/setpropweps \<Property ID\> \<Weapon List/Off\>**: Defines a list of weapons everyone in the property spawns with. It also blocks /wep. Default off. 
+* **/setpropcashreward \<Property ID\> \<Cash\>**: Sets the amount of cash gained per NPC or player kill. 
+* **/setpropweps \<Property ID\> \<Weapon List/Off\>**: Sets a list of weapons everyone in the property spawns with. It also blocks /wep. Default off. 
 * **/setproptele \<Property ID\> \<0-4\>**: Sets the level required for /goto and /gotoloc. Default 0. 
 * **/setpropcarscmd \<Property ID\> \<0-4\>**: Sets the level required for /getcar and /getpropcar. 
 * **/setpropteam \<Property ID\> \<On/Off/Team ID\>**: Enables/Disables teams or defines a common team ID for players.
@@ -97,30 +97,30 @@
 * **/setpropfpv \<Property ID\> \<On/Off\>**: Enables/Disables players from entering fpv (first person view). 
 * **/setpropdriveby \<Property ID\> \<On/Off\>**: Enables/Disables driveby from cars. 
 * **/setpropheal \<Property ID\> \<On/Off\>**: Enables/Disables the usage of the /heal command.
-* **/setpropskin \<Property ID\> \<Skin ID/Off>**: Defines a common skin ID for players or allows them to use any skins. 
+* **/setpropskin \<Property ID\> \<Skin ID/Off>**: Sets a common skin ID for players or allows them to use any skins. 
 * **/setpropradar \<Property ID\> \<On/Off/Normal\>**: Enables/Disables players from showing up on the map or allow them to use /radaroff and /radaron themselves. 
 * **/setpropdistance \<Property ID\> \<On/Off\>**: Enables/Disables the usage of the /distance command used to get the distance between you and other players.
 * **/setpropbuddy**: Enables/Disables players from using NPC buddies/bodyguards. 
-* **/setprophp \<Property ID\> \<Health\>**: Defines the starting health of all players in the range of 2 to 255.
-* **/setpropmaxplayers \<Property ID\> \<Max Players\>**: Defines the max amount of players allowed in the property.
-* **/setproparmour \<Property ID\> \<Armour\>**: Defines the starting armour of all players in the range of 0 to 255.
-* **/setpropimmunity \<Property ID\> \<Immunity\>**: Sets a default immunity for all players. 1 = bulletproof, 2 = fireproof, 4 = explosion-proof, 8 = collision-proof, 16 = melee-proof, 32 = immune to falling down, 64 = immune to critical/fatal shots, 255 = almost immune to everything (no support from VC-MP exist for complete immunity). If you want a combination just add the values together. Example to get: bullet, explosion and fire immunity: 1+2+4 = 7.
+* **/setprophp \<Property ID\> \<Health\>**: Sets the starting health of all players in the range of 2 to 255.
+* **/setpropmaxplayers \<Property ID\> \<Max Players\>**: Sets the max amount of players allowed in the property.
+* **/setproparmour \<Property ID\> \<Armour\>**: Sets the starting armour of all players in the range of 0 to 255.
+* **/setpropimmunity \<Property ID\> \<Immunity\>**: Sets the default immunity for all players. 1 = bulletproof, 2 = fireproof, 4 = explosion-proof, 8 = collision-proof, 16 = melee-proof, 32 = immune to falling down, 64 = immune to critical/fatal shots, 255 = almost immune to everything (no support from VC-MP exist for complete immunity). If you want a combination just add the values together. Example to get: bullet, explosion and fire immunity: 1+2+4 = 7.
 * **/setpropteamup \<Property ID\> \<On/Off\>**: Enables/Disables the usage of the /teamup command. 
-* **/setpropzlimit \<Property ID\> \<On/Off\>**: Sets the maximum height of the property world before players are teleported back to a spawn location.
+* **/setpropzlimit \<Property ID\> \<On/Off\>**: Defines the maximum height of the property world before players are teleported back to a spawn location.
 * **/setpropspawnpickup \<Property ID\> \<Pickup ID\>**: Sets the ID of the pickup everyone in the property will automatically interact with when spawning.
 * **/setpropjoinpickup \<Property ID\> \<Pickup ID\>**: Sets the ID of the pickup everyone in the property will automatically interact with when joining.
 * **/setpropleavepickup \<Property ID\> \<Pickup ID\>**: Sets the ID of the pickup everyone in the property will automatically interact with when leaving.
 * **/setpropkillpickup \<Property ID\> \<Pickup ID\>**: Sets the ID of the pickup everyone in the property will automatically interact with when killing another player.
 * **/setpropdeathpickup \<Property ID\> \<Pickup ID\>**: Sets the ID of the pickup everyone in the property will automatically interact with when dying.
-* **/setpropchat**
-* **/setpropchatdistance**
-* **/setpropdeathmessage**
-* **/setproppm**
-* **/setpropcommand**
-* **/setpropcountdown**
-* **/disableinsert**
-* **/prophelpdisable**
-* **/propspectatedisable (setpropspec)**
+* **/setpropchat \<Property ID\> \<Value\>**: Defines the setting of the chat. 0 = Default, 1 = Disable chat, 2 = world chat (/wc) used in chat, 3 = /talk used in chat, 4 = /teamchat used in chat.
+* **/setpropchatdistance \<Property ID\> \<Value\>**: Defines the distance in which players can see /talk when chat setting 3 is used. 
+* **/setpropdeathmessage \<Property ID\> \<Value\>**: Enables/Disables disables kill/death messages. 0 = Disable. 1 = Enable. 
+* **/setproppm \<Property ID\> \<Value\>**: Enables/Disables private messages between players (/pm & /msg). 0 = Disable. 1 = Enable. 
+* **/setpropcommand \<Property ID\> \<Value\>**: Enables/Disables the usage of unlockable commands commonly used for joking/trolling. 0 = Disable. 1 = Enable.
+* **/setpropcountdown \<Property ID\> \<2-6000\>**: Sets a countdown timer between 2-6000 in the property.
+* **/disableinsert \<on/off\>**: Disables/Enables the usage of the insert key to enter editing mode. 
+* **/prophelpdisable \<Property ID\> \<On/Off\>**: Disables/Enables the property help when entering the GTA III pickup in editing mode. 
+* **/setpropspec \<Property ID\> \<On/Off\>**: Enables/Disables players from spectating each other on the spawn screen. 
 
 ---
 
