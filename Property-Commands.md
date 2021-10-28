@@ -104,7 +104,7 @@
 * **/setprophp \<Property ID\> \<Health\>**: Sets the starting health of all players in the range of 2 to 255.
 * **/setpropmaxplayers \<Property ID\> \<Max Players\>**: Sets the max amount of players allowed in the property.
 * **/setproparmour \<Property ID\> \<Armour\>**: Sets the starting armour of all players in the range of 0 to 255.
-* **/setpropimmunity \<Property ID\> \<Immunity\>**: Sets the default immunity for all players. 1 = bulletproof, 2 = fireproof, 4 = explosion-proof, 8 = collision-proof, 16 = melee-proof, 32 = immune to falling down, 64 = immune to critical/fatal shots, 255 = almost immune to everything (no support from VC-MP exist for complete immunity). If you want a combination just add the values together. Example to get: bullet, explosion and fire immunity: 1+2+4 = 7.
+* **[/setpropimmunity \<Property ID\> \<Immunity\>](setpropimmunity)**: Sets the default immunity to damage setting for all players. 
 * **/setpropteamup \<Property ID\> \<On/Off\>**: Enables/Disables the usage of the /teamup command. 
 * **/setpropzlimit \<Property ID\> \<On/Off\>**: Defines the maximum height of the property world before players are teleported back to a spawn location.
 * **/setpropspawnpickup \<Property ID\> \<Pickup ID\>**: Sets the ID of the pickup everyone in the property will automatically interact with when spawning.
