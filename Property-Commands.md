@@ -87,12 +87,12 @@
 * **/setproploc \<Property ID\>**: Changes the location your /proploc as well as the default spawn position. 
 * **/setpropname \<Property ID\> \<Name\>**: Changes the name of your property. 
 * **/setpropstats \<Property ID\> \<On/Off\>**: Enables/Disables upgrades & player property stats (kills, deaths)
-* **/setpropstatssave**
-* **/setpropcashreward**
-* **/setpropweps**
-* **/setproptele**
-* **/setpropcarscmd**
-* **/setpropteam**
+* **/setpropstatssave \<Property ID\> \<On/Off\>**: Enables/Disables database saves of upgrades & variables with name: var_saved.
+* **/setpropcashreward \<Property ID\> \<Cash\>**: Defines the amount of cash gained per NPC or player kill. 
+* **/setpropweps \<Property ID\> \<Weapon List/Off\>**: Defines a list of weapons everyone in the property spawns with and also blocks /wep. Default off. 
+* **/setproptele \<Property ID\> \<0-4\>**: Defines which level a player needs to be to use /goto and /gotoloc. Default 0. 
+* **/setpropcarscmd \<Property ID\> \<0-4\>**: Defines which level a player needs to be to use /getcar and /getpropcar. 
+* **/setpropteam \<Property ID\> \<On/Off/Team ID\>**: Defines if teams are on or off in general. It can also be used to make everyone the same team. 
 * **/setpropattack**
 * **/setpropfpv**
 * **/setpropdriveby**
