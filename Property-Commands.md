@@ -104,7 +104,7 @@
 * **/setprophp \<Property ID\> \<Health\>**: Sets the starting health of all players in the range of 2 to 255.
 * **/setpropmaxplayers \<Property ID\> \<Max Players\>**: Sets the max amount of players allowed in the property.
 * **/setproparmour \<Property ID\> \<Armour\>**: Sets the starting armour of all players in the range of 0 to 255.
-* **[/setpropimmunity \<Property ID\> \<Immunity\>](setpropimmunity)**: Sets the default immunity to damage setting for all players. 
+* **/setpropimmunity \<Property ID\> \<Immunity\>**: Sets the default immunity to damage setting for all players. See [Immunity ID](Immunity-ID).
 * **/setpropteamup \<Property ID\> \<On/Off\>**: Enables/Disables the usage of the /teamup command. 
 * **/setpropzlimit \<Property ID\> \<On/Off\>**: Defines the maximum height of the property world before players are teleported back to a spawn location.
 * **/setpropspawnpickup \<Property ID\> \<Pickup ID\>**: Sets the ID of the pickup everyone in the property will automatically interact with when spawning.
