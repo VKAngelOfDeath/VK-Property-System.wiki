@@ -84,9 +84,9 @@
 # Property Setting Commands 
 
 * **/mypropsettings**: Displays a list of most of the property settings defined in the property.
-* **/setproploc**: Changes the location your /proploc as well as the default spawn position. 
-* **/setpropname \<Name\>**: Changes the name of your property. 
-* **/setpropstats**: 
+* **/setproploc \<Property ID\>**: Changes the location your /proploc as well as the default spawn position. 
+* **/setpropname \<Property ID\> \<Name\>**: Changes the name of your property. 
+* **/setpropstats \<Property ID\> \<On/Off\>**: Enables/Disables upgrades & player property stats (kills, deaths)
 * **/setpropstatssave**
 * **/setpropcashreward**
 * **/setpropweps**
