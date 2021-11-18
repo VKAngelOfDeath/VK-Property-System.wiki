@@ -1,4 +1,4 @@
-## Variables
+## Variables (IN PROGRESSS)
 
 Variables are used to store values in the form of text or numbers. They are very useful for implementing minigames, stories and scripts.
 
