@@ -98,7 +98,7 @@
 * **/setpropdriveby \<Property ID\> \<On/Off\>**: Enables/Disables driveby from cars. 
 * **/setpropheal \<Property ID\> \<On/Off\>**: Enables/Disables the usage of the /heal command.
 * **/setpropskin \<Property ID\> \<Skin ID/Off>**: Sets a common skin ID for players or allows them to use any skins. 
-* **/setpropradar \<Property ID\> \<On/Off/Normal\>**: Enables/Disables players from showing up on the map or allow them to use /radaroff and /radaron themselves. 
+* **/setpropradar \<Property ID\> \<On/Off/Normal\>**: Enables/Disables players from showing up on the map or if put to normal allows players to use /radaroff and /radaron themselves. 
 * **/setpropdistance \<Property ID\> \<On/Off\>**: Enables/Disables the usage of the /distance command used to get the distance between you and other players.
 * **/setpropbuddy**: Enables/Disables players from using NPC buddies/bodyguards. 
 * **/setprophp \<Property ID\> \<Health\>**: Sets the starting health of all players in the range of 2 to 255.
