@@ -43,7 +43,7 @@ After these steps are complete you can now toggle editing mode using the command
 
 ----
 
-## Adding/Removing Shared Owners
+## Shared Owners
 
 Now that you have access to the editing mode a good first step is to learn how to give other players access to the editing mode as well. It can be good in case you wanna explore the system with a friend or want to get help editing from another player. 
 
@@ -91,7 +91,7 @@ You can also unlock your property using:
 ----
 
 ## Kicking/Banning players
-It's possible to kick players from your property. Kicks can be used with /lockprop to get rid of players that are already inside your property. The command for kicking is:
+It's possible to kick unwanted players from your property. Kicks can be used with /lockprop to get rid of players that are already inside your property. The command for kicking is:
 
 **/propkick \<Property ID\> \<Player Name\>**
 
@@ -116,28 +116,51 @@ Banned users can not enter the property again until the next server restart, whi
 
 A list of banned users can be displayed using the command:
 
-* **/propbans \<Property ID\>**
-
-----
-
-## Other General Commands
-
-Other general commands are listed in the command /genpropcmds and on the following wiki page in the section \"General Property Commands\": [General Property Commands](Property-Commands#General-Property-Commands). 
+**/propbans \<Property ID\>**
 
 ----
 
 ## Property Settings
 
-In each property, there are more than 30 different settings that can be applied to the property. Settings are applied by editors & owners
-[Setting Commands](Property-Commands#Property-Setting-Commands). 
+If you want to customize your property there are over 30 default settings you can apply to it. Settings can only be applied by editors & owners. 
 
+When changing the settings it's important that you use the command:
+
+**/saveprop \<Property ID\>**
+
+after applying them, otherwise, the settings will disappear after a time. 
+
+A list of all the settings and their description can be found here: [Setting Commands](Property-Commands#Property-Setting-Commands). Some settings are related to pickups and can be ignored for now until we get to the pickup section in the guide. Note that some commands require you to enter the number 0-4 into it, which is the [Property levels](#Shared-Owners) discussed previously. 
+
+The most common setting everyone should know is the command to set your property spawning position which is:
+
+**/setproploc \<Property ID\>**
+
+For Event properties or private properties some useful settings are:
+* **/setproptele \<Property ID\> 4** (Level 4 required for teleporting)
+* **/setpropcarscmd \<Property ID\> 4** (Level 4 required for bringing cars)
+* **/setpropteamup \<Property ID\> off** (Disables /teamup which teleports players to each other when they die)
+* **/setpropbuddy \<Property ID\> off** (Disables /addbuddy which can glitch through walls)
+* **/setpropcommand \<Property ID\> 0** (Disables /unlockedcmds which can cause weapon/skin changes)
+* **/setpropheal \<Property ID\> off** (Disables /heal)
+
+For DM properties some useful settings are:
+* **/setpropteam \<Property ID\> off** (Disables teams so everyone can fight each other)
+* **/setpropdriveby \<Property ID\> off** (Disables driveby)
+* **/setprophp \<Property ID\> \<Health\>** (Sets the max health)
+* **/setproparmour \<Property ID\> \<Armour\>** (Sets the max Armour)
+* **/setpropfpv \<Property ID\> \<On/Off\>**: Enables/Disables players from entering fpv (first person view). 
+
+For non-DM properties some useful settings are:
+* **/setpropweps \<Property ID\> fist** (Only fists are allowed in the property)
+* **/setpropteam \<Property ID\> 6** (Everyone is in the same team and can't kill each other)
+* **/setpropattack \<Property ID\> off** (Prevents players from attacking each other)
 
 ----
 
-## Property Commands
+## All Commands
 
-A list of all the property commands you can use can be found here: [Property Commands](Property-Commands)
-
+A list of all the property commands you can use can be found here: [Property Commands](Property-Commands). In this, we guide went over the most important commands in \"General Property Commands\" and \"Property Settings\". It's recommended to check out the other guides available in the next sections to get a better understanding of some of the other commands. 
 
 ----
 
