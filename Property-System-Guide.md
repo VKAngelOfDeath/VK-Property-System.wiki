@@ -45,7 +45,7 @@ After these steps are complete you can now toggle editing mode using the command
 
 ## Adding/Removing Shared Owners
 
-Now that you have access to the editing mode a good first step is to learn how to give other players access to the editing mode in your property as well. It can be good in case you wanna explore the system with a friend or want to get help from another player. 
+Now that you have access to the editing mode a good first step is to learn how to give other players access to the editing mode as well. It can be good in case you wanna explore the system with a friend or want to get help editing from another player. 
 
 Access to the property is divided up into the following levels:
 
@@ -59,7 +59,7 @@ Access to the property is divided up into the following levels:
 
 By default, the owner who buys the property is given access level 4, which can not be removed. Everyone else is access level 0. Access level 0 can only enter your property and interact with it. Level 3 can access editing mode. Level 4 can access editing mode and add other editors. 
 
-To give someone a higher access level they first have to be added to the shared owner list using the command:
+To give someone a higher access level they first need to be added to the shared owner list using the command:
 
 **/shareprop \<Property ID\> \<Player Name\> \<Level\>**
 
@@ -75,14 +75,56 @@ Finally, if you wanna remove a player completely you can use:
 
 ----
 
-## Learning more basic commands
+## Locking your property
 
-You've already learned about how to add/remove more shared owners. But there are other basic commands you can do that are listed in: /genpropcmds and on the following section in the command page: [General Property Commands](Property-Commands#General-Property-Commands). 
+By default, a property is open to the public, which means that any players can join your property and interact with it. This can be annoying, especially when you are editing your property, that's why it's possible to lock/unlock your property. To lock your property use the command:
 
-This section shows you some commands on how to lock & unlock the property as well some commands to ban/kick people from your property and much more that has been skipped in this guide. It's recommended that you look through the list and check them. But not all are that important. 
+**/lockprop \<Property ID\>**
+
+Where you replace **\<Property ID\>** with your own property ID. This command will last until your property becomes empty and it once again unlocks itself.
+
+You can also unlock your property using:
+
+**/unlockprop \<Property ID\>**
+
 
 ----
 
+## Kicking/Banning players
+It's possible to kick players from your property. Kicks can be used with /lockprop to get rid of players that are already inside your property. The command for kicking is:
+
+**/propkick \<Property ID\> \<Player Name\>**
+
+There also exist a command to kick multiple players called:
+
+**/propkickall \<Property ID\> \<1-3\>**
+
+Where the values \<1-3\> has the following the effect
+
+| Value | Description |
+|-------|-------------|
+| 1     | Kick everyone   |
+| 2     | Kick everyone except yourself      |
+| 3     | Kick all non members      |
+
+It is also possible to ban/unban people from your property using:
+
+**/propban \<Player Name\>**
+**/propunban \<Property ID\> \<Player Name\>**
+
+Banned users can not enter the property again until the next server restart, which usually is between 2-14 days. 
+
+A list of banned users can be displayed using the command:
+
+* **/propbans \<Property ID\>**
+
+----
+
+## Other General Commands
+
+Other general commands are listed in the command /genpropcmds and on the following wiki page in the section \"General Property Commands\": [General Property Commands](Property-Commands#General-Property-Commands). 
+
+----
 
 ## Property Settings
 
