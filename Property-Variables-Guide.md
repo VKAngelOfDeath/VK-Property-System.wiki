@@ -1,12 +1,17 @@
-## Variables (IN PROGRESSS)
+## Introduction
 
-Variables are used to store values in the form of text or numbers. They are very useful for implementing minigames, stories and scripts.
+The property variable system is a system that allows users to create, read, compare and write to variables using the pickup system. This guide describes what variables are and how they can be used. 
 
-Each variable has a name. The name is used to access the stored value of the variable. The property owners can create their own variables & variable names, as well as use the already existing ones found here: [Variable Name List](Variable-Name-List)
+----
 
-Values of variables are accessed using the symbol $. It must be at the start and end of a variable name.
+## What are variables?
 
-Example: To access the text/number of a variable with name **var_test**, you must use **$var_test$**. 
+Variables are used to store values in the form of text or numbers. They are very useful for implementing minigames, stories, and scripts.
+
+Each variable has a name. The name is used to access the stored value of the variable. The property owners can create their own variables & variable names, as well as use the already existing variables in vc-mp found here: [Variable Name List](Variable-Name-List)
+
+Values of variables are accessed using the symbol $. It must be at the start and end of a variable name. For example, to access the text/number of a variable with name **var_test**, you must use **$var_test$**.
+
 
 ----
 
