@@ -16,7 +16,7 @@ Values of variables are accessed using the symbol $. It must be at the start and
 
 ## Displaying Variables
 
-The most basic use case of the system is to display a variable value. Variable values can be displayed to players using [message pickups](Property-Commands#message-pickups). In the following example, we will use the variable **player_name** from [Variable Name List](Variable-Name-List) and the message pickup /addmsgpickup to display the name of the person who enters the message pickup. The pickup is created in the following way:
+The most basic use case of the system is to display a variable value. Variable values can be displayed to players using [message pickups](Property-Commands#message-pickups). In the following example, we will use the variable **player_name** from [Variable Name List](Variable-Name-List) and the message pickup **/addmsgpickup** to display the name of the person who enters the message pickup. The pickup is created in the following way:
 
 ``/addmsgpickup Hello $player_name$ welcome to the property``
 
