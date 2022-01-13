@@ -1,7 +1,7 @@
 
 ## Introduction
 
-The property variable system is a system that implements variables into properties using the pickup system. Variables are a very useful tool in the property system. They allow users to basically build and implement anything they want in a property. They can also be used to make the process of editing your property not only faster but also easier. Usually, if a user is struggling to make a particular property idea reality the property system is the way to go. ​This makes variables very useful for implementing unique minigames, stories, scripts, and designs in your property. 
+The property variable system is a system that implements variables into properties using the pickup system. Variables are a very useful tool in the property system. They allow users to basically build and implement anything they want. Variables can also be used to make the process of editing your property not only faster but also easier. Usually, if a user is struggling to make a particular property idea a reality the property system is the way to go. ​This makes variables very useful for implementing unique minigames, stories, scripts, and designs in your property. 
 
 ----
 
