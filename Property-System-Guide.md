@@ -63,7 +63,7 @@ To give someone a higher access level they first need to be added to the shared 
 
 **/shareprop \<Property ID\> \<Player Name\> \<Level\>**
 
-where you replace **\<Property ID\>**, **\<Player Name\>**, **\<Level\>** with the correct values/text of your choosing. Be sure to not give someone an editor rank or higher, if you don't trust them. 
+where you replace **\<Property ID\>** with your property ID, **\<Player Name\>** with the name of the player you are adding, **\<Level\>** with the level you are making them. Be sure to not give someone an editor rank or higher, if you don't trust them. 
 
 If you've already added a player once, you can change their level using:
 
