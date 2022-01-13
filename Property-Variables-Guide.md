@@ -1,26 +1,31 @@
+
 ## Introduction
 
-The property variable system is a system that allows owners to display, write, compare, and create variables using the pickup system. This guide describes what variables are and how they can be used. 
+The property variable system is a system that implements variables into properties using the pickup system. Variables are a very useful tool in the property system. They allow users to basically build and implement anything they want in a property. They can also be used to make the process of editing your property not only faster but also easier. Usually, if a user is struggling to make a particular property idea reality the property system is the way to go. ​This makes variables very useful for implementing unique minigames, stories, scripts, and designs in your property. 
 
 ----
 
-## What are variables?
+## Variables
 
-Variables are used to store values in the form of text or numbers. They are very useful for implementing unique minigames, stories, scripts, and designs in your property. 
+So what is variable? A Variable is basically like a container that stores a value in the form of a text or number. Each variable has a unique variable name. This variable name can be used to read what the value of the variable is or to write a new value into it. 
 
-Each variable has a name. The name is used to access the stored value of the variable. The property owners can create their own variables & variable names, as well as use the already existing variables in vc-mp found here: [Variable Name List](Variable-Name-List)
+## Features
 
-Values of variables are accessed using the symbol $. It must be at the start and end of a variable name. For example, to access the text/number of a variable with name **var_test**, you must use **$var_test$**.
+In terms of the features, the property variable system lets the property owner:
+- Access a huge amount of VC-MP variables listed here: [Variable Name List](Variable-Name-List)
+- Create their own variables that they can read, display and write to. 
+- Use variables inside pickups to control the pickup values. 
+- Create their own unique conditions to enter/interact with a pickup. 
 
 ----
 
-## Displaying Variables
+### Displaying Variables
 
-The most basic use case of the system is to display a variable value. Variable values can be displayed to players using [message pickups](Property-Commands#message-pickups). In the following example, we will use the variable **player_name** from [Variable Name List](Variable-Name-List) and the message pickup **/addmsgpickup** to display the name of the person who enters the message pickup. The pickup is created in the following way:
+One of the most basic use cases for a variable is to display its value. The value can be displayed inside [message pickups](Property-Commands#message-pickups) like for example **/addmsgpickup**. For this example, we will display variable **player_name** from [Variable Name List](Variable-Name-List) inside a message pickup. It is done by adding $ to the start and end of the variable name in the following way:
 
 ``/addmsgpickup Hello $player_name$ welcome to the property``
 
-If a player called test5 enters the message pickup, the message they receive will be:
+Now if for example, Test5 enters this pickup they will receive the message:
 
 ``Hello Test5 welcome to the property``
 
@@ -28,5 +33,5 @@ If a player called test5 enters the message pickup, the message they receive wil
 
 ## Important Notes
 
-* Commands might ask you for variables or variable names. When the command ask for a variable name you should use the names listed here: [Variable Name List](Variable-Name-List) or your own variable names. When it asks for a variable you should use the variable name with $ at the start and end of the name. For example if the variable name is **Player_Health** you should put it into the command as **$Player_Health$**.
+* Commands might ask you for variables or variable names. When the command asks for a variable name you should use the names listed here: [Variable Name List](Variable-Name-List) or your own variable names. When it asks for a variable you should use the variable name with $ at the start and end of the name. For example if the variable name is **Player_Health** you should put it into the command as **$Player_Health$**.
 * The variable names are case insensitive, which means that uppercase (A to Z) and lowercase (a to z) letters are the same. So if you see a variable name called: Player_Health, you can write it as: player_health, instead. 
