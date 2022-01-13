@@ -21,7 +21,7 @@ In terms of the features, the property variable system lets the property owner:
 
 ### Displaying Variables
 
-One of the most basic use cases for a variable is to display its value. The value can be displayed inside [message pickups](Property-Commands#message-pickups) like for example **/addmsgpickup**. For this example, we will display variable **player_name** from [Variable Name List](Variable-Name-List) inside a message pickup. It is done by adding $ to the start and end of the variable name in the following way:
+One of the most basic use cases for variables are to display their value. The value of a variable can be displayed inside [message pickups](Property-Commands#message-pickups) like for example **/addmsgpickup**. For this example, we will display the variable **player_name** from [Variable Name List](Variable-Name-List) inside a **/addmsgpickup**. It is done by adding $ to the start and end of the variable name in the following way:
 
 ``/addmsgpickup Hello $player_name$ welcome to the property``
 
