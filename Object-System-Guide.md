@@ -66,22 +66,28 @@ The object index can be found using the command:
 It displays a list of the object indexes and models in the distance you specify. What you have to do is to use /objectselect on all of indexes in the list. If you don't find it, try increasing the distance. Finding an object like this can be hard but there is no other way to do it. 
 
 Examples of what you can try out are to go as close to the middle of the object as possible and type:
+
 **/findobjects 5**
+
 **/findobjects 10**
+
 **/findobjects 20**
+
 ...
+
 **/findobjects 100**
 
 for each command check if you found the right object index with /objectselect. 
 
 
+----
 
 ## Selecting multiple objects
 It is possible to select multiple objects at once. It is recommended you do this if you for example have built a house using 3-20 objects and you want to move it all slightly to the side. 
 
 To do this you first have to enter editing mode and type **/osm** to enable the selection of multiple objects. To select multiple objects you simply shoot an object once to select it and twice to de-select it. It is important you pay attention to the messages. This command requires there to be a main object, which is the first object you shoot. If you de-select the first object, you have to either shoot the same first object again or another object to select it as the main object. 
 
-
+----
 
 ## Finding Model IDs
 
@@ -95,5 +101,12 @@ To find out the model IDs of the objects we want there are multiple ways to do s
 
 ----
 
-selecting multiple objects, /findobjects, etc see other commands
+## Upgrading the object limit
 
+By default, the object limit of a property is 200 objects. You can upgrade it by up to 400 objects by playing **/rewards** or by purchasing the upgrades at the **/zone**. In the zone, you can type **/buyobjectupgrade** to purchase 5 additional objects for 250 K. 
+
+----
+
+## More Object related commands
+
+For more object-related commands check: [Object commands](Property-Commands#object-commands)
