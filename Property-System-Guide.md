@@ -158,6 +158,14 @@ For non-DM properties some useful settings are:
 
 ----
 
+## Editing mode
+
+Before continuing to other guides. It is important to know of one more command, that command is the command to enter and exit editing mode. Certain commands or actions can only be performed when you are in editing mode. You can enter editing mode by typing **/propedit** and you can exit it by typing **/propedit** again. 
+
+All commands that require you to enter editing mode will display a message asking you to enter it.
+
+----
+
 ## All Commands
 
 A list of all the property commands you can use can be found here: [Property Commands](Property-Commands). In this, we guide went over the most important commands in \"General Property Commands\" and \"Property Settings\". It's recommended to check out the other guides available in the next sections to get a better understanding of some of the other commands. 
