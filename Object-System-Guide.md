@@ -1,6 +1,6 @@
 # Disclaimer
 
-Before you read this guide please read through the [Property Guide](Property-System-Guide) if you haven't done so already.
+Before you read this guide please read through the [Property Guide](Property-System-Guide) if you haven't done so already. This guy is intended both for beginners and people who are familiar with the object system. If you are a beginner
 
 ----
 
@@ -13,12 +13,6 @@ The object system is a system that lets editors and owners place objects and bui
 ## Objects
 
 Each object in a property has two IDs: **Model ID** and **Index**. The **model ID** is the ID for the model of the object from 1 to 6100, which is used for command that creates objects described in later sections. The **index** is a unique number assigned to each object you create in your property starting from 0 to 200/400
-
-----
-
-
-## Using the w, a, d, s keys
-
 
 ----
 
@@ -36,16 +30,11 @@ An example of the command is as follows:
 
 **/addobject 2 303**
 
-----
-
-## Selecting an object
-
-In order to edit an object's position, rotation and to perform other actions, the object has to be first selected. If you type **/addobject** the object you created will be selected automatically for you. But if you want to select another object you can simply shoot at it to select. If you see a message saying the object is selected then you can move on to the next step. Otherwise, If you see no message saying the object is selected type **/propedit** to enter editing mode and then shoot the object again. 
 
 ----
 ## Editing an object
 
-To edit your selected object there are multiple actions you can perform. The actions are listed below and can also be found in-game by typing **/editingkeys**.
+To edit your selected object there are multiple actions you can perform. The actions are listed below and can also be found in-game by typing **/editingkeys**. If nothing happens when you press the keys make sure num-lock is disabled on your keyboard and that your object is correctly [selected ](Object-System-Guide#Selecting-an-already-existing-object).  
 
 | Action  | Description                                                                                                                                                                                                     |
 |---------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -57,6 +46,42 @@ To edit your selected object there are multiple actions you can perform. The act
 | Delete | Press **Delete** to delete the object.                                                                                                                                                                           |
 
 You can also type **/wasd** in-game to change the controls from the **up**, **down**, **right** and **left** keys to **w**, **a**, **s** and **d** keys. The command **/arrows** can also be typed to revert back to the original keys if you type **/wasd**. 
+
+After your object is placed make sure to save it by pressing **P** and then if a message comes up the object is saved you can do **/propedit** to exit editing mode if you have no other objects to edit. 
+
+## Selecting an already existing object
+
+If you want to edit an object again or if you somehow de-selected it by mistake, you have to first select it before you can edit it. There are two methods to do so. 
+
+If your **object is solid**, meaning that if you shoot it your shots do not go through it. You can select the object again by shooting it. If you do not see a message saying the object is selected please use **/propedit** to enter editing mode first. 
+
+If your **object is not solid**, meaning that if you shoot it your shots go through the object. You have to select it using the command:
+
+**/objectselect \<Object index\>**
+
+The object index can be found using the command:
+
+**/findobjects \<Distance\>**
+
+It displays a list of the object indexes and models in the distance you specify. What you have to do is to use /objectselect on all of indexes in the list. If you don't find it, try increasing the distance. Finding an object like this can be hard but there is no other way to do it. 
+
+Examples of what you can try out are to go as close to the middle of the object as possible and type:
+**/findobjects 5**
+**/findobjects 10**
+**/findobjects 20**
+...
+**/findobjects 100**
+
+for each command check if you found the right object index with /objectselect. 
+
+
+
+## Selecting multiple objects
+It is possible to select multiple objects at once. It is recommended you do this if you for example have built a house using 3-20 objects and you want to move it all slightly to the side. 
+
+To do this you first have to enter editing mode and type **/osm** to enable the selection of multiple objects. To select multiple objects you simply shoot an object once to select it and twice to de-select it. It is important you pay attention to the messages. This command requires there to be a main object, which is the first object you shoot. If you de-select the first object, you have to either shoot the same first object again or another object to select it as the main object. 
+
+
 
 ## Finding Model IDs
 
@@ -70,5 +95,5 @@ To find out the model IDs of the objects we want there are multiple ways to do s
 
 ----
 
-
+selecting multiple objects, /findobjects, etc see other commands
 
