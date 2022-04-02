@@ -56,7 +56,7 @@ To edit your selected object there are multiple actions you can perform. The act
 | Sensitivity  | Press **Num2**, **Num8** or use /sense to adjust object move/rotation sensitivity.                                                                                                                                                                      |
 | Delete | Press **Delete** to delete the object.                                                                                                                                                                           |
 
-
+You can also type **/wasd** in-game to change the controls from the **up**, **down**, **right** and **left** keys to **w**, **a**, **s** and **d** keys. The command **/arrows** can also be typed to revert back to the original keys if you type **/wasd**. 
 
 ## Finding Model IDs
 
