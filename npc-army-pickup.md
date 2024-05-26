@@ -22,6 +22,6 @@ Create army pickups that can be controlled through a custom command.
 `/changepickupcommand <Index> npcarmy2`
 
 Use the command:
-`(model, health, damage, attack id, amount, pickup)
+`(model, health, damage, attack id, amount, pickup)`
 
-/p npcarmy 8 5 1 1 75 71`
+`/p npcarmy 8 5 1 1 75 71`
