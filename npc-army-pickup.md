@@ -18,8 +18,10 @@ This command creates an army of NPCs that attacks the player who enters the pick
 Create army pickups that can be controlled through a custom command. 
 
 `/addnpcarmypickup2 $command_argument_1$ $command_argument_2$ $command_argument_3$ $command_argument_4$ $command_argument_5$ $command_argument_6$`
+
 `/changepickupcommand <Index> npcarmy2`
 
 Use the command:
 `(model, health, damage, attack id, amount, pickup)
+
 /p npcarmy 8 5 1 1 75 71`
