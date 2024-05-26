@@ -1,6 +1,6 @@
 # Disclaimer
 
-Before you read this guide please read through the [Property Guide](Property-System-Guide) if you haven't done so already. This guy is intended both for beginners and people who are familiar with the object system. If you are a beginner
+Before you read this guide please read through the [Property Guide](Property-System-Guide) if you haven't done so already. This guide is intended both for beginners and people who are familiar with the object system.
 
 ----
 
