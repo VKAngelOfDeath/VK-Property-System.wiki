@@ -130,7 +130,7 @@
 
 ## General Vehicle Commands
 
-* **/buypropveh /buypropveh \<Property ID\> \<Model ID\> \<Color 1\> \<Color 2\>**: Let's you define a color for your vehicles.
+* **/buypropveh /buypropveh \<Property ID\> \<Model ID\> \<Color 1\> \<Color 2\>**: Let's you create a vehicle of any model/color and place it in your property. Each vehicle slot costs money. 
 * **/gotovehicle**
 * **/getpropcar**
 * **/sharepropcar**
