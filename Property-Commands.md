@@ -416,6 +416,9 @@
 * **/addnpcnamepickup**
 * **/addnpckillpickup**
 * **/addnpcattackpickup**
+* **[/addnpcarmypickup](#npc-army-pickup)**
+* **[/addnpcarmypickup2](#npc-army-pickup)**
+* **[/addnpcremovearmypickup](#npc-army-pickup)**
 
 ---
 ### Trigger Pickups
