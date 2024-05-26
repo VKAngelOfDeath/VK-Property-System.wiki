@@ -11,6 +11,8 @@
 
 This command creates an army of NPCs that attacks the player who enters the pickup. When all NPCs die the <Pickup Index> is triggered. You can enter several of this pickups at the same time, but you can only create up to 75 NPCs in total. The <Pickup Index> has to be a player indepdent pickup to work. Only 1 pickup index can be triggered when all NPC die, the pickup index will be the <Pickup Index> defined by the /addnpcarmypickup that a player last entered. If you want multiple pickups to be triggered instead of just one follow the advice given in /setconvpickup using /addtriggerallpickup or /addrandomplayertriggerpickup. Try out /addnpcarmypickup2 if you want each NPC to attack a random player in the prop.
 
+Use /addnpcremovearmypickup to remove the entire army when entering the pickup
+
 ---
 
 ## Examples
