@@ -33,5 +33,5 @@ Now if for example, Test5 enters this pickup they will receive the message:
 
 ## Important Notes
 
-* Commands might ask you for variables or variable names. When the command asks for a variable name you should use the names listed here: [Variable Name List](Variable-Name-List) or your own variable names. When it asks for a variable you should use the variable name with $ at the start and end of the name. For example if the variable name is **Player_Health** you should put it into the command as ** $Player_Health$ **.
+* Commands might ask you for variables or variable names. When the command asks for a variable name you should use the names listed here: [Variable Name List](Variable-Name-List) or your own variable names. When it asks for a variable you should use the variable name with $ at the start and end of the name. For example if the variable name is **Player_Health** you should put it into the command as **\$Player_Health\$**.
 * The variable names are case insensitive, which means that uppercase (A to Z) and lowercase (a to z) letters are the same. So if you see a variable name called: Player_Health, you can write it as: player_health, instead. 
