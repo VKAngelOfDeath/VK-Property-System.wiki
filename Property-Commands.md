@@ -130,7 +130,7 @@
 
 ## General Vehicle Commands
 
-* **/buypropveh /buypropveh \<Property ID\> \<Model ID\> \<Color 1\> \<Color 2\>**: For more help type /propvehhelp. Use /vehlist to see a list of all vehicles. Checkout /showroom to see all custom vehicle models! Use color -1 for random colors!
+* **/buypropveh /buypropveh \<Property ID\> \<Model ID\> \<Color 1\> \<Color 2\>**: Let's you define a color for your vehicles.
 * **/gotovehicle**
 * **/getpropcar**
 * **/sharepropcar**
