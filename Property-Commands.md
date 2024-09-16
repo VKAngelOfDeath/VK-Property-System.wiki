@@ -58,53 +58,52 @@
 * **/dm**: Displays a list of common & simple DM properties created by the community
 * **/map**: Displays a list of a small fraction of the maps created by the community. 
 * **/leave**: Used to leave your current property.
-* **/buyprop \<Property ID\>**: Used to buy a property.
+* **/buyprop \<Property ID\>**: Used to buy a world 1 property such as stores, mansions, houses, etc.
 * **/buycustomprop \<Name\>**: Used to buy a custom property.
-* **/sellprop**: Used to sell a property.
-* **/propedit**: Used to enable or disable editing in a property
+* **/sellprop**: Used to sell a world 1 property.
+* **/propedit**: Used to enable or disable editing mode in a custom property.
 * **/saveprop \<Property ID\>**: Used to save the current /settings and shared owners of the property.
 * **/lockprop \<Property ID\>**: Used to lock the property for everyone.
 * **/lockprop2 \<Property ID\> \<Level\>**: Used to lock the property only for a specific level and lower. 
 * **/unlockprop \<Property ID\>**: Used to unlock the property for everyone. 
-* **/shareprop \<Property ID\> \<Player Name\> \<Level\>**: Used to add a player into the shared owner list. Level 1 to 2: Minor access to certain commands. Level 3 is an editor with access to /propedit. Level 4 is an owner who can add other editors.
-* **/changepropsettings \<Property ID\> \<Player Name\> \<Level\>**: Used to change the level of a player who has already been added into /addpropmember.
-* **/delshareprop \<Property ID\> \<Player Name\>**: Remove a player from your shared owner list.
-* **/propkick \<Property ID\> \<Player Name\>**: Kicks a player a property.
-* **/propkickall \<Property ID\> \<1-3\>**: Kicks all players from a property. 1 = Kick everyone. 2 = Kick everyone except yourself. 3 = Kick all non members. 
+* **/shareprop \<Property ID\> \<Player Name\> \<Level\>**: Used to add a player to the shared owners list. Level 1 to 2: Minor access to certain commands. Level 3 shared owner can access /propedit. Level 4 is an owner who can add other members.
+* **/changepropsettings \<Property ID\> \<Player Name\> \<Level\>**: Used to change the level of a player who has already been added by /addpropmember.
+* **/delshareprop \<Property ID\> \<Player Name\>**: Removes a player from your shared owners list.
+* **/propkick \<Property ID\> \<Player Name\>**: Kicks the specified player from the specified property. (Your property level has to be 2 or higher in order to use this command)
+* **/propkickall \<Property ID\> \<1-3\>**: Kicks all players from a property. 1 = Kicks everyone. 2 = Kicks everyone except yourself. 3 = Kicks all non-members. 
 * **/propban \<Property ID\> \<Player Name\>**: Bans a user from entering the property until the next server restart.
 * **/propunban \<Property ID\> \<Player Name\>**: Unbans a user from the property.
-* **/propbans \<Property ID\>**: Displays a list of the players banned from a property.
-* **/propdoor \<Property ID\> \<Door ID\>**: Locks/Unlocks the doors of properties in world 1. 
-* **/mapicons**: Displays an image showing the map icons and their ID.
-* **/teamcolors**: Displays an image showing the team colors and their ID.
-* **/teamids**: Displays an image showing the team ID.
+* **/propbans \<Property ID\>**: Displays a list of players banned from a property.
+* **/propdoor \<Property ID\> \<Door ID\>**: Locks/Unlocks the doors of world 1 properties. 
+* **/mapicons**: Displays an image that shows map icons and their IDs.
+* **/teamids**: Displays an image that shows all teams IDs and teams colors IDs.
 * **/propertyhelp**: Contains some more info & help regarding the property commands (OUTDATED)
 
 ---
 # Property Setting Commands 
 
 * **/mypropsettings**: Displays a list of most of the property settings defined in the property.
-* **/setproploc \<Property ID\>**: Sets /proploc & spawn location of your property.
+* **/setproploc \<Property ID\>**: Sets the spawn location of your property.
 * **/setpropname \<Property ID\> \<Name\>**: Sets the name of your property. 
 * **/setpropstats \<Property ID\> \<On/Off\>**: Enables/Disables upgrades & player property stats (kills, deaths)
-* **/setpropstatssave \<Property ID\> \<On/Off\>**: Enables/Disables database saves of upgrades & variables with name: var_saved.
+* **/setpropstatssave \<Property ID\> \<On/Off\>**: Enables/Disables database saves of upgrades & variables with the name: var_saved.
 * **/setpropcashreward \<Property ID\> \<Cash\>**: Sets the amount of cash gained per NPC or player kill. 
-* **/setpropweps \<Property ID\> \<Weapon List/Off\>**: Sets a list of weapons everyone in the property spawns with. It also blocks /wep. Default off. 
-* **/setproptele \<Property ID\> \<0-4\>**: Sets the level required for /goto and /gotoloc. Default 0. 
-* **/setpropcarscmd \<Property ID\> \<0-4\>**: Sets the level required for /getcar and /getpropcar. 
+* **/setpropweps \<Property ID\> \<Weapon List/Off\>**: Sets a list of weapons for everyone in the property to spawn with. It also blocks players from using /wep. Default = off. 
+* **/setproptele \<Property ID\> \<0-4\>**: Sets the level required for using /goto and /gotoloc. Default = 0. 
+* **/setpropcarscmd \<Property ID\> \<0-4\>**: Sets the level required for using /getcar and /getpropcar. Default = 0. 
 * **/setpropteam \<Property ID\> \<On/Off/Team ID\>**: Enables/Disables teams or defines a common team ID for players.
-* **/setpropattack \<Property ID\> \<On/Off\>***: Enables/Disables players from attacking each other.
-* **/setpropfpv \<Property ID\> \<On/Off\>**: Enables/Disables players from entering fpv (first person view). 
-* **/setpropdriveby \<Property ID\> \<On/Off\>**: Enables/Disables driveby from cars. 
+* **/setpropattack \<Property ID\> \<On/Off\>***: Enables/Disables the ability of players attacking/shooting each other.
+* **/setpropfpv \<Property ID\> \<On/Off\>**: Enables/Disables the ability of players entering fpv mode (first person view). 
+* **/setpropdriveby \<Property ID\> \<On/Off\>**: Enables/Disables the ability to driveby in vehicles. 
 * **/setpropheal \<Property ID\> \<On/Off\>**: Enables/Disables the usage of the /heal command.
 * **/setpropskin \<Property ID\> \<Skin ID/Off>**: Sets a common skin ID for players or allows them to use any skins. 
-* **/setpropradar \<Property ID\> \<On/Off/Normal\>**: Enables/Disables players from showing up on the map or if put to normal allows players to use /radaroff and /radaron themselves. 
-* **/setpropdistance \<Property ID\> \<On/Off\>**: Enables/Disables the usage of the /distance command used to get the distance between you and other players.
-* **/setpropbuddy**: Enables/Disables players from using NPC buddies/bodyguards. 
+* **/setpropradar \<Property ID\> \<On/Off/Normal\>**: Enables/Disables players icons from showing up on the map. If put to normal, allows the players to use /radaroff and /radaron themselves. 
+* **/setpropdistance \<Property ID\> \<On/Off\>**: Enables/Disables the usage of the /distance command. (/distance is used to get the distance between you and other players.)
+* **/setpropbuddy**: Enables/Disables the ability of players using NPC buddies/bodyguards through /addbuddy command.
 * **/setprophp \<Property ID\> \<Health\>**: Sets the starting health of all players in the range of 2 to 255.
 * **/setpropmaxplayers \<Property ID\> \<Max Players\>**: Sets the max amount of players allowed in the property.
 * **/setproparmour \<Property ID\> \<Armour\>**: Sets the starting armour of all players in the range of 0 to 255.
-* **/setpropimmunity \<Property ID\> \<Immunity\>**: Sets the default immunity to damage setting for all players. See [Immunity ID](Immunity-ID).
+* **/setpropimmunity \<Property ID\> \<Immunity\>**: Sets the default immunity to damage settings for all players. See [Immunity ID](Immunity-ID).
 * **/setpropteamup \<Property ID\> \<On/Off\>**: Enables/Disables the usage of the /teamup command. 
 * **/setpropzlimit \<Property ID\> \<On/Off\>**: Defines the maximum height of the property world before players are teleported back to a spawn location.
 * **/setpropspawnpickup \<Property ID\> \<Pickup ID\>**: Sets the ID of the pickup everyone in the property will automatically interact with when spawning.
@@ -130,51 +129,51 @@
 
 ## General Vehicle Commands
 
-* **/buypropveh /buypropveh \<Property ID\> \<Model ID\> \<Color 1\> \<Color 2\>**: Let's you create a vehicle of any model/color and place it in your property. Each vehicle slot costs money. 
-* **/gotovehicle**
-* **/getpropcar**
-* **/sharepropcar**
-* **/propvehkick**
-* **/lockpropcar**
-* **/unlockpropcar**
-* **/flippropcar**
-* **/propvehlight**
-* **/propvehalarm**
-* **/vehsettings**
-* **/vehpickups**
+* **/buypropveh \<Property ID\> \<Model ID\> \<Color 1\> \<Color 2\>**: Let's you create a vehicle of any model/color and place it in your property. Each vehicle slot costs money.
+* **/gotovehicle**: Teleports you to a vehicle inside your property.
+* **/getpropcar (getpropveh) \<Property ID\> \<Vehicle Index\>**: Teleports a property vehicle to the player. Works inside and outside the property. Noting that there are some restrictions on custom vehicles for shared owners (They must own the vehicle's model first).
+* **/sharepropcar \<Property ID\> \<Vehicle Index\> \<1/2\> \<Player\>**: Sets maximum two shared owners per vehicle. 1 is the first slot and 2 is the second slot. Type "None" as a name to remove a shared owner based on the entered slot.
+* **/propvehkick \<Property ID\> \<Vehicle Index\>**: Kicks the current driver out of the property vehicle. (Works inside and outside the property)
+* **/lockpropcar \<Property ID\> \<Vehicle Index\>**: Locks the property vehicle so players can't enter it. (Works inside and outside the property)
+* **/unlockpropcar \<Property ID\> \<Vehicle Index\>**: Unlocks the property vehicle so players can enter it. (Works inside and outside the property)
+* **/flippropcar \<Property ID\> \<Vehicle Index\>**: Flips the vehicle making. Can be used for landing or stuck situations. (Works inside and outside the property)
+* **/propvehlight \<Property ID\> \<Vehicle Index\> \<On/Off\>**: Triggers the vehicle's lights on and off. (Works inside and outside the property)
+* **/propvehalarm \<Property ID\> \<Vehicle Index\> \<On/Off\>**: Triggers the vehicle's alarm on and off. (Works inside and outside the property)
+* **/vehsettings**: Displays a list of commands that allows you to adjust vehicle settings such as position, model, color, etc.
+* **/vehpickups**: Displays a list of pickup commands that can be used to control/adjust property vehicles. Such as buying, bringing, locking, etc.
 
 ---
 
 ## Vehicle Setting Commands
 
-* **/setpropvehpos**
-* **/setpropvehmodel**
-* **/setpropvehcolor**
-* **/setpropvehimmunity**
-* **/setpropvehghost**
-* **/setpropvehupgrade**
-* **/setpropvehhandling**
+* **/setpropvehpos \<Property ID\> \<Vehicle Index\>**: Sets the vehicle's spawn location to the player's current position and angle.
+* **/setpropvehmodel \<Property ID\> \<Vehicle Index\> \<Model ID\>**: Sets the vehicle's model.
+* **/setpropvehcolor \<Property ID\> \<Vehicle Index\> \<Color 1\> \<Color 2\>**: Sets the primary and secondary vehicle colors. Using "-1" as a color ID creates a random color everytime the vehicle is created.
+* **/setpropvehimmunity \<Property ID\> \<Vehicle Index\> \<Immunity\>**: Allows you to make the vehicle immune to certain things. 0 = no immunity. 1 = bulletproof, 2 = fireproof, 4 = explosion-proof, 8 = collision-proof, 16 = melee-proof, 32 = immune to falling down, 64 = immune to critical shot/headshot, 255 = almost immune to everything (no support from VC-MP exist for complete immunity). If you want a combination just plus them together. Example to get: bullet, explosion and fire immunity: 1+2+4 = 7. (Warning: vehicles with the immunity setting larger than zero can't be brought outside the property with /getpropcar.)
+* **/setpropvehghost \<Property ID\> \<Vehicle Index\> \<1/0\>**: 1 = turns your vehicle into a ghost car (can't collide with other vehicles). 0 = returns it to normal. (Warning: vehicles with the ghost setting on can't be brought outside the property with /getpropcar.)
+* **/setpropvehupgrade \<Property ID\> \<Vehicle Index\> \<Upgrade ID\>**: Makes it so players can't enter the vehicle nor bring it via /getpropcar without having a specific property upgrade.
+* **/setpropvehhandling \<Property ID\> \<Vehicle Index\> \<Handling\>**: Adjusts the vehicle's handling values. 0 = Default handling. 1 = Drifting. Credits to Sebastian for the handling values!
 
 ---
 # Player Commands
 
-* **/propplayers**
-* **/givepropattack**
-* **/setpropfreeze**
-* **/setpropfreezeall**
-* **/setpropunfreeze**
-* **/setpropunfreezeall**
-* **/resetpropstats**
-* **/givepropupgrade (addplayerupgrade)**
-* **/setupgradeall**
-* **/setrandomupgradeall (divideupgrades)**
-* **/removeupgradeall**
-* **/removeplayerupgrade**
-* **/setpropcash**
-* **/givepropcash**
-* **/setpropcashall**
-* **/givepropcashall**
-* **/playerpickups**
+* **/propplayers \<Property ID\>**: Displays a list of the current players inside the property.
+* **/givepropattack \<Property ID\> \<Player\> \<on/off\>**: Enables\Disables the ability to attack/shoot for a specific player.
+* **/setpropfreeze \<Player\>**: Freezes a specific player so they lost the ability to move or use teleportation commands.
+* **/setpropfreezeall**: Freezes all the players inside the property except the user. Disabling the ability to move or use teleportation commands.
+* **/setpropunfreeze \<Player\>**: Unfreezes a specific player so they regain the ability to move and use teleportation commands.
+* **/setpropunfreezeall**: Unfreezes all the players inside the property so they regain the ability to move and use teleportation commands.
+* **/resetpropstats**: Resets all property upgrades & player property stats (kills, deaths) to 0.
+* **/givepropupgrade (addplayerupgrade) \<Player\> \<Upgrade ID\>**: This command will give a player an upgrade that you have defined in /allpropupgrades. Enable /setpropstatssave if you want players to keep the upgrades after they exit the property.
+* **/setupgradeall \<Upgrade\>**: Enter an upgrade that will be given to everyone in the property.
+* **/setrandomupgradeall (divideupgrades) \<ID\> \<List of Upgrade IDs\>**: This command is designed for events that use upgrades to divide players into teams. Each player in the property will get one of the upgrades. The command is designed to equally divide the upgrades among all players (there will for example not be more players with one upgrade than the other). ID 1 & 3: Everyone except the person who types the command will get an upgrade. ID 2 & 4: Everyone will get an upgrade. Note: ID 1 and 2 will reset all the upgrades a player has, while ID 3 and 4 won't.
+* **/removeupgradeall \<Upgrade\>**: Enter an upgrade that will be removed from everyone in the property.
+* **/removeplayerupgrade \<Player\> \<Upgrade ID\>**: Removes an upgrade a player has.
+* **/setpropcash \<Player\> \<Cash\>**: Sets the property cash for a player to the entered amount.
+* **/givepropcash \<Player\> \<Cash increase/decrease\>**: Increases/Decreases a player's cash by the entered amount.
+* **/setpropcashall \<Cash\>**: Sets the property cash for all players in the property to the entered amount.
+* **/givepropcashall \<Cash increase/decrease\>**: Increases/Decreases all property players cash by the entered amount.
+* **/playerpickups**: Displays a list of pickup commands that can be used to control/adjust property players. Such as skins, teleportation, health, etc.
 
 ---
 # Object Commands
@@ -183,34 +182,37 @@
 
 ## General Object Commands
 
-* **/findobjects**
-* **/infmodelsearch**
-* **/opm (object print mode)**
-* **/osm (object select mode)**
-* **/propedit**
-* **/addobject**
-* **/addobject2**
-* **/objectselect**
-* **/gotoobject**
-* **/editingkeys**
-* **/deleteallpropobjects**
-* **/objectsettings**
-* **/objectpickups**
+* **/findobjects \<Distance\>**: Displays a list of all the objects inside the entered distance. (Distance Range: 1-100)
+* **/infmodelsearch \<Model Name\>**: Displays a list of all the GTA VC objects that meet the name requirment. (Example: "/infmodelsearch road" displays a list of all roads objects in GTA VC)
+* **/opm (object print mode) \<true/false\>**: Displays the shot object's model, coordinates, and shot coordinates. (Notes: you should avoid shooting in fpv mode or using shotguns, snipers and arms. Also not all objects can be printed with this command. Only default map objects can be printed. Also checkout https://vkserver.forumotion.com/t1682-object-ids.)
+* **/osm (object select mode)**: Changes the object selection mode from one object at a time, to multiple objects at a time. Maximum amount of objects selected at the same time: 20. Enter the command again to switch between selection modes. (Note: An object will be selected the first time you shoot it and deselected the second time.)
+* **/propedit**: Triggers property editing mode on/off. (Alternative: Pressing "Ins"/"Insert" button on your keyboard.)
+* **/addobject \<Type\> \<Model ID\>**: Creates a new object. Type 1 = normal default placement. Type 2 = a different type of placement.
+* **/addobject2 \<Model ID\> \<X\> \<Y\> \<Z\>**: Allows you to create an object based on X, Y and Z coordinates.
+* **/objectselect \<Index\>**: Selects an object based on it's index without having to shoot it. Very useful in dealing with unshootable objects such as LOD objects, or selecting objects from range.
+* **/gotoobject \<Z Offset\> \<Index\>**: Teleports you to an object in your property. Put z offset to 0 or increase/decrease it if you need to get a better height where you're teleported.
+* **/editingkeys**: Displays a list of keyboard keys that will make editing much easier, faster, and more organized.
+* **/deleteallpropobjects \<Property ID\>**: Deletes all the objects inside a property.
+* **/objinfo \< 0-94 / all\>**: Used to view descriptions of custom server objects. Type all into the command if you want the full list or just use a number if you need the description for only one model.
+* **/objectsettings**: Displays a list of commands that allows you to adjust objects settings such as position, alpha, rotation, etc.
+* **/objectpickups**: Displays a list of pickup commands that can be used to control/adjust objects. Such as moving the object, rotating it, etc.
 
 ---
 
 ## Object Setting Commands
 
-* **/sense**
-* **/arrows**
-* **/wasd**
-* **/setobjecttype**
-* **/setobjectpickup**
-* **/changeobjectalpha**
-* **/changeobjectpos**
-* **/changeobjectpos2-3**
-* **/changeobjectrotation**
-* **/changeobjectrotation2-3**
+* **/sense (sensitivity) \<Sensitivity\>**: Changes the speed of moving objects while editing. (Sensitivity Range: 0-500)
+* **/arrows**: Allows the user to use keyboard arrows keys for editing. This is set by default.
+* **/wasd**: Allows the user to use WASD keys for editing.
+* **/setobjecttype \<Type\>**: Adds a reaction to bumping/shooting an object. Bumping: 1-5. Shooting: 6-10. 0 = Normal (nothing). 1/6 = Death, 2/7 = alpha change, 3/8 = explosion, 4/9 = Molotov, 5/10 = Camera shake. (Note: This command cancels /setobjectpickup.)
+* **/setobjectpickup \<Type\> \<Pickup Index\>**: This command allows you to assign a pickup to an object and select how the object triggers the pickup for the player. Type 0 = Nothing (normal). Type 1 = object bump, type 2 = object shot, type 3 = both, type 4 = setting used in /lumberjack. (Note: This command cancels /setobjecttype.)
+* **/changeobjectalpha \<Number\>**: Changes the alpha/visibility of an object. (Alpha Range: 0-255)
+* **/changeobjectpos**: Changes the position of the currently selected object(s) to the player's current position.
+* **/changeobjectpos2 \<X Change\> \<Y Change\> \<Z Change\>**: Moves the object by X, Y, and Z values. Useful for advanced property editing. (Increases/Decreases the value)
+* **/changeobjectpos3 \<X\> \<Y\> \<Z\>**: Moves the object to the entered X, Y, and Z coordinates. (Sets the value)
+* **/changeobjectrotation \<Object Index\>**: Rotates the currently selected object to the rotation of the object index you specify. (Matches an object's rotation with another's.)
+* **/changeobjectrotation2 \<X Change\> \<Y Change\> \<Z Change\>**: Rotates the object by X, Y, and Z values. (Increases/Decreases the value)
+* **/changeobjectrotation3 \<X\> \<Y\> \<Z\>**: Rotates the object to the entered X, Y, and Z values. (Sets the value)
 
 ---
 
@@ -219,37 +221,39 @@
 
 ## Pickup Command List
 
-* **/genpickupcmds**
-* **/pickupsettings**
-* **/messagepickups**
-* **/objectpickups**
-* **/playerpickups**
-* **/statspickups (upgradepickups)**
-* **/proppickups**
-* **/pickups**
-* **/npcpickups**
-* **/vehiclepickups**
-* **/triggerpickups**
-* **/labelpickups**
-* **/variablepickups**
-* **/addpickupcmds**
+* **/genpickupcmds**: Displays a list of the basic/general pickup commands such as locking/unlocking pickups, removing pickups, etc.
+* **/pickupsettings**: Displays a list of commands that allows you to adjust pickups settings such as alpha, model, pos, etc.
+* **/messagepickups**: Displays a list of pickups that specify in creating property messages, convos, and announcements pickups.
+* **/objectpickups**: Displays a list of pickups that can be used to control/adjust objects. Such as moving the object, rotating it, etc.
+* **/playerpickups**: Displays a list of pickups that can be used to control/adjust property players. Such as skins, teleportation, health, etc.
+* **/statspickups (upgradepickups)**: Displays a list of pickups that specify in stats and upgrades related pickups.
+* **/proppickups**: Displays a list of a variety of pickups that can do not change/adjust vehicles, players, objects, nor pickups. Such as bombpickup, firepickup, etc.
+* **/pickups**: Displays a list of pickups that can be used to control/adjust other pickups. Such as position, model, accessibility, etc.
+* **/npcpickups**: Displays a list of pickups that can be used to control/adjust NPCs. Such as checkpoints, team, moving, etc.
+* **/vehiclepickups**: Displays a list of pickups that can be used to control/adjust property vehicles. Such as buying, bringing, locking, etc.
+* **/triggerpickups**: Displays a list of pickups that specify in triggering other pickups.
+* **/labelpickups**: Displays a list of pickups that can be used to control/adjust labels. Such as alpha, color, position, etc.
+* **/variablepickups**: Displays a list of pickups that specify in dealing with the variables system.
+* **/addpickupcmds**: Displays a list of all creatable pickups. (Displays all the pickups from "**genpickupcmds**" to "**variablepickups**".)
 ---
 ## General Pickup Commands
 
-* **/findpickups**
-* **/removepickup**
-* **/editpickup**
-* **/gotopickup**
-* **/copypickup**
-* **/removeallpickup**
-* **/lockpickup**
-* **/unlockpickup**
-* **/lockpickuprange**
-* **/unlockpickuprange**
-* **/usepickup**
-* **/autotriggerpickup**
-* **/autotriggerlist**
-* **/gotoc**
+* **/findpickups \<Distance\>**: Displays a list of all the pickups inside the entered distance. (Distance Range: 1-100)
+* **/removepickup \<Pickup Index\>**: Removes pickups. Due to conflictions that can happen from removing pickups, this command can now remove the last added pickup only. Check "forceremovepickup".
+* **/forceremovepickup \<Pickup Index\>**: Removes any pickup.
+* **/editpickup \<Pickup Index\> \<Copy pickup Index\>**: Use this to transfer the pickup values from \<Copy Pickup Index\> to \<Pickup Index\>. When you make an editing mistake, use this command to fix it.
+* **/gotopickup \<Pickup Index\>**: Teleports you to a pickup in your property.
+* **/copypickup \<Pickup Index\>**: Copies the pickup and all /pickupsettings defined including autotriggers.
+* **/copypickup2 \<Pickup Index\>**: Copies only the pickup without all /pickupsettings except level.
+* **/removeallpickup**: Removes all the pickups inside the property.
+* **/lockpickup \<Pickups Indexes List\>**: Enter a list of pickups indexes you want to be locked.
+* **/unlockpickup \<Pickups Indexes List\>**: Enter a list of pickups indexes you want to be unlocked.
+* **/lockpickuprange \<Start\> \<End\>**: Locks all the pickups between Start Index and End Index. (Start/End Indexes included.)
+* **/unlockpickuprange \<Start\> \<End\>**: Unlocks all the pickups between Start Index and End Index. (Start/End Indexes included.)
+* **/usepickup \<Start\> \<End\>**: This command can be used as an alternative for entering pickups. If you just want one index then enter it 2 times in start and end. Note that this command can't trigger the pickups with type 21 (/addtriggerpickup).
+* **/autotriggerpickup \<Pickup Index\> \<0-4\> \<Seconds\> \<Offset Seconds\>**: 0 = disables auto triggering. 1 = The server triggers the pickup forever (Not possible on pickups like /addhppickup or other player related pickups since the server is not a person). 2 = Triggers the pickup for everyone in the property forever (Can use it on every pickup). 3 = Like 1 but only triggers it once. 4 = like 2 but only triggers it once! Seconds = how many seconds until <pickup index> is triggered. Offset = How many seconds until the counting starts, recommended to put to 0 for beginners.
+* **/autotriggerlist**: Displays a list of all autotriggerpickups in the property and their types.
+* **/gotoc \<Checkpoint Index\>**: Teleports you to a checkpoint in a custom property.
 
 ---
 ## Pickup Setting commands
