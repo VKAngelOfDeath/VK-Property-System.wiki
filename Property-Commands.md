@@ -130,7 +130,7 @@
 ## General Vehicle Commands
 
 * **/buypropveh \<Property ID\> \<Model ID\> \<Color 1\> \<Color 2\>**: Let's you create a vehicle of any model/color and place it in your property. Each vehicle slot costs money.
-* **/gotovehicle**: Teleports you to a vehicle inside your property.
+* **/gotovehicle \<Vehicle Index\>**: Teleports you to a vehicle inside your property.
 * **/getpropcar (getpropveh) \<Property ID\> \<Vehicle Index\>**: Teleports a property vehicle to the player. Works inside and outside the property. Noting that there are some restrictions on custom vehicles for shared owners (They must own the vehicle's model first).
 * **/sharepropcar \<Property ID\> \<Vehicle Index\> \<1/2\> \<Player\>**: Sets maximum two shared owners per vehicle. 1 is the first slot and 2 is the second slot. Type "None" as a name to remove a shared owner based on the entered slot.
 * **/propvehkick \<Property ID\> \<Vehicle Index\>**: Kicks the current driver out of the property vehicle. (Works inside and outside the property)
@@ -159,8 +159,8 @@
 
 * **/propplayers \<Property ID\>**: Displays a list of the current players inside the property.
 * **/givepropattack \<Property ID\> \<Player\> \<on/off\>**: Enables\Disables the ability to attack/shoot for a specific player.
-* **/setpropfreeze \<Player\>**: Freezes a specific player so they lost the ability to move or use teleportation commands.
-* **/setpropfreezeall**: Freezes all the players inside the property except the user. Disabling the ability to move or use teleportation commands.
+* **/setpropfreeze \<Player\>**: Freezes a specific player so they lose the ability to move and use teleportation commands.
+* **/setpropfreezeall**: Freezes all the players inside the property except the user, disabling the ability to move or use teleportation commands.
 * **/setpropunfreeze \<Player\>**: Unfreezes a specific player so they regain the ability to move and use teleportation commands.
 * **/setpropunfreezeall**: Unfreezes all the players inside the property so they regain the ability to move and use teleportation commands.
 * **/resetpropstats**: Resets all property upgrades & player property stats (kills, deaths) to 0.
@@ -227,7 +227,7 @@
 * **/objectpickups**: Displays a list of pickups that can be used to control/adjust objects. Such as moving the object, rotating it, etc.
 * **/playerpickups**: Displays a list of pickups that can be used to control/adjust property players. Such as skins, teleportation, health, etc.
 * **/statspickups (upgradepickups)**: Displays a list of pickups that specify in stats and upgrades related pickups.
-* **/proppickups**: Displays a list of a variety of pickups that can do not change/adjust vehicles, players, objects, nor pickups. Such as bombpickup, firepickup, etc.
+* **/proppickups**: Displays a list of a variety of pickups that do not change/adjust vehicles, players, objects, nor pickups. Such as bombpickup, firepickup, etc.
 * **/pickups**: Displays a list of pickups that can be used to control/adjust other pickups. Such as position, model, accessibility, etc.
 * **/npcpickups**: Displays a list of pickups that can be used to control/adjust NPCs. Such as checkpoints, team, moving, etc.
 * **/vehiclepickups**: Displays a list of pickups that can be used to control/adjust property vehicles. Such as buying, bringing, locking, etc.
@@ -257,106 +257,116 @@
 
 ---
 ## Pickup Setting commands
-* **changepickupalpha**
-* **/changepickupmodel**
-* **/changepickuppos**
-* **/changepickuppos2-3**
-* **/changepickuplevel**
-* **/changepickupfake**
-* **/changepickupcooldown**
-* **/changepickupvariable**
-* **/resetpickupcondition**
-* **/changepickupdelay**
-* **/changepickupcount**
-* **/changepickupcash**
-* **/changepickupupgrade**
-* **/changepickuplimit**
-* **/changepickupcommand**
-* **/mypropcommands**
-* **/changepickupkey**
-* **/mypropkeys**
-* **/changepickupvehicle**
-* **/changepickupstate**
+
+* **/changepickupalpha \<Pickup Index\> \<Alpha\>**: Changes the visibility of a pickup. Alpha Range: 0-255. (Note: Both 0 and 1 are completely invisible. But 0 makes it impossible to enter the pickup.)
+* **/changepickupmodel \<Pickup Index\> \<Model\>**: Changes the pickup's model/type. (Note: 0 will reset the model back to the default.)
+* **/changepickuppos \<Pickup Index\>**: Moves the pickup to the player's current position.
+* **/changepickuppos2 \<Pickup Index\> \<X Change\> \<Y Change\> \<Z Change\>**: Moves the pickup by X, Y, and Z values.
+* **/changepickuppos3 \<Pickup Index\> \<X\> \<Y\> \<Z\>**: Moves the pickup to the entered X, Y, and Z coordinates.
+* **/changepickuplevel \<Pickup Index\> \<Level\>**: Changes a pickup's level to prevent anyone lower than that level to use it.
+* **/changepickupfake (setpickupfake) \<Pickup Index\> \<1/0\>**: 1 = The pickup will disappear, but you can still use it in /autotriggerpickup or /triggerpickups. 0 = Returns it to normal mode.
+* **/changepickupcooldown \<Pickup Index\> \<Cooldown\>**: Sets a cooldown (in seconds) for the pickup so it can't be accessed again before the cooldown time passes. (Cooldown Range: 0-7200)
+* **/changepickupvariable \<Pickup Index\> \<Variable Name 1\> \<Condition\> \<Variable Name 2\> \<AND/OR (Optional)\> \<Variable Name 3 (optional)\> \<Condition (Optional)\> \<Variable Name 4 (optional)\>... (as many times as you need)**: Sets a condition for which the pickup cannot be used without the condition being met. "/conditionslist" shows all the valid/possible conditions. Variables are either server assigned variables such as "player_Health" or a custom property variable like "var_required_health".
+* **/resetpickupcondition \<Pickup Index\>**: Removes all of the assigned conditions from the entered pickup.
+* **/changepickupdelay \<Pickup Index\> \<Delay\>**: Sets a delay of how many seconds it takes for the pickup to activate. (Note: The player has to move away from the pickup for it to be activated.) (Delay Range: 0-7200)
+* **/changepickupcount \<Pickup Index\> \<Max Count\>**: Set how many times a pickup can be entered before getting locked. Setting the value to -1 is the default and means your pickup can be entered as many times as you want.
+* **/changepickupcash (changepickupcost) \<Pickup Index\> \<Cash\>**: Sets the amount of property cash needed to use the pickup.
+* **/changepickupupgrade \<Pickup Index\> \<Upgrade ID\>**: Makes it so only players with the given upgrade can access the pickup. (Note: Upgrades as in the ones set by /addupgrade). 0 = No upgrade required.
+* **/changepickuplimit \<Pickup Index\> \<Player Count\>**: Sets the amount of how many players needed inside the property for the pickup to be triggered/used.
+* **/changepickupcommand \<Pickup Index\> \<Command\>**: Assigns a command to a pickup so the pickup would be triggered when a player uses "/p \<Command\>". To remove commands enter "nocommand".
+* **/mypropcommands**: Displays a list of all custom commands in your property.
+* **/changepickupkey \<Pickup Index\> \<Key ID\>**: Assigns a keyboard key to a pickup so the pickup would be triggered when a player presses that key. Enter 0 to remove keys. (Check "/propkeyids" to see all the possible key IDs.)
+* **/mypropkeys**: Displays a list of all assigned keyboard keys in your property.
+* **/changepickupvehicle \<Pickup Index\> \<Vehicle Index\>**: The player must be driving the entered vehicle to be able to use the pickup. (Note: Cannot be used with "/changepickupstate")
+* **/changepickupstate \<Pickup Index\> \<ID\>**: ID 0 = Normal.  ID 1 = Player has to be on foot to trigger the pickup, ID 2 = player has to be in a vehicle. (Note: Cannot be used with /changepickupvehicle!)
 
 ---
 
 ## Create Pickup Commands
 ---
 ### Message Pickups
-* **/addmsgpickup**
-* **/addmsgpickup2**
-* **/addmsgallpickup**
-* **/addmsgallpickup2**
-* **/addannpickup**
-* **/addpmannpickup**
-* **/addconvpickup**
-* **/addchatpickup**
-* **/addchatdistancepickup**
-* **/adddeathmessagepickup**
-* **/addpmpickup**
+
+* **/addmsgpickup \<Message/Variable\>**: Displays the message to the player who used the pickup.
+If you don't want Property Message to appear use /addmsgpickup2. If you want everyone to see the message use /addmsgallpickup.
+* **/addmsgpickup2 \<Message/Variable\>**: Displays the message to the player who used the pickup. (Without "Property Message: " at the begging.)
+* **/addmsgallpickup \<Message/Variable\>**: Displays the message to all the players inside the property.
+* **/addmsgallpickup2 \<Message/Variable\>**: Displays the message to all the players inside the property. (Without "Property Message: " at the begging.)
+* **/addannpickup \<Ann ID\> \<Message\>**: Displays an announcement to all the players in the property. (Announcements IDs from 0 to 8. Check: http://wiki.thijn.ovh/index.php?title=Game_Text_Codes_and_Styles for some coding styles with announcements.)
+* **/addpmannpickup \<Ann ID\> \<Message\>**: Displays an announcement to the player who uses the pickup only. (Announcements IDs from 0 to 8.)
+* **/addconvpickup \<Conversation ID/Variable\>**: A pickup that starts the entered conversation when used.
+* **/addchatpickup \<Value\>**: Sets the chatting setting to the player. 0 = Default chat, 1 = Disables chat, 2 = /wc is used in chat (world chat). 3 = /talk is used in chat. 4 = /teamchat used in chat.
+* **/addchatdistancepickup \<Distance\>**: Enables /setpropchat setting 3 with a specific distance. Players outside of the user's entered distance/radius will not receive the chat/message. 0 = Default distance. (Distance Range: 0-1000)
+* **/adddeathmessagepickup \<Value\>**: Enables/Disables the visibility of kill messages in the chat. 0 = Enabled, 1 = Disabled for everyone.
+* **/addpmpickup \<Value\>**: Enables/Disables the ability of players using "/pm" and "/msg" inside the property. 0 = Enabled, 1 = Disabled for everyone.
 
 ---
-
 ### Object Pickups
-* **/addobjectanimpickup**
-* **/addobjectanimpickup2**
-* **/addobjectmove3pickup**
-* **/addobjectmovebypickup**
-* **/addobjectmovebypickup2**
-* **/addobjectrotationbypickup**
-* **/addobjectrotationbypickup2**
-* **/addobjectrotationpickup2**
-* **/addobjectrotationpickup**
-* **/addobjectmovepickup**
-* **/addobjectmove2pickup**
+
+**NOTE**: Make sure the original object is in its spawn/saved position before using any of the upcoming object pickup.
+**NOTE**: In commands that need 2 object indexes, press L to copy your original object, move/rotate the copy to where you want your object to move/rotate, enter the commands and then delete the copy.)
+* **/addobjectmovepickup \<Object Index\> \<Move Location Name\> \<Moving Time 1000-120000 (1000 is 1 s)\>**: Moves the object to the given location. (Location names can be found by: /saveloc, /mylocs etc.)
+* **/addobjectmove2pickup \<Object Index\> \<Object Index 2\> \<Moving Time 1000-120000 (1000 is 1 s)\>**: Moves the original object to the copy. 
+* **/addobjectmove3pickup \<Object Index/Variable\> \<Moving Time 0-120000 (1000 is 1 s)/Variable\> \<X/Variable\> \<Y/Variable\> \<Z/Variable\>**: Moves the object to the given X, Y, and Z coordinates. (Tip: Use "/s" to get the coordinates of your current position.)
+* **/addobjectmovebypickup \<Object Index\> \<Object Index 2\> \<Moving Time 1000-120000 (1000 is 1 s)\>**: Each time you use this pickup, the original object will move towards the position the copy was at. Moving time is used to assign the movement speed. (Less Time = Higher Speed)
+* **/addobjectmovebypickup2 \<Object Index/Variable\> \<Moving Time 0-120000 (1000 is 1 s)/Variable\> \<X/Variable\> \<Y/Variable\> \<Z/Variable\>**: Each time you use this pickup, the original object will move towards the given X, Y, and Z coordinates. Moving time is used to assign the movement speed. (Less Time = Higher Speed)
+* **/addobjectrotationpickup \<Object Index\> \<Object Index 2\> \<Rotation Time 1000-120000 (1000 is 1 s)\>**: Rotates the original object to the copy.
+* **/addobjectrotationpickup2 \<Object Index/Variable\> \<Rotation Time 0-120000 (1000 is 1 s)/Variable\> \<X/Variable\> \<Y/Variable\> \<Z/Variable\>**: Rotates the original object towards the given X, Y, and Z coordinates.
+* **/addobjectrotationbypickup \<Object Index\> \<Object Index 2\> \<Rotation Time 1000-120000 (1000 is 1 s)\>**: Each time you use this pickup, the original object will rotate towards the copy. (Usage example: Making a roof fan keep on rotating/spinning forever when combined with "/autotriggerpickup")
+* **/addobjectrotationbypickup2 \<Object Index/Variable\> \<Rotation Time 0-120000 (1000 is 1 s)/Variable\> \<X/Variable\> \<Y/Variable\> \<Z/Variable\>**: Each time you use this pickup, the original object will rotate towards the given X, Y, and Z coordinates.
+* **/addobjectanimpickup \<Object Index\> \<Object Index 2\> \<Moving Time 0-120000 (1000 is 1 s)\> \<Rotation Time\>**: A Combination of "/addobjectmovepickup" and "/addobjectrotationpickup". (Moves the object and rotates it to the copied/second object. Enter the pickup again to move the object back to it's original position.)
+* **/addobjectanimpickup2 \<Object Index\> \<Object Index 2\> \<Moving Time 0-120000 (1000 is 1 s)\> \<Rotation Time\>**: Same as "/addobjectanimpickup" but it can't move the object back to it's original position the second time you enter the pickup.
 
 ---
-
 ### Player Pickups
-* **/addcheckpointpickup**
-* **/addskinpickup**
-* **/addtelepickup**
-* **/addtelepickup2**
-* **/addtelebypickup**
-* **/addanglepickup**
-* **/addanglepickup2**
-* **/addspectatepickup**
-* **/addspectatepickup2**
-* **/addexitspectatepickup**
-* **/addweppickup**
-* **/addweppickup2**
-* **/addhppickup**
-* **/addhppickup2**
-* **/addarmourpickup**
-* **/addarmourpickup2**
-* **/adddisarmpickup**
-* **/addattackpickup**
-* **/addimmunitypickup**
-* **/addkillpickup**
-* **/addspawnpickup**
-* **/addteamspawnpickup**
-* **/addcamerapickup**
-* **/addcamerapickup2-4**
-* **/addresetcamerapickup**
-* **/addkickpickup**
-* **/addkickallpickup**
-* **/addboosterpickup**
-* **/addboosterpickup2**
-* **/addsoundpickup**
-* **/addsoundpickup2**
-* **/addanimationpickup**
-* **/adddrunkpickup**
-* **/addsoberpickup**
-* **/addfreezepickup**
-* **/addunfreezepickup**
-* **/addfreezeallpickup**
-* **/addunfreezeallpickup**
-* **/addpasswordpickup**
-* **/pickuppass**
+
+* **/addcheckpointpickup**: Creates a checkpoint which the players can teleport to it using /gotoc. If a player enters checkpoint 8, they'll be able to teleport to checkpoints 0-7 as well.
+* **/addcheckpointpickup2**: Creates a checkpoint that only allows players to teleport to it if they enter it. If a player enters checkpoint 8, they'll be able to teleport to checkpoint 8 only.
+* **/addskinpickup \<Skin ID/Variable\> \<Team ID/Variable\>**: Changes the player's skin (player model) to the given skin ID. Put skin or team indexes to "-1" to not change skin or team. Use /skinids and /teamids for the lists of skins and teams IDs.
+* **/addtelepickup \<Teleport Location\>**: Teleports the player to the given location. Locations as in the ones in "/mylocs", "/saveloc", "/gotoloc", etc.
+* **/addtelepickup2 \<X/Variable\> \<Y/Variable\> \<Z/Variable\>**: Teleports the player to the given coordinates.
+* **/addtelebypickup \<X/Variable\> \<Y/Variable\> \<Z/Variable\>**: Each time the pickup is used, the player will be teleported by the given X, Y, and Z coordinates.
+* **/addanglepickup**: Players who enter this pickup will get the same angle as the creator had when they created it. (They'll look at the same direction)
+* **/addanglepickup2 \<Angle/Variable\>**: Players who enter this pickup will rotate to face the given angle. (Use /s to get your current angle.)
+* **/addspectatepickup**: Makes the user enter spectator mode.
+* **/addspectatepickup2 \<Player/Variable\>**: Makes the user enter spectator mode but they can spectate this specific player only.
+* **/addexitspectatepickup**: Forces the player to exit spectator mode.
+* **/addweppickup \<Weapon/Variable\> \<Ammo/Variable\>**: Gives the player the given weapon. Weapon can be both a name or an ID. (Example: Entering "m4" or "26" will give the player an m4.) (Ammo Range: 1-99999)
+* **/addweppickup2 \<Weapon/Variable\> \<Ammo Change/Variable\>**: Increases/Decreases the ammo of the given weapon. (Increase/Decrease Range: -99999 to 99999) (Note: If you add less ammo than one magazine, the GUI in VC-MP can get a little glitched. So if you got this problem, just add more ammo.) 
+* **/addremoveweppickup \<Weapon/Variable\>**: Removes the given weapon from the player if they have that weapon.
+* **/addhppickup \<Health/Variable\>**: Sets the player's health to the given value. (Health Range: 2-255) (Note: maximum health can be limited by "/setprophp".)
+* **/addhppickup2 <Health Change/Variable>**: Increases/Decreases the player's health by the given value. (Increase/Decrease Range: -255 to 255) (Note: maximum health can be limited by "/setprophp".)
+* **/addarmourpickup \<Armour/Variable\>**: Sets the player's armour to the given value. (Armour Range: 2-255) (Note: maximum armour can be limited by "/setproparmour".)
+* **/addarmourpickup2 \<Armour Change/Variable\>**: Increases/Decreases the player's armour by the given value. (Increase/Decrease Range: -255 to 255) (Note: maximum armour can be limited by "/setproparmour".)
+* **/adddisarmpickup**: Disarms the player from all their weapons.
+* **/addattackpickup**: Enables/Disables the player's ability to attack/shoot.
+* **/addimmunitypickup \<Immunity/Variable\>**: Changes the player's immunity leve/value. (Immunity reference: https://github.com/VKAngelOfDeath/VK-Property-System/wiki/Immunity-ID)
+* **/addkillpickup**: Instantly kills the player.
+* **/addspawnpickup**: Adds another spawn location in the property. When the player enters the property and dies, he'll spawn at this spawn pickup.
+* **/addteamspawnpickup \<Team ID\>**: Like "/addspawnpickup" but only players with the given team ID will spawn at it.
+* **/addcamerapickup**: Makes the user see from the angle that was registered in the camerapickup. (Usage: You'll need to use "/oc" and then "/co 2 377" then adjust until you're satisfied with the camera angle then use the command.)
+* **/addcamerapickup2 \<1-3\>**: Same as "addcamerapickup" but with some effects: 1 = Widescreen, 2 = Green screen and 3 = White screen.
+* **/addcamerapickup3**: Same as "addcamerapickup" but the player can't leave the camera mode without dying, leaving the property, or entering "addresetcamerapickup" pickup.
+* **/addcamerapickup4 \<Position X/Variable\> \<Position Y/Variable\> \<Position Z/Variable\> \<Look X/Variable\> \<Look Y/Variable\> \<Look Z/Variable\>**: Works like "addcamerapickup3" but allows you to specify the exact coordinates you want the player to look at.
+* **/addresetcamerapickup**: Forces the user to exit the camera mode.
+* **/addkickpickup**: Kicks the player outside of the property.
+* **/addkickallpickup**: Kicks everyone outside of the property.
+* **/addboosterpickup \<1-100\>**: Cars and players will jump into the air when using this pickup. Adjust the value to change the jumping height (Note: It can be different from a vehicle to another).
+* **/addboosterpickup2 \<1-100\>**: Cars will be boosted forward. Players need to be in the air in order to be boosted.
+* **/addsoundpickup \<Sound/Variable\>**: Plays the given sound at the player's position. Only players near the pickup will be able to hear the sound. Check sounds with "/checksoundid".
+* **/addsoundpickup2 \<Sound/Variable\>**: Plays the given sound to everyone inside the property.
+* **/addanimationpickup \<Animation Group/Variable\> \<Animation/Variable\>**: Makes the player perform the given animation.(Animation Groups Range: 0-29). (Animations Range: 0-300 (not for all groups)). List of accessible animations are on: http://wiki.vc-mp.org/wiki/Animations.
+* **/adddrunkpickup**: Makes the player drunk.
+* **/addsoberpickup**: Makes the player sober.
+* **/addfreezepickup**: Freezes the player so they lose the ability to move and use teleportation commands.
+* **/addunfreezepickup**: Unfreezes the player so they regain the ability to move and use teleportation commands.
+* **/addfreezeallpickup**: Freezes all the players inside the property so they lose the ability to move and use teleportation commands.
+* **/addunfreezeallpickup**: Unfreezes all the players inside the property so they regain the ability to move and use teleportation commands.
+* **/addpasswordpickup \<Random Message\>**: Gives the player a 7 characters password which is different for every player, property, and is different everytime you rejoin the property. Each random message gives the player a unique password.
+* **/pickuppass \<Random Message\> \<Player Name\>**: Allows you to see the password which was given to the player for the entered random text. (Note: If the player is not online, make sure you entered the player's full name into the command.)
 
 ---
-
 ### Stats and Upgrade Pickups
+
 * **/addclearstatspickup**
 * **/addclearcashpickup**
 * **/addclearupgradespickup**
@@ -370,8 +380,8 @@
 * **/adddivideupgradepickup**
 
 ---
-
 ### Property Pickups
+
 * **/addfirepickup**
 * **/addbombpickup**
 * **/addbompickup2**
@@ -383,8 +393,8 @@
 * **/addlockproppickup**
 * **/addunlockproppickup**
 ---
-
 ### Pickup Pickups
+
 * **/addmovepickup**
 * **/addmovepickup2**
 * **/addmovebypickup**
@@ -408,6 +418,7 @@
 
 ---
 ### NPC Pickups
+
 * **/addnpcanimpickup**
 * **/addnpcanimpickup2**
 * **/addnpcrespawnpickup**
@@ -426,6 +437,7 @@
 
 ---
 ### Trigger Pickups
+
 * **/addtriggerpickup**
 * **/addtriggerpickup2**
 * **/addtriggerallpickup**
@@ -434,8 +446,8 @@
 * **/autotriggerlist**
 * **/addautotriggerpickup2**
 ---	
-
 ### Vehicle Pickups
+
 * **/addfixpickup**
 * **/addvehmovepickup**
 * **/addvehmovepickup2**
@@ -452,10 +464,12 @@
 
 ---
 ### Label Pickups
+
 * **/addlabelpickup**
 * **/addlabelalphapickup**
 ---
 ### Variable Pickups
+
 * **/addvarpickup**
 * **/addplayervarpickup**
 * **/addchangevarpickup**
@@ -498,7 +512,6 @@
 
 
 ---
-
 ## NPC Setting Commands
 
 * **/setnpcteam**
