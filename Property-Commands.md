@@ -302,7 +302,7 @@ If you don't want Property Message to appear use /addmsgpickup2. If you want eve
 ---
 ### Object Pickups
 
-**NOTE**: Make sure the original object is in its spawn/saved position before using any of the upcoming object pickup.
+**NOTE**: Make sure the original object is in its spawn/saved position before using any of the upcoming object pickup.  
 **NOTE**: In commands that need 2 object indexes, press "L" to copy your original object, move/rotate the copy to where you want your object to move/rotate, enter the commands and then delete the copy.
 * **/addobjectmovepickup \<Object Index\> \<Move Location Name\> \<Moving Time 1000-120000 (1000 is 1 s)\>**: Moves the object to the given location. (Location names can be found by: /saveloc, /mylocs etc.)
 * **/addobjectmove2pickup \<Object Index\> \<Object Index 2\> \<Moving Time 1000-120000 (1000 is 1 s)\>**: Moves the original object to the copy. 
@@ -394,7 +394,7 @@ If you don't want Property Message to appear use /addmsgpickup2. If you want eve
 * **/addunlockproppickup**: Unlocks the property so anyone can enter it.
 ---
 ### Pickup Settings Pickups
-
+  
 Note: These are pickups that change the previously mentioned pickup settings of other pickups.
 * **/addmovepickup \<Pickup Index\> \<Teleport Location\>**: Moves the pickup to the given location.
 * **/addmovepickup2 \<Pickup Index/Variable\> \<X/Variable\> \<Y/Variable\> \<Z/Variable\>**: Moves the pickup to the given X, Y, and Z coordinates.
