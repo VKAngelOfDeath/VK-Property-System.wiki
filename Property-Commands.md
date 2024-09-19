@@ -136,7 +136,7 @@
 * **/propvehkick \<Property ID\> \<Vehicle Index\>**: Kicks the current driver out of the property vehicle. (Works inside and outside the property)
 * **/lockpropcar \<Property ID\> \<Vehicle Index\>**: Locks the property vehicle so players can't enter it. (Works inside and outside the property)
 * **/unlockpropcar \<Property ID\> \<Vehicle Index\>**: Unlocks the property vehicle so players can enter it. (Works inside and outside the property)
-* **/flippropcar \<Property ID\> \<Vehicle Index\>**: Flips the vehicle making. Can be used for landing or stuck situations. (Works inside and outside the property)
+* **/flippropcar \<Property ID\> \<Vehicle Index\>**: Flips the vehicle. Can be used for landing or stuck situations. (Works inside and outside the property)
 * **/propvehlight \<Property ID\> \<Vehicle Index\> \<On/Off\>**: Triggers the vehicle's lights on and off. (Works inside and outside the property)
 * **/propvehalarm \<Property ID\> \<Vehicle Index\> \<On/Off\>**: Triggers the vehicle's alarm on and off. (Works inside and outside the property)
 * **/vehsettings**: Displays a list of commands that allows you to adjust vehicle settings such as position, model, color, etc.
@@ -251,7 +251,7 @@
 * **/lockpickuprange \<Start\> \<End\>**: Locks all the pickups between Start Index and End Index. (Start/End Indexes included.)
 * **/unlockpickuprange \<Start\> \<End\>**: Unlocks all the pickups between Start Index and End Index. (Start/End Indexes included.)
 * **/usepickup \<Start\> \<End\>**: This command can be used as an alternative for entering pickups. If you just want one index then enter it 2 times in start and end. Note that this command can't trigger the pickups with type 21 (/addtriggerpickup).
-* **/autotriggerpickup \<Pickup Index\> \<0-4\> \<Seconds\> \<Offset Seconds\>**: 0 = disables auto triggering. 1 = The server triggers the pickup forever (Not possible on pickups like /addhppickup or other player related pickups since the server is not a person). 2 = Triggers the pickup for everyone in the property forever (Can use it on every pickup). 3 = Like 1 but only triggers it once. 4 = like 2 but only triggers it once! Seconds = how many seconds until <pickup index> is triggered. Offset = How many seconds until the counting starts, recommended to put to 0 for beginners.
+* **/autotriggerpickup \<Pickup Index\> \<0-4\> \<Seconds\> \<Offset Seconds\>**: 0 = Disables auto triggering. 1 = The server triggers the pickup forever (Not possible on pickups like /addhppickup or other player related pickups since the server is not a person). 2 = Triggers the pickup for everyone in the property forever (Can use it on every pickup). 3 = Like 1 but only triggers it once. 4 = like 2 but only triggers it once! Seconds = how many seconds until <pickup index> is triggered. Offset = How many seconds until the counting starts, recommended to put to 0 for beginners.
 * **/autotriggerlist**: Displays a list of all autotriggerpickups in the property and their types.
 * **/gotoc \<Checkpoint Index\>**: Teleports you to a checkpoint in a custom property.
 
@@ -271,7 +271,7 @@
 * **/changepickupdelay \<Pickup Index\> \<Delay\>**: Sets a delay of how many seconds it takes for the pickup to activate. (Note: The player has to move away from the pickup for it to be activated.) (Delay Range: 0-7200)
 * **/changepickupcount \<Pickup Index\> \<Max Count\>**: Set how many times a pickup can be entered before getting locked. Setting the value to -1 is the default and means your pickup can be entered as many times as you want.
 * **/changepickupcash (changepickupcost) \<Pickup Index\> \<Cash\>**: Sets the amount of property cash needed to use the pickup.
-* **/changepickupupgrade \<Pickup Index\> \<Upgrade ID\>**: Makes it so only players with the given upgrade can access the pickup. (Note: Upgrades as in the ones set by /addupgrade). 0 = No upgrade required.
+* **/changepickupupgrade \<Pickup Index\> \<Upgrade ID\>**: Makes it so only players with the entered upgrade can access the pickup. (Note: Upgrades as in the ones set by /addupgrade). 0 = No upgrade required.
 * **/changepickuplimit \<Pickup Index\> \<Player Count\>**: Sets the amount of how many players needed inside the property for the pickup to be triggered/used.
 * **/changepickupcommand \<Pickup Index\> \<Command\>**: Assigns a command to a pickup so the pickup would be triggered when a player uses "/p \<Command\>". To remove commands enter "nocommand".
 * **/mypropcommands**: Displays a list of all custom commands in your property.
@@ -303,16 +303,16 @@ If you don't want Property Message to appear use /addmsgpickup2. If you want eve
 ### Object Pickups
 
 **NOTE**: Make sure the original object is in its spawn/saved position before using any of the upcoming object pickup.
-**NOTE**: In commands that need 2 object indexes, press L to copy your original object, move/rotate the copy to where you want your object to move/rotate, enter the commands and then delete the copy.)
+**NOTE**: In commands that need 2 object indexes, press "L" to copy your original object, move/rotate the copy to where you want your object to move/rotate, enter the commands and then delete the copy.
 * **/addobjectmovepickup \<Object Index\> \<Move Location Name\> \<Moving Time 1000-120000 (1000 is 1 s)\>**: Moves the object to the given location. (Location names can be found by: /saveloc, /mylocs etc.)
 * **/addobjectmove2pickup \<Object Index\> \<Object Index 2\> \<Moving Time 1000-120000 (1000 is 1 s)\>**: Moves the original object to the copy. 
 * **/addobjectmove3pickup \<Object Index/Variable\> \<Moving Time 0-120000 (1000 is 1 s)/Variable\> \<X/Variable\> \<Y/Variable\> \<Z/Variable\>**: Moves the object to the given X, Y, and Z coordinates. (Tip: Use "/s" to get the coordinates of your current position.)
 * **/addobjectmovebypickup \<Object Index\> \<Object Index 2\> \<Moving Time 1000-120000 (1000 is 1 s)\>**: Each time you use this pickup, the original object will move towards the position the copy was at. Moving time is used to assign the movement speed. (Less Time = Higher Speed)
-* **/addobjectmovebypickup2 \<Object Index/Variable\> \<Moving Time 0-120000 (1000 is 1 s)/Variable\> \<X/Variable\> \<Y/Variable\> \<Z/Variable\>**: Each time you use this pickup, the original object will move towards the given X, Y, and Z coordinates. Moving time is used to assign the movement speed. (Less Time = Higher Speed)
+* **/addobjectmovebypickup2 \<Object Index/Variable\> \<Moving Time 0-120000 (1000 is 1 s)/Variable\> \<X/Variable\> \<Y/Variable\> \<Z/Variable\>**: Each time you use this pickup, the original object will move by the given X, Y, and Z values. Moving time is used to assign the movement speed. (Less Time = Higher Speed)
 * **/addobjectrotationpickup \<Object Index\> \<Object Index 2\> \<Rotation Time 1000-120000 (1000 is 1 s)\>**: Rotates the original object to the copy.
 * **/addobjectrotationpickup2 \<Object Index/Variable\> \<Rotation Time 0-120000 (1000 is 1 s)/Variable\> \<X/Variable\> \<Y/Variable\> \<Z/Variable\>**: Rotates the original object towards the given X, Y, and Z coordinates.
 * **/addobjectrotationbypickup \<Object Index\> \<Object Index 2\> \<Rotation Time 1000-120000 (1000 is 1 s)\>**: Each time you use this pickup, the original object will rotate towards the copy. (Usage example: Making a roof fan keep on rotating/spinning forever when combined with "/autotriggerpickup")
-* **/addobjectrotationbypickup2 \<Object Index/Variable\> \<Rotation Time 0-120000 (1000 is 1 s)/Variable\> \<X/Variable\> \<Y/Variable\> \<Z/Variable\>**: Each time you use this pickup, the original object will rotate towards the given X, Y, and Z coordinates.
+* **/addobjectrotationbypickup2 \<Object Index/Variable\> \<Rotation Time 0-120000 (1000 is 1 s)/Variable\> \<X/Variable\> \<Y/Variable\> \<Z/Variable\>**: Each time you use this pickup, the original object will rotate by the given X, Y, and Z values.
 * **/addobjectanimpickup \<Object Index\> \<Object Index 2\> \<Moving Time 0-120000 (1000 is 1 s)\> \<Rotation Time\>**: A Combination of "/addobjectmovepickup" and "/addobjectrotationpickup". (Moves the object and rotates it to the copied/second object. Enter the pickup again to move the object back to it's original position.)
 * **/addobjectanimpickup2 \<Object Index\> \<Object Index 2\> \<Moving Time 0-120000 (1000 is 1 s)\> \<Rotation Time\>**: Same as "/addobjectanimpickup" but it can't move the object back to it's original position the second time you enter the pickup.
 
@@ -367,54 +367,57 @@ If you don't want Property Message to appear use /addmsgpickup2. If you want eve
 ---
 ### Stats and Upgrade Pickups
 
-* **/addclearstatspickup**
-* **/addclearcashpickup**
-* **/addclearupgradespickup**
-* **/addremoveupgradepickup**
-* **/addremoveupgradepickup2**
-* **/addupgradepickup**
-* **/addupgradepickup2**
-* **/addswitchupgradepickup**
-* **/addcashpickup**
-* **/addcashallpickup**
-* **/adddivideupgradepickup**
+* **/addupgradepickup \<Upgrade/Variable\>**: Gives the player the entered upgrade.
+* **/addupgradepickup2 \<Upgrade Unlocked/Variable\> \<Upgrade List Required/Variable\>**: Gives the player the entered upgrade if the player has all the upgrades in the given upgrades list.
+* **/addremoveupgradepickup \<Upgrade/Variable\>**: Removes the entered upgrade from the player.
+* **/addremoveupgradepickup2 \<Upgrade Removed/Variable\> \<Upgrade List Required/Variable\>**: Removes the entered upgrade from the player if the player has all the upgrades in the given upgrades list.
+* **/addswitchupgradepickup \<Upgrade/Variable\>**: Gives the upgrade to the player if the player doesn't have it, and removes it from them if they have it. (Switches between giving/removing)
+* **/adddivideupgradepickup \<Upgrade List/Variable\>**: Divides the given list of upgrades equally among the players for each person who enters the pickup.
+* **/addcashpickup \<Cash/Variable\>**: Gives the player the entered amount of property cash whenever the player enters the pickup.
+* **/addcashallpickup \<Cash/Variable\>**: Gives all the player inside the property the entered amount of property cash whenever any player enters the pickup.
+* **/addclearupgradespickup**: Resets the player's property upgrades every time they enter the pickup.
+* **/addclearcashpickup**: Resets the player's property cash every time they enter the pickup.
+* **/addclearstatspickup**: Resets the player's property stats (upgrades, k/d, cash, etc) every time they enter the pickup.
 
 ---
 ### Property Pickups
 
-* **/addfirepickup**
-* **/addbombpickup**
-* **/addbompickup2**
-* **/addcountdownpickup**
-* **/addmarkerpickup**
-* **/addplayermarkerpickup**
-* **/addremovemarkerpickup**
-* **/addremoveplayermarkerpickup**
-* **/addlockproppickup**
-* **/addunlockproppickup**
+* **/addfirepickup**: Creates a pickup that does the effects of a molotov (fire).
+* **/addbombpickup**: Creats a pickup that does the effects of a grenade (explosion).
+* **/addbompickup2 \<Explosion ID/Variable\>**: Creates a pickup that does the effect of the entered explosion ID. (Explosion Range: 0-12) (Check: http://wiki.vc-mp.org/wiki/Explosion_Types)
+* **/addcountdownpickup \<2-6000/Variable\>**: Displays a countdown at the bottom right side of the screen for everyone inside the property.
+* **/addmarkerpickup  \<Map Icon ID/Variable\> \<Red Color/Variable\> \<Blue Color/Variable\> \<Green Color/Variable\>**: Displays a marker on the map at the pickup's position for everyone inside the property. Maximum amount of markers in a property is 16 (IDs 0-15) markers. Check "/mapicons" for a list of valid map icons. (Red, Green, and Blue colors Range: 0-255)
+* **/addremovemarkerpickup \<Marker ID (0-15)/Variable\>**: Deletes a map marker and leaves a free slot for another marker.
+* **/addplayermarkerpickup \<Map Icon ID/Variable\> \<Red Color/Variable\> \<Blue Color/Variable\> \<Green Color/Variable\>**: Displays a marker on the map at the pickup's position for the player who uses the pickup only. (Note: Each player can have one player marker displayed. If the player enters another "addplayermarkerpickup", the old marker will be replaced with the new one.)
+* **/addremoveplayermarkerpickup**: Removes the marker the player has displayed by "addplayermarkerpickup".
+* **/addlockproppickup**: Locks the property so no one can enter it.
+* **/addunlockproppickup**: Unlocks the property so anyone can enter it.
 ---
-### Pickup Pickups
+### Pickup Settings Pickups
 
-* **/addmovepickup**
-* **/addmovepickup2**
-* **/addmovebypickup**
-* **/addlockpickup**
-* **/addunlockpickup**
-* **/addlockpickuprange**
-* **/addunlockpickuprange**
-* **/addchangedelaypickup**
-* **/addchangelevelpickup**
-* **/addchangemodelpickup**
-* **/addchangekeypickup**
-* **/addchangestatepickup**
-* **/addchangevehiclepickup**
-* **/addchangecountpickup**
-* **/addchangelimitpickup**
-* **/addchangeupgradepickup**
-* **/addchangecashpickup**
-* **/addchangealphapickup**
-* **/addchangecommandpickup**
-* **/addchangecooldownpickup**
+Note: These are pickups that change the previously mentioned pickup settings of other pickups.
+* **/addmovepickup \<Pickup Index\> \<Teleport Location\>**: Moves the pickup to the given location.
+* **/addmovepickup2 \<Pickup Index/Variable\> \<X/Variable\> \<Y/Variable\> \<Z/Variable\>**: Moves the pickup to the given X, Y, and Z coordinates.
+* **/addmovebypickup \<Pickup Index/Variable\> \<X/Variable\> \<Y/Variable\> \<Z/Variable\>**: Moves the pickup by the given X, Y, and Z values.
+* **/addlockpickup \<Pickups Index List\>**: Locks every pickup in the list.
+* **/addunlockpickup \<Pickups Index List\>**: Unlocks every pickup in the list.
+* **/addlockpickuprange \<Start\> \<End\>**: Locks every pickup inside the entered range.
+* **/addunlockpickuprange \<Start\> \<End\>**: Unlocks every pickup inside the entered range.
+* **/addchangedelaypickup \<Pickup Index/Variable\> \<Delay/Variable\>**: Sets "/changepickupdelay".
+* **/addchangelevelpickup \<Pickup Index/Variable\> \<Level/Variable\>**: Sets "/changepickuplevel".
+* **/addchangemodelpickup \<Pickup Index/Variable\> \<Model/Variable\>**: Sets "/changepickkupmodel".
+* **/addchangekeypickup \<Pickup Index/Variable\> \<Key/Variable\>**: Sets "/changepickupkey".
+* **/addchangestatepickup \<Pickup Index/Variable\> \<State/Variable\>**: Sets "/changepickupstate".
+* **/addchangevehiclepickup \<Pickup Index/Variable\> \<Vehicle Index/Variable\>**: Sets "/changepickupvehicle".
+* **/addchangecountpickup \<Pickup Index/Variable\> \<Count/Variable\>**: Sets "/changepickupcount".
+* **/addchangelimitpickup \<Pickup Index/Variable\> \<Limit/Variable\>**: Sets "/changepickuplimit".
+* **/addchangeupgradepickup \<Pickup Index/Variable\> \<Upgrade ID/Variable\>**: Sets "/changepickupupgrade".
+* **/addchangecashpickup \<Pickup Index/Variable\> \<Cash/Variable\>**
+* **/addchangealphapickup \<Pickup Index/Variable\> \<Alpha/Variable\>**: Sets "/changepickupalpha".
+* **/addchangecommandpickup \<Pickup Index/Variable\> \<Command/Variable\>**: Sets "/changepickupcommand".
+* **/addchangecooldownpickup \<Pickup Index/Variable\> \<Cooldown/Variable\>**: Sets "/changepickupcooldown".
+* **/addautotriggerpickup \<Pickup Index/Variable\> \<0-4/Variable\> \<Seconds/Variable\> \<Offset Seconds/Variable\>**: Sets /autotriggerpickup.
+* **/addautotriggerpickup2 \<0-4\> \<Seconds\> \<Offset Seconds\> \<Increase Seconds Per Pickup\> \<Increase Offset Per Pickup\> \<Pickup Index List\>**: Same as "/autotriggerpickup" but allows a list of pickups instead of just one pickup. It also has the option to increase seconds and offset seconds between each pickup. (Example: Imagine you have 3 pickups with the IDs 23, 24, and 25. Using "/addautotriggerpickup2 4 1 0 2 0 23 24 25" will make it so pickup 23 will be triggered after 1 second, pickup 24 will be triggered after 1+2 seconds, and pickup 25 will be triggered after 1+2+2 seconds.). You can also add "-1" between pickup indexes to increase the delay till the next pickup by the value of "Increase Seconds Per Pickup". (Example: Imagine you have 3 pickups with the IDs 23, 24, and 25. Using "/addautotriggerpickup2 4 1 0 2 0 23 -1 -1 -1 24 25" will make it so pickup 23 will be triggered after 1 second, pickup 24 will be triggered after 1+2+(3*2) seconds, and pickup 25 will be triggered after 2 seconds (basic increase seconds) from pickup 24 being triggerd. (Total: 11 seconds))
 
 ---
 ### NPC Pickups
@@ -438,42 +441,50 @@ If you don't want Property Message to appear use /addmsgpickup2. If you want eve
 ---
 ### Trigger Pickups
 
-* **/addtriggerpickup**
-* **/addtriggerpickup2**
-* **/addtriggerallpickup**
-* **/addforpickup**
-* **/addautotriggerpickup**
-* **/autotriggerlist**
-* **/addautotriggerpickup2**
+* **/addtriggerpickup \<Start Index\> \<End Index\>**: Triggers all the pickups between start and end indexes. (Note: Start and end pickups are also included.)
+* **/addtriggerpickup2 \<List of Pickup Indexes/Variables\>**: Triggers the entered list of pickups.
+* **/addtriggerallpickup \<List of Pickup Indexes/Variables\>**: Triggers the entered list of pickups for everyone in the property.
+* **/addforpickup \<Start Value/Variable\> \<End Value/Variable\> \<List of Indexes\>**: Triggers all the pickups in the list repeatedly. Repetition amount is determined by start and end values (Example: if you put 1 and 20, the pickups will be triggered 20 times.). Note that "$server_i$" is a variable that changes for each iteration/repetition. (Example: add an "/addmsgpickup2 Test $server_i$". Assuming the ID for that pickup is 0, add an "/addforpickup 0 1 3" and use it. This will print "Test 1", "Test 2", and "Test 3".)
+* **/addautotriggerpickup \<Pickup Index/Variable\> \<0-4/Variable\> \<Seconds/Variable\> \<Offset Seconds/Variable\>**: Sets /autotriggerpickup.
+* **/addautotriggerpickup2 \<0-4\> \<Seconds\> \<Offset Seconds\> \<Increase Seconds Per Pickup\> \<Increase Offset Per Pickup\> \<Pickup Index List\>**: Same as "/autotriggerpickup" but allows a list of pickups instead of just one pickup. It also has the option to increase seconds and offset seconds between each pickup. (Example: Imagine you have 3 pickups with the IDs 23, 24, and 25. Using "/addautotriggerpickup2 4 1 0 2 0 23 24 25" will make it so pickup 23 will be triggered after 1 second, pickup 24 will be triggered after 1+2 seconds, and pickup 25 will be triggered after 1+2+2 seconds.). You can also add "-1" between pickup indexes to increase the delay till the next pickup by the value of "Increase Seconds Per Pickup". (Example: Imagine you have 3 pickups with the IDs 23, 24, and 25. Using "/addautotriggerpickup2 4 1 0 2 0 23 -1 -1 -1 24 25" will make it so pickup 23 will be triggered after 1 second, pickup 24 will be triggered after 1+2+(3*2) seconds, and pickup 25 will be triggered after 2 seconds (basic increase seconds) from pickup 24 being triggerd. (Total: 11 seconds))
+* **/autotriggerlist**: Displays a list of all autotriggerpickups in the property and their types.
+
 ---	
 ### Vehicle Pickups
 
-* **/addfixpickup**
-* **/addvehmovepickup**
-* **/addvehmovepickup2**
-* **/addvehspawnpickup**
-* **/addvehspawnpickup2**
-* **/addvehhppickup**
-* **/addvehimmunitypickup**
-* **/addvehlockpickup**
-* **/addvehunlockpickup**
-* **/addvehenterpickup**
-* **/addvehejectpickup**
-* **/addvehflippickup**
-* **/addvehflattyrepickup**
+* **/addfixpickup**: Fixes the vehicle instantly.
+* **/addvehmovepickup \<Vehicle Index\> \<Teleport Location\>**: Moves the vehicle to the entered location. The vehicle will face the same angle you were facing while using the pickup.
+* **/addvehmovepickup2 \<Vehicle Index/Variable\> \<X/Variable\> \<Y/Variable\> \<Z/Variable\> \<Angle/Variable\>**: Moves the vehicle to the entered X, Y, Z, and angle coordinates.
+* **/addvehspawnpickup \<Vehicle Index\> \<Teleport Location\>**: Moves the vehicle to the entered location along with temporarily setting that location as the vehicle's current spawn position. The vehicle goes back to its original spawn position when you leave the property.
+* **/addvehspawnpickup2 \<Vehicle Index/Variable\> \<X/Variable\> \<Y/Variable\> \<Z/Variable\> \<Angle/Variable\>**: Same as "/addvehspawnpickup" but allows you to enter X, Y, Z, and angle coordinates.
+* **/addvehrespawnpickup \<Vehicle Index/Variable\>**: Respawns the vehicle to its spawn location with full health.
+* **/addvehhppickup \<Vehicle Index/Variable\> \<HP/Variable\>**: Sets the vehicle's health to the entered amount of HP.
+* **/addvehimmunitypickup \<Vehicle Index/Variable\> \<Immunity/Variable\>**: Sets the vehicle's immunity to the entered value. (Immunity reference: https://github.com/VKAngelOfDeath/VK-Property-System/wiki/Immunity-ID)
+* **/addvehlockpickup \<Vehicle Index/Variable\>**: Locks the vehicle so players can't enter it.
+* **/addvehunlockpickup \<Vehicle Index/Variable\>**: Unlocks the vehicle so players can enter it.
+* **/addvehenterpickup \<Vehicle Index/Variable\>**: Puts the player inside the vehicle as a driver. Doesn't work if the vehicle is locked.
+* **/addvehejectpickup**: Kicks players out of a vehicle.
+* **/addvehflippickup**: Flips the vehicle the player is driving.
+* **/addvehflattyrepickup**: Turns the vehicle's tyres into flat tyres as if they were shot by a player. This does not affect the vehicle's health points.
 
 ---
 ### Label Pickups
 
-* **/addlabelpickup**
-* **/addlabelalphapickup**
+* **/addlabelpickup \<Label ID / Variable\> \<1-2\> \<Text / Variable\>**: Updates a 3D label. 1 = Updates it like "/editlabel". 2 = Updates the text in a lag free manner, but might cause allignment issues.
+* **/addlabelalphapickup \<Label ID / Variable\> \<Alpha / Variable\>**: Changes the visibility of the 3D label.
+* **/addlabelcolorpickup \<Label ID / Variable\> \<Hex Color / Variable\>**: Changes the 3D label's color. Note that the color will not change if you entered an invalid hex value.
+* **/addlabelpospickup \<Label ID / Variable\> \<X / Variable\> \<Y / Variable\> \<Z / Variable\>**: Moves the label to the entered X, Y, and Z coordinates.
+* **/addlabelpospickup2 \<Label ID / Variable\> \<X change / Variable\> \<Y change / Variable\> \<Z change / Variable\>**: Moves the label by the entered X, Y, and Z values.
+* **/addlabelrotationpickup \<Label ID / Variable\> \<X / Variable\> \<Y / Variable\> \<Z / Variable\>**: Changes the label's rotation to the entered X, Y, and Z values.
+* **/addlabelrotationpickup2 \<Label ID / Variable\> \<X change / Variable\> \<Y change / Variable\> \<Z change / Variable\>**: Rotates the label by the entered X, Y, and Z values.
+
 ---
 ### Variable Pickups
 
-* **/addvarpickup**
-* **/addplayervarpickup**
-* **/addchangevarpickup**
-* **/addchangeplayervarpickup**
+* **/addvarpickup \<Variable Name\> \<$Variable$/Value/Text\>**: Creates a custom variable in your property. Variables are like assigning a value to a name. Variable names must start with either "var_" or "var_saved". "var_saved" will make it so the variable is saved after you leave the property. (Example 1: "/addvarpickup var_test 3". Followed by: "/addmsgpickup $var_test$".) (Example 2: "/addvariablepickup var_test $player_name$ sucks, Angel rules". Followed by: "/addmsgpickup $var_test$")
+* **/addplayervarpickup \<Variable Name\> \<$Variable$/Value/Text\>**: Creates a variable that is unique for each player. Meaning that VK.Angel.OfDeath's "var_test" can be different from VK.Andriusas91's "var_test".
+* **/addchangevarpickup \<Variable Name\> \<$Variable$/Number Change\>**: Increases/Decreases the variable's value by the number you entered. This works for numeric values only. If "Variable Name" doesn't exist, the pickup will create that variable with the value you entered. Along with increasing that value whenever you use the pickup.
+* **/addchangeplayervarpickup \<Variable Name\> \<$Variable$/Number Change\>**: Increases/Decreases the player's variable's value by the number you entered.  If "Variable Name" doesn't exist, the pickup will create that variable with the value you entered. Along with increasing/decreasing that value whenever you use the pickup. (Note: Player variable pickups values can not be accessed in /autotriggerpickup 1 and 3 or /addconvpickup.)
 * **/labelpickups**
 * **/addobjectmovepickup3**
 * **/addobjectrotationbypickup2**
@@ -495,6 +506,7 @@ If you don't want Property Message to appear use /addmsgpickup2. If you want eve
 * **/addcamerapickup4**
 * **/vehiclepickups**
 * **/triggerpickups**
+
 ---
 # NPC Commands
 ---
@@ -550,32 +562,35 @@ If you don't want Property Message to appear use /addmsgpickup2. If you want eve
 * **/setconvpickup**
 * **/messagepickups**
 
-
 ---
 # Label Commands
 
-* **/addlabel**
-* **/editlabel**
-* **/findlabel**
-* **/removelabel**
-* **/labelpickups**
+* **/addlabel**: Creates a 3D label in your property. Opens a GUI where you can type the needed info for the label in order to create it. Which are text, text color, and label alpha.
+* **/editlabel \<Label ID\>**: Allows you to edit everything about the entered 3D label.
+* **/findlabels \<Distance\>**: Displays a list of all the labels within your entered distance.
+* **/removelabel \<Label ID\>**: Removes/Deletes the label.
+* **/changelabelpos \<Label ID\> \<X\> \<Y\> \<Z\>**: Moves the label to the entered X, Y, and Z coordinates.
+* **/changelabelpos2 \<Label ID\> \<X Change\> \<Y Change\> \<Z Change\>**: Moves the label by the entered X, Y, and Z values.
+* **/changelabelrotation \<Label ID\> \<X\> \<Y\> \<Z\>**: Changes the label's rotation to the entered X, Y, and Z values.
+* **/changelabelrotation2 \<Label ID\> \<X Change\> \<Y Change\> \<Z Change\>**: Rotates the label by the entered X, Y, and Z values.
+* **/labelpickups**: Displays a list of pickups that can be used to change labels settings.
 
 ---
 # Upgrade Commands
 
-* **/myupgrades**
-* **/propupgradehelp**
-* **/setpropstats**
-* **/setpropstatssave**
-* **/allpropupgrades**
-* **/propupgrades**
-* **/addupgrade**
-* **/removeupgrade**
-* **/changepickupupgrade**
-* **/setnpcupgrade**
-* **/setpropvehupgrade**
-* **/upgradepickups**
-* **/statspickups**
+* **/propupgradehelp**: Displays a simple guide of how to use the upgrades system.
+* **/setpropstats \<Property ID\> \<On/Off\>**: Enables/Disables the property stats system. This feature is off by default.
+* **/setpropstatssave \<Property ID\> \<On/Off\>**: Saves all property stats/cash/upgrades for players when they exit/rejoin the property.
+* **/addupgrade \<Upgrade ID\> \<Upgrade Name\> \<Description (Optional)\>**: Creates an upgrade in your property which you can use for multiple purposes. Upgrade ID Range: 1-10000. Give it any name you want. Descriptions are optional and are usually used to remind you of what the upgrade does or why you created it.
+* **/removeupgrade \<Upgrade ID\>**: Removes/Deletes the upgrade from the property.
+* **/addplayerupgrade \<Player\> \<Upgrade ID\>**: Gives the upgrade to the player.
+* **/removeplayerupgrade \<Player\> \<Upgrade ID\>**: Removes the upgrade from the player.
+* **/mypropupgrades (propupgrades)**: Displays a list of the upgrades which the player/user has in the property.
+* **/allpropupgrades**: Displays a list of all property upgrades.
+* **/changepickupupgrade \<Pickup Index\> \<Upgrade ID\>**: Makes it so only players with the entered upgrade can access the pickup. (Note: Upgrades as in the ones set by /addupgrade). 0 = No upgrade required.
+* **/setnpcupgrade \<NPC Index\> \<Upgrade ID\>**: Defines an upgrade that the NPC can drop. Upgrade = 0 makes it so the NPC doesn't drop any upgrades.
+* **/setpropvehupgrade \<Property ID\> \<Vehicle Index\> \<Upgrade ID\>**: Makes it so players can't enter the vehicle nor bring it via /getpropcar without having a specific property upgrade.
+* **/upgradepickups (statspickups)**: Displays a list of all pickups that can be used to work with the upgrades system.
 
 ---
 
