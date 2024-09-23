@@ -266,7 +266,7 @@
 * **/changepickuplevel \<Pickup Index\> \<Level\>**: Changes a pickup's level to prevent anyone lower than that level to use it.
 * **/changepickupfake (setpickupfake) \<Pickup Index\> \<1/0\>**: 1 = The pickup will disappear, but you can still use it in /autotriggerpickup or /triggerpickups. 0 = Returns it to normal mode.
 * **/changepickupcooldown \<Pickup Index\> \<Cooldown\>**: Sets a cooldown (in seconds) for the pickup so it can't be accessed again before the cooldown time passes. (Cooldown Range: 0-7200)
-* **/changepickupvariable \<Pickup Index\> \<Variable Name 1\> \<Condition\> \<Variable Name 2\> \<AND/OR (Optional)\> \<Variable Name 3 (optional)\> \<Condition (Optional)\> \<Variable Name 4 (optional)\>... (as many times as you need)**: Sets a condition for which the pickup cannot be used without the condition being met. "/conditionslist" shows all the valid/possible conditions. Variables are either server assigned variables such as "player_Health" or a custom property variable like "var_required_health".
+* **/changepickupcondition \<Pickup Index\> \<Variable Name 1\> \<Condition\> \<Variable Name 2\> \<AND/OR (Optional)\> \<Variable Name 3 (optional)\> \<Condition (Optional)\> \<Variable Name 4 (optional)\>... (as many times as you need)**: Sets a condition for which the pickup cannot be used without the condition being met. "/conditionslist" shows all the valid/possible conditions. Variables are either server assigned variables such as "player_Health" or a custom property variable like "var_required_health".
 * **/resetpickupcondition \<Pickup Index\>**: Removes all of the assigned conditions from the entered pickup.
 * **/changepickupdelay \<Pickup Index\> \<Delay\>**: Sets a delay of how many seconds it takes for the pickup to activate. (Note: The player has to move away from the pickup for it to be activated.) (Delay Range: 0-7200)
 * **/changepickupcount \<Pickup Index\> \<Max Count\>**: Set how many times a pickup can be entered before getting locked. Setting the value to -1 is the default and means your pickup can be entered as many times as you want.
@@ -279,7 +279,7 @@
 * **/mypropkeys**: Displays a list of all assigned keyboard keys in your property.
 * **/changepickupvehicle \<Pickup Index\> \<Vehicle Index\>**: The player must be driving the entered vehicle to be able to use the pickup. (Note: Cannot be used with "/changepickupstate")
 * **/changepickupstate \<Pickup Index\> \<ID\>**: ID 0 = Normal.  ID 1 = Player has to be on foot to trigger the pickup, ID 2 = player has to be in a vehicle. (Note: Cannot be used with /changepickupvehicle!)
-
+* **/copypickupcondition \<Pickup Index\> \<Copy Pickup Index\>**: Copies the pickup conditions from "\<Copy Pickup Index\>" to "\<Pickup Index\>".
 ---
 
 ## Create Pickup Commands
@@ -422,18 +422,17 @@ Note: These are pickups that change the previously mentioned pickup settings of 
 ---
 ### NPC Pickups
 
-* **/addnpcanimpickup**
-* **/addnpcanimpickup2**
-* **/addnpcrespawnpickup**
-* **/addnpccheckpointpickup**
-* **/addnpcmovepickup**
-* **/addnpcmovepickup2**
-* **/addnpcmovebypickup**
-* **/addnpcfollowpickup**
-* **/addnpcteampickup**
-* **/addnpcnamepickup**
-* **/addnpckillpickup**
-* **/addnpcattackpickup**
+* **/addnpcanimpickup \<NPC Index\> \<Object Index\> \<Moving Time 0-120000 (1000 is 1 s)\> \<Rotation Time\>**: Moves and rotates the NPC to the entered object. The object can be deleted after the pickup is created. (Note: The NPC goes back to it's original position the second time you use the pickup.)
+* **/addnpcanimpickup2 \<NPC Index\> \<Object Index\> \<Moving Time 0-120000 (1000 is 1 s)\> \<Rotation Time\>**: Moves and rotates the NPC to the entered object. The object can be deleted after the pickup is created. (Note: The NPC does not go back to it's original position the second time you use the pickup.)
+* **/addnpcrespawnpickup \<Min Index/Variable\> \<Max Index/Variable\>**: Respawns all the NPCs in the entered indexes range. (Note: All NPCs must be dead or have "/setnpcrespawntime" set to "0" in order for the pickup to work.)
+* **/addnpccheckpointpickup \<Min Index/Variable\> \<Max Index/Variable\> \<Checkpoint Index/Variable\>**: Moves all the NPCs in the entered indexes range to the checkpoint. Make sure "/setnpccheckpointtype" is set to either "1" or "3" for the pickup to work. (Note: If the checkpoint index doesn't exist, the NPC will keep moving forever.)
+* **/addnpcmovepickup \<NPC Index\> \<Moving Time 0-120000 (1000 is 1 s)\>**: Moves the NPC to the pickup's position.
+* **/addnpcmovepickup2 \<NPC Index\> \<Moving Time 0-120000 (1000 is 1 s)\> \<X/Variable\> \<Y/Variable\> \<Z/Variable\>**: Moves the NPC to the entered X, Y, and Z coordinates.
+* **/addnpcmovebypickup \<NPC Index/Variable\> \<Moving Time 0-120000 (1000 is 1 s)/Variable\> \<Forward Dist/Variable\> \<Right Dist/Variable\>**: Moves the NPC by the given forward and right values. (Note: Use negative numbers to change from forward/right to backwards/left.) (Example: "2 0" Moves forward by 2. "-2 0" moves backwards by 2.)
+* **/addnpcfollowpickup \<NPC Index/Variable\> \<Moving Time 0-120000 (1000 is 1 s)/Variable\> \<Forward Dist/Variable\> \<Right Dist/Variable\>**: Works like "/addnpcmovebypickup" but moves the NPC in relation to the player. (Buddies in "/addbuddy".)
+* **/addnpcteampickup \<Min Index/Variable\> \<Max Index/Variable\> \<Team ID/Variable\>**: Changes the NPC's team without permanently saving it. (Team IDs Range: 0-256. 255 = Attacks everyone. 256 = Doesn't attack.)
+* **/addnpckillpickup \<Min Index/Variable\> \<Max Index/Variable\>**: Kills all the NPCs in the entered indexes range. (Note: The player who triggers the pickup gets the kill credits.)
+* **/addnpcattackpickup \<Min Index/Variable\> \<Max Index/Variable\>**: Makes all the NPCs in the entered indexes range attack the player who triggers the pickup.
 * **[/addnpcarmypickup](npc-army-pickup)**
 * **[/addnpcarmypickup2](npc-army-pickup)**
 * **[/addnpcremovearmypickup](npc-army-pickup)**
@@ -485,82 +484,65 @@ Note: These are pickups that change the previously mentioned pickup settings of 
 * **/addplayervarpickup \<Variable Name\> \<$Variable$/Value/Text\>**: Creates a variable that is unique for each player. Meaning that VK.Angel.OfDeath's "var_test" can be different from VK.Andriusas91's "var_test".
 * **/addchangevarpickup \<Variable Name\> \<$Variable$/Number Change\>**: Increases/Decreases the variable's value by the number you entered. This works for numeric values only. If "Variable Name" doesn't exist, the pickup will create that variable with the value you entered. Along with increasing that value whenever you use the pickup.
 * **/addchangeplayervarpickup \<Variable Name\> \<$Variable$/Number Change\>**: Increases/Decreases the player's variable's value by the number you entered.  If "Variable Name" doesn't exist, the pickup will create that variable with the value you entered. Along with increasing/decreasing that value whenever you use the pickup. (Note: Player variable pickups values can not be accessed in /autotriggerpickup 1 and 3 or /addconvpickup.)
-* **/labelpickups**
-* **/addobjectmovepickup3**
-* **/addobjectrotationbypickup2**
-* **/addobjectrotationpickup2**
-* **/addobjectmovebypickup2**
-* **/addtelepickup2**
-* **/addanglepickup2**
-* **/addtelebypickup**
-* **/addnpcmovepickup2**
-* **/addnpcmovebypickup**
-* **/addmovepickup2**
-* **/addmovebypickup**
-* **/addhppickup**
-* **/addhppickup2**
-* **/addweppickup**
-* **/addweppickup2**
-* **/addremoveweppickup**
-* **/addspectatepickup2**
-* **/addcamerapickup4**
-* **/vehiclepickups**
-* **/triggerpickups**
 
 ---
 # NPC Commands
 ---
 ## General NPC Commands
 
-* **/addpropnpc**
-* **/gotonpc**
-* **/npcdistance**
-* **/addnpccheckpoint**
-* **/removenpccheckpoint**
-* **/removepropnpc**
-* **/removeallpropnpc**
-* **/npcsettings**
-* **/npcpickups**
-
+* **/addpropnpc \<Model ID\> \<Team ID\> \<Name\>**: Creates a property npc. Model IDs: 1-57, Team IDs: 0-256. 255 = Attacks everyone. 256 = Doesn't attack.
+* **/ninfo \< 1-57 / all\>**: Displays the info for the entered NPC model index. "all" = Displays the info for all NPCs.
+* **/gotonpc \<NPC Index\>**: Teleports the player to the property NPC.
+* **/npcdistance \<NPC Index\>**: Displays the distance between the player and the NPC.
+* **/addnpccheckpoint \<NPC Index\> \<Stop Time\>**: Creates a checkpoint to the NPC at your current location. Basically, the NPC will walk to your current location. "\<Stop Time\>" defines how long the NPC will stay at that checkpoint before moving to the next one. 0 = The NPC will move to the next checkpoint immediately. (Stop Time Range: 1-120 seconds.)
+* **/removenpccheckpoint \<NPC Index\>**: Removes the NPC's latest checkpoint.
+* **/removepropnpc \<NPC Index\>**: Removes the NPC.
+* **/removeallpropnpc**: Removes all of the property's NPCs.
+* **/npcattacklist**: Displays a list of attack types which an NPC can have.
+* **/npcsettings**: Displays a list of commands that are used to adjust/modify NPCs.
+* **/npcpickups**: Displays a list of pickup commands that are used to adjust/modify NPCs.
 
 ---
 ## NPC Setting Commands
 
-* **/setnpcteam**
-* **/setnpcmodel**
-* **/setnpcpos**
-* **/setnpcname**
-* **/setnpcrespawntime**
-* **/setnpchealth**
-* **/setnpcdamage**
-* **/setnpccash**
-* **/setnpcupgrade**
-* **/setnpcdetectdistance**
-* **/setnpcattackdistance**
-* **/setnpcrundistance**
-* **/setnpcmaxzview**
-* **/setnpcminzview**
-* **/setnpcdeathmessage**
-* **/setnpccantmove**
-* **/setnpcfullvision**
-* **/setnpcattacksetting**
-* **/setnpcattacktype**
-* **/setnpccheckpointtype**
-* **/setnpcspeed**
-* **/setnpctype**
-* **/setnpcpickup**
+* **/setnpcteam \<NPC Index\> \<Team ID\>**: Sets the NPC's team. (Team IDs Range: 0-256. 255 = Attacks everyone. 256 = Doesn't attack.)
+* **/setnpcmodel \<NPC Index\> \<Model ID\>**: Sets the NPC's model. (Model IDs Range: 1-57)
+* **/setnpcpos \<NPC Index\>**: The NPC's spawn position will be changed to your current position and direction. (Note: Remember to use "/saveprop" for this to work.)
+* **/setnpcname \<NPC Index\> \<Name\>**: Sets the NPC's name.
+* **/setnpcrespawntime \<NPC Index\> \<Time\>**: Sets the amount of seconds needed for the NPC to respawn automatically. 0 = the NPC will not respawn automatically.
+* **/setnpchealth \<NPC Index\> \<Health\>**: Sets the NPC's health. Usual health is around 100. 0 = Gives the NPC its default health back.
+* **/setnpcdamage \<NPC Index\> \<Damage\>**: Sets the NPC's damage. Usual damage for weak NPCs is around 2. 0 = Gives the NPC its default damage back.
+* **/setnpccash \<NPC Index\> \<Cash\>**: Sets the amount of cash which the player receives after killing the NPC. 0 = The NPC drops the default "/setpropcashreward".
+* **/setnpccash2 \<NPC Index\> \<Cash\>**: Sets the amount of cash which all players inside the propery will receive after anyone kills the NPC. 0 = The NPC drops the default "/setpropcashreward".
+* **/setnpcupgrade \<NPC Index\> \<Upgrade\>**: Sets an upgrade that the NPC can drop. 0 = No upgrade. (default)
+* **/setnpcdetectdistance \<NPC Index\> \<Distance\>**: Sets the maximum distance which the NPC can detect a player (and possibly attack him) in. 0 = Default distance.
+* **/setnpcattackdistance \<NPC Index\> \<Distance\>**: Sets the maximum distance which the NPC can attack player from. 0 = Default distance.
+* **/setnpcrundistance \<NPC Index\> \<Distance\>**: Sets the maximum distance which the NPC can walk away from its spawning location before returning. 0 = Default distance.
+* **/setnpcmaxzview \<NPC Index\> \<Z Offset\>**: Specifies how far up (in Z coordinates) the NPC can detect players. (How far up the NPC can look.) 0 = Default value. (Another explanation: If the NPC's Z coordinate is 10, and you put 7 into the command, the NPC can detect players that have a maximum z coordinate of "10+7".)
+* **/setnpcminzview \<NPC Index\> \<Z Offset\>**: Specifies how far down (in Z coordinages) the NPC can detect players. (How far down the NPC can look.) 0 = Default value. (Another explanation: If the NPC's Z coordinate is 10, and you put 7 into the command, the NPC can detect players that have a minimum z coordinate of "10-7".)
+* **/setnpcdeathmessage \<NPC Index\> \<1/0\>**: Enables/Disables death messages for the NPC. 1 = Enabled. 0 = Disabled (default).
+* **/setnpccantmove \<NPC Index\> \<1/0\>**: Enables/Disables the NPC's ability to move. 1 = Disabled (NPC can't move.). 0 = Enabled (NPC can move. (Default)).
+* **/setnpcfullvision \<NPC Index\> \<1/0\>**: Enables/Disables the NPC's ability to have a 360 degrees view angle. This allows the NPC to detect players behind him or anywhere around him. 1 = Enabled. 0 = Disabled (Default. Which is 114 degrees.)
+* **/setnpcattacksetting \<NPC Index\> \<1/0\>**: Enables/Disables the NPC's ability to attack players. 1 = Enabled (NPC only attacks if a player attacks them first. NPCs call other NPCs near them that have the same setting enabled to attack the player as well.). 0 = NPC doesn't attack players until it can see them (Default).
+* **/setnpcattacktype \<NPC Index\> \<0-26\>**: Sets the NPC's attack type.
+* **/setnpccheckpointtype \<NPC Index\> \<0-3\>**: Sets NPC's checkpoints walking style. 0 = Normal walking style. 1 = Normal walking style, But the NPC can only move by "/addnpccheckpointpickup". 2 = Improved walking style. 3 = Improved walkstyle, But the NPC can only move by "/addnpccheckpointpickup".
+* **/setnpcspeed \<NPC Index\> \<Speed\>**: Sets the NPC's walking speed. 0 = Default speed. (Average speed: 15-17)
+* **/setnpctype \<NPC Index\> \<Type\>**: Sets the NPC's interaction type. 0 = Normal. 1 = Player dies on bump (touching the npc). 2 = NPC dies on bump. 3 = Player dies on shot (shooting the NPC). 4 = NPC dies on shot. 5 = Player dies on NPC's death. (Note: This command cancels " /setnpcpickup" and "/setnpccash2".)
+* **/setnpcpickup \<NPC Index\> \<Type\> \<Pickup Index\>**: Assigns a pickup to the NPC which the NPC triggers on player interaction. Types: 0 = Nothing (Doesn't trigger the pickup. (Default)). 1 = NPC bump. 2 = NPC Shot. 3 = Bump or shot. 4 = The setting used in "/lumberjack". 5 = NPC Detects a player. 6 = NPC's death. (Note: This command cancels " /setnpcpickup" and "/setnpccash2".)
 
 ---
 # Message Commands
 
-* **/convguide**
-* **/addconv**
-* **/removeconv**
-* **/convinfo**
-* **/setconvdialogue**
-* **/setconvtime**
-* **/setconvpickup**
-* **/messagepickups**
+* **/convguide**: Displays a guide of how to use the conversations system.
+* **/addconv**: Creates a conversation that can be edited later on.
+* **/removeconv \<Conversation Index\>**: Removes the conversation.
+* **/editconvo \<Conversation Index\>**: Displays a GUI that allows you to easily edit a conversation.
+* **/convinfo \<Conversation Index\>**: Displays all the dialouges and timers in the conversation.
+* **/addconvpickup \<Conversation Index\>**: Creates a pickup that plays the conversation.
+* **/setconvdialogue \<Conversation Index\> \<Dialogue Number\> \<Dialogue\>**: Changes the message/dialgoue in the conversation based on the dialgoue's number (can be seen using /convinfo). Enter "_RESET" to leave the dialogue blank. (Note: When combined with "/setconvtime", this is the non-GUI version of "/editconvo".)
+* **/setconvtime \<Conversation Index\> \<Dialogue Number\> \<Time\>**: Changes the dialogue's timer in the conversation based on the dialgoue's number (can be seen using /convinfo). (Note: When combined with "/setconvdialogue", this is the non-GUI version of "/editconvo".)
+* **/setconvpickup \<Conversation Index\> \<Pickup Index\>**: Triggers the pickup after the conversation is finished. Can only trigger pickups that are not player-dependent. -1 = Resets the command (doesn't trigger any pickups.). (Note: Use "/addautotriggerpickup" as a conversation pickup if you want it to trigger an "/addtriggerpickup".)
+* **/messagepickups**: Displays a list of all pickups that are used to create messages/prints.
 
 ---
 # Label Commands
@@ -596,15 +578,16 @@ Note: These are pickups that change the previously mentioned pickup settings of 
 
 # Variable Commands
 
-* **/debugmode**
-* **/varlist**
-* **/servervarlist**
-* **/playervarlist**
-* **/mypropvariables**
-* **/mypropplayervariables**
-* **/mypropconditions**
-* **/changepickupcondition**
-* **/andorlist**
-* **/conditionlist**
-* **/variablepickups**
+* **/debugmode <0-2>**: Displays debug messages to help you debug "/variablecmds" and "/changepickupcondition". 0 = OFF, 1 = ON, 2 = ON & stops all autotriggers temporarily so it's easier to read the debug message.
+* **/varlist**: Displays a list of all default server variables which you can use in messages, conditions, etc.
+* **/servervarlist**: Displays a list off all default server variables except player variables. (Includes: Vehicles, Objects, Pickups, etc.)
+* **/playervarlist**: Displays a list off all default player server variables.
+* **/mypropvariables**: Displays a list of all custom property variables created by "/addvarpickup".
+* **/mypropplayervariables \<Player\>**: Displays a list of all custom property player variables which the player has.
+* **/mypropconditions**: Displays a list of all pickups which have conditions applied on them. The list contains both the index and the condition.
+* **/changepickupcondition \<Pickup Index\> \<Variable Name 1\> \<Condition\> \<Variable Name 2\> \<AND/OR (Optional)\> \<Variable Name 3 (optional)\> \<Condition (Optional)\> \<Variable Name 4 (optional)\>... (as many times as you need)**: Sets a condition for which the pickup cannot be used without the condition being met. "/conditionslist" shows all the valid/possible conditions. Variables are either server assigned variables such as "player_Health" or a custom property variable like "var_required_health".
+* **/copypickupcondition \<Pickup Index\> \<Copy Pickup Index\>**: Copies the pickup conditions from "\<Copy Pickup Index\>" to "\<Pickup Index\>".
+* **/andorlist**: Displays a guide of how to use AND/OR in "/changepickupcondition".
+* **/conditionlist**: Displays a list of all conditions that can be used in "/changepickupcondition". (==, !=, >, etc.)
+* **/variablepickups**: Displays a list of all variable-related pickups.
 
