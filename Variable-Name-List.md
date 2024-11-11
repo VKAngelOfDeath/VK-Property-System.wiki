@@ -151,7 +151,20 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **Pickup\_Upgrade**: Displays the /changepickupupgrade value of the pickup. Default value: 0.
 * **Pickup\_Value**: Displays the value stored inside your pickup. What the value stores differ from a pickup type to another. But, it's usually the thing you put into /add...pickup. There are 120+ types so if you need any details ask VK.Angel.OfDeath.  
   
-**NOTE:** You can also use pickup variables via indexes like the other mentioned variables lists. (Example: Pickup\_Index\_Alpha)
+**NOTE:** You can also use pickup variables via indexes like the other mentioned variables lists. (Example: Pickup\_\<Pickup Index\>\_Alpha)
+
+---
+
+## Label Variables  
+* **Label\_\<Label Index\>\_Alpha**: Displays the alpha of the label.  
+* **Label\_\<Label Index\>\_Index**: Displays the index of the label.  
+* **Label\_\<Label Index\>\_Text**: Displays the text of the label.  
+* **Label\_\<Label Index\>\_Color**: Displays the color of the label in hex format.  
+* **Label\_\<Label Index\>\_Pos\_\<x, y, z\>**: Displays the position of label in x, y or z coordinate.  
+* **Label\_\<Label Index\>\_Rotation\_\<x, y, z\>**: Displays the rotation of label in x, y or z coordinate.  
+* **Label\_\<Label Index\>\_Size\_\<x, y, z\>**: Displays the size of label in x, y or z.  
+* **label@\/\<Label Index / Variable Name\>/\<Pickup Variable Name\>**: This function allows you to execute the variables starting with Label_<Pickup Index> with a variable for your label index!. Example: Label@var_label/Alpha displays the alpha of the label with index var_label that you define with /addvariablepickup. The function shows in /debugmode!  
+  
 
 ---
 
@@ -182,7 +195,6 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **Random_\<Value Start\>_\<Value End\>**: Allows you to get a random value between start and end! There is a max value to this command do not enter too high numbers.  
 * **Time_\<Argument\>@\<Time\>**: Returns a text format of the time. Available formats: time_seconds, time_minutes, time_hours, time_days, time_text (day, hour, minute and second in one), time_daily_job (Used in /jobs), time_race (Minute:Seconds format).  
 * **Value@\<Variable Name Start\>/\<Added String or Variable\>/..**: Returns the value of the variable formed by the text. The first argument needs to start with var_ and can only be a string. Examples: value@var_test_/var_index/_test assuming var_index = 5. Gives you the value of variable var_test_5_test. Useful for arrays.  
-
 
 ---
 
