@@ -7,9 +7,9 @@ Immunity settings are as follows
 | 1    | Bullet-proof                        |
 | 2    | Fire-proof                          |
 | 4    | Explosion-proof                     |
-| 8    | Collision-proof (from vehicles)     |
+| 8    | Collision-proof (from vehicles) and no fall damage     |
 | 16   | Melee-proof                         |
-| 32   | Fall-proof  (No fall damage)        |
+| 32   | Fall-proof  (not the same as fall damage)        |
 | 64   | Immune to headshots & shotgun shots |
 | 255  | Immune to all damage                |
 
