@@ -10,7 +10,15 @@ The pickup system allows editors and owners to create custom pickups. In singlep
 
 ----
 
-## Pickups
+## Requirement for adding pickups
+
+Make sure you are in editing mode by typing /propedit once. Check the property guide for more information. 
+
+----
+
+## Creating pickups. 
+
+
 
 ----
 
