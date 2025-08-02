@@ -239,8 +239,8 @@
 ## General Pickup Commands
 
 * **/findpickups \<Distance\>**: Displays a list of all the pickups inside the entered distance. (Distance Range: 1-100)
-* **/removepickup \<Pickup Index\>**: Removes pickups. Due to conflictions that can happen from removing pickups, this command can now remove the last added pickup only. Check "forceremovepickup".
-* **/forceremovepickup \<Pickup Index\>**: Removes any pickup.
+* **/removepickup \<Pickup Index\>**: Removes a pickup, but will only work on the last pickup you created. 
+* **/forceremovepickup \<Pickup Index\>**: Removes any pickup. Note: Do not use this command if you have added any /triggerpickups as it might bug them. If using /triggerpickups use /setpickupfake \<Pickup Index\> 1 instead.
 * **/editpickup \<Pickup Index\> \<Copy pickup Index\>**: Use this to transfer the pickup values from \<Copy Pickup Index\> to \<Pickup Index\>. When you make an editing mistake, use this command to fix it.
 * **/gotopickup \<Pickup Index\>**: Teleports you to a pickup in your property.
 * **/copypickup \<Pickup Index\>**: Copies the pickup and all /pickupsettings defined including autotriggers.
