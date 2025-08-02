@@ -124,7 +124,21 @@ In general having the server trigger the pickup is best. Having all players trig
 
 Usecases:
 
-1 I want one or a list of pickups to be triggered for all players every second x amount of times
+1 Trigger pickups trigger once/forever after/every x seconds for just 1 player. 
+
+* Step 1: **/addrandomplayertriggerpickup \<Pickup Index List\>** replace \<Pickup Index List\> with a list of all pickup indexes you want to be triggered. For example: **/addrandomplayertriggerpickup 1 5 3** to trigger pickup index 1, 5 and 3. 
+* Step 2: Save the index of /addrandomplayertriggerpickup. Use the **/autotriggerpickup** command.
+
+Type **/autotriggerpickup \<addrandomplayertriggerpickup Pickup Index\> 1 \<Seconds\> 0** to make it trigger forever for the amount of seconds you specify.
+
+Type **/autotriggerpickup \<addrandomplayertriggerpickup Pickup Index\> 3 \<Seconds\> 0** to make it trigger only once (after entering the property) for the amount of seconds you specify.
+
+Limitations:
+* Do not use player dependent pickups in the \<Pickup Index List\> like for example armour, health, weapons unless you want a random player to get health/armour/weapons, etc. If you want all players to get these effects use usecase 2 instead.
+
+
+
+2 Trigger pickups trigger once/forever after/every x seconds for all players. 
 
 * Step 1: **/addtriggerallpickup \<Pickup Index List\>** replace \<Pickup Index List\> with a list of all pickup indexes you want to be triggered for every player. For example: **/addtriggerallpickup 1 5 3** to trigger pickup index 1, 5 and 3 for all players. 
 * Step 2: Save the index of /addtriggerpickupall. Use the **/autotriggerpickup** command.
@@ -132,6 +146,7 @@ Usecases:
 Type **/autotriggerpickup \<Addtriggerall Pickup Index\> 1 \<Seconds\> 0** to make it trigger forever for the amount of seconds you specify.
 
 Type **/autotriggerpickup \<Addtriggerall Pickup Index\> 3 \<Seconds\> 0** to make it trigger only once (after entering the property) for the amount of seconds you specify.
+
 
 
 Limitations/Recommendations:
