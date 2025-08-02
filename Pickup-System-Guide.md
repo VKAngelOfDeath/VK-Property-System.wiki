@@ -30,34 +30,37 @@ When you create a pickup, each pickup is assigned an **index**, which identifies
 
 # Pickup Categories
 
-Since there a lot of pickup types the server attempts to divide them into different categories. The categories are as follows:
-    + [Message Pickups](Property-Commands#message-pickups)
-    + [Object Pickups](#object-pickups)
-    + [Player Pickups](#player-pickups)
-    + [Stats and Upgrade Pickups](#stats-and-upgrade-pickups)
-    + [Property Pickups](#property-pickups)
-    + [Pickup Pickups](#pickup-pickups)
-    + [NPC Pickups](#npc-pickups)
-    + [Trigger Pickups](#trigger-pickups)
-    + [Vehicle Pickups](#vehicle-pickups)
-    + [Label Pickups](#label-pickups)
-    + [Variable Pickups](#variable-pickups)
-
+Since there a lot of pickup types the server attempts to divide them into different categories. The division is not perfect The categories are as follows:
+* [Message Pickups](Property-Commands#message-pickups): Pickups that sends a message of some sort.
+* [Object Pickups](Property-Commands#object-pickups): Pickups used to control & change settings of objects in the object system. 
+* [Player Pickups](Property-Commands#player-pickups): Pickups used to control & change settings for players.
+* [Stats and Upgrade Pickups](Property-Commands#stats-and-upgrade-pickups): Pickups that are used for the upgrade/stats system. 
+* [Property Pickups](Property-Commands#property-pickups): General pickups with no other category. 
+* [Pickup Pickups](Property-Commands#pickup-pickups): Pickups that are used to control & change settings of other pickups.
+* [NPC Pickups](Property-Commands#npc-pickups): Pickups that are used to control & change settings of other pickups.
+* [Trigger Pickups](Property-Commands#trigger-pickups): Pickups that are used to trigger 1 or more pickups under certain conditions
+* [Vehicle Pickups](Property-Commands#vehicle-pickups)
+* [Label Pickups](Property-Commands#label-pickups)
+* [Variable Pickups](Property-Commands#variable-pickups)
 
 
 ----
 
 # Removing pickups
 
-To remove a pickup, use **/removepickup \<Index\>** — this only removes the last pickup you placed. To remove any pickup, use **/forceremovepickup \<Index\>**.
+To remove a pickup, use **/removepickup \<Index\>** — this only removes the last pickup you placed. To remove any pickup, use **/forceremovepickup \<Index\>**. When a pickup at index **x** is removed, all pickups with a higher index shift down by 1. Example: If pickups are at indexes 0, 1, and 2, and you remove index 0,  
+pickup 1 becomes index 0, and pickup 2 becomes index 1.
 
-**Note:** Avoid using **/forceremovepickup** if you're using **/triggerpickups**, as it may cause bugs. If you're not using **/triggerpickups**, it’s safe to use. If you are using **/triggerpickups** use **/setpickupfake \<Index\> 1**
-
-
+**Note:** Avoid using **/forceremovepickup** if you're using **/triggerpickups**. If you're not using **/triggerpickups**, it’s safe to use. If you are using **/triggerpickups** use **/setpickupfake \<Index\> 1**
 
 ----
 # Editing a pickup
 
+If you want to change a pickup that has already been created. One approach is to remove the pickup and create it again. The downside with that approach is that the index of the pickup might change, that might be ok with if you are not using **/triggerpickups**. Another approach is to create a new temporary pickup with the changes and then copy its values to the old pickup. This can be done using: 
+
+**/editpickup \<Pickup Index\> \<Copy pickup Index\>**
+
+Where "\<Pickup Index\>" is the original pickup index and \<Copy pickup Index\> is the index of the temporary pickup. After entering this command the temporary pickup can be removed using **/removepickup**. 
 
 ----
 
