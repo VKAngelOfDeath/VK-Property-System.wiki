@@ -20,7 +20,7 @@ Make sure you are in editing mode by typing /propedit once. Check the property g
 
 # Creating/Removing Pickups
 
-To create a pickup, use the specific command for the type of pickup you want. The full list of pickup commands can be found here: [Pickup Commands](Property-Commands#pickup-commands). If you are trying out the pickup system for the first time it's recommended you start with **/addmsgpickup**. This pickup allows you to send a message to whoever enters the pickup. For example: **/addmsgpickup Hello World** will send the message "hello world". 
+To create a pickup, use the specific command for the type of pickup you want. The full list of pickup commands can be found here: [Pickup Commands](Property-Commands#Create-Pickup-Commands). If you are trying out the pickup system for the first time it's recommended you start with **/addmsgpickup**. This pickup allows you to send a message to whoever enters the pickup. For example: **/addmsgpickup Hello World** will send the message "hello world". 
 
 Each pickup you create is assigned an **index**, which identifies it. You can see the index by entering the pickup while using **/propedit**. By default, a property can have around **200–400 pickups** at once, due to a hardcoded game limit. This limit can be bypassed using **fake pickups**, which will be explained later.
 
