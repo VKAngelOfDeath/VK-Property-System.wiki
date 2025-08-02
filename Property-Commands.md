@@ -319,8 +319,7 @@ If you don't want Property Message to appear use /addmsgpickup2. If you want eve
 ---
 ### Player Pickups
 
-* **/addcheckpointpickup**: Creates a checkpoint which the players can teleport to it using /gotoc. If a player enters checkpoint 8, they'll be able to teleport to checkpoints 0-7 as well.
-* **/addcheckpointpickup2**: Creates a checkpoint that only allows players to teleport to it if they enter it. If a player enters checkpoint 8, they'll be able to teleport to checkpoint 8 only.
+
 * **/addskinpickup \<Skin ID/Variable\> \<Team ID/Variable\>**: Changes the player's skin (player model) to the given skin ID. Put skin or team indexes to "-1" to not change skin or team. Use /skinids and /teamids for the lists of skins and teams IDs.
 * **/addtelepickup \<Teleport Location\>**: Teleports the player to the given location. Locations as in the ones in "/mylocs", "/saveloc", "/gotoloc", etc.
 * **/addtelepickup2 \<X/Variable\> \<Y/Variable\> \<Z/Variable\>**: Teleports the player to the given coordinates.
@@ -343,6 +342,8 @@ If you don't want Property Message to appear use /addmsgpickup2. If you want eve
 * **/addkillpickup**: Instantly kills the player.
 * **/addspawnpickup**: Adds another spawn location in the property. When the player enters the property and dies, he'll spawn at this spawn pickup.
 * **/addteamspawnpickup \<Team ID\>**: Like "/addspawnpickup" but only players with the given team ID will spawn at it.
+* **/addcheckpointpickup**: Creates a checkpoint that players can teleport to using /gotoc. Note: If a player enters checkpoint 8, they'll be able to teleport to checkpoints 0-7 as well.
+* **/addcheckpointpickup2**: Same as /addcheckpointpickup, but if a player enters for example checkpoint 8, they'll be able to teleport to checkpoint 8 only.
 * **/addcamerapickup**: Makes the user see from the angle that was registered in the camerapickup. (Usage: You'll need to use "/oc" and then "/co 2 377" then adjust until you're satisfied with the camera angle then use the command.)
 * **/addcamerapickup2 \<1-3\>**: Same as "addcamerapickup" but with some effects: 1 = Widescreen, 2 = Green screen and 3 = White screen.
 * **/addcamerapickup3**: Same as "addcamerapickup" but the player can't leave the camera mode without dying, leaving the property, or entering "addresetcamerapickup" pickup.
