@@ -4,19 +4,19 @@ Before you read this guide please read through the [Property Guide](Property-Sys
 
 ----
 
-## Introduction
+# Introduction
 
 The pickup system allows editors and owners to create custom pickups. In singleplayer, pickups are used for weapons, health, armor, and more. In VKs, there are over 150 types of pickups available, serving a wide range of purposes. Pickups are essential for creating maps, minigames, and stories. While most pickups are simple on their own, combining them can lead to highly complex creations. 
 
 ----
 
-## Requirement for adding pickups
+# Requirement for adding pickups
 
 Make sure you are in editing mode by typing /propedit once. Check the property guide for more information. 
 
 ----
 
-## Creating/Removing Pickups
+# Creating/Removing Pickups
 
 To create a pickup, use the specific command for the type of pickup you want. The full list of pickup commands can be found here: [Pickup Commands](Property-Commands#pickup-commands). However, if you're new to the system, it's recommended to read this guide first for a better understanding as examples will be provided
 
@@ -28,7 +28,7 @@ To remove a pickup, use **/removepickup \<Index\>** — this only removes the la
 
 ----
 
-## Basic Pickups 
+# Basic Pickups 
 
 * **Health & Armour**:  Use **/addhppickup \<Value\>** and **/addarmourpickup \<Value\>** to set how much health or armour a player receives upon entering the pickup. Alternatively, **/addhppickup2 \<Value\>** and **/addarmourpickup2 \<Value\>** will **add or subtract** the specified amount from the player’s current health or armour, depending on whether the value is positive or negative.
 
@@ -38,7 +38,7 @@ To remove a pickup, use **/removepickup \<Index\>** — this only removes the la
 
 
 
-## How the pickups are divided
+# How the pickups are divided
 
 Since there are so many different pickup types. VKs divide them into the following categories. 
 
@@ -46,29 +46,29 @@ Since there are so many different pickup types. VKs divide them into the followi
 
 ----
 
-## Creating pickups
+# Creating pickups
 
 
 
 
 ----
-## Editing a pickup
+# Editing a pickup
 
 
 ----
 
-## Finding Model IDs
-
-
-
-----
-
-## Upgrading the pickup limit
+# Finding Model IDs
 
 
 
 ----
 
-## More Pickup Related commands
+# Upgrading the pickup limit
+
+
+
+----
+
+# More Pickup Related commands
 
 For more pickup-related commands check: [Pickup commands](Property-Commands#pickup-commands)
