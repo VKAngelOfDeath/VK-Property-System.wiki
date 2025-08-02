@@ -110,10 +110,11 @@ We can make a fake pickup real again using:
 
 # Automatically Trigger Pickups
 
+## Description
 It is possible to make it so pickups are automatically triggered by itself either once or forever using autotriggers. One example being if you have a message pickup you can make it trigger every 5 seconds for every player. The concept of autotriggers can be quite complex when it was initially made. It has now been made easier to use, using other features in the server. If the user wants to understand how the system works, they can read all of this guide, otherwise skip to the recommended usages as of latest patch. 
 
 Before starting the user needs to understand there are two types of pickups:
-* ** Player dependent pickups:** Are pickups that need a player in order to work. That can be pickups like setting player health, armour and weapons. 
+* **Player dependent pickups:** Are pickups that need a player in order to work. That can be pickups like setting player health, armour and weapons. 
 * **Player independent pickups:** Are pickups that don't need a player in order to work. That can be pickups like moving an object, triggering an explosion, etc. 
 
 There are two ways to autotrigger pickups:
@@ -122,26 +123,24 @@ There are two ways to autotrigger pickups:
 
 In general having the server trigger the pickup is best. Having all players trigger the pickup can work as well in some situations but for this the user have to be mindful of potential issues. Some pickups that are player independent like /addobjectanimpickup is designed to move an object between 2 locations. Meaning if it gets triggered once it moves to a new location, if it gets triggered twice it moves back to its original location. If you make it so every player automatically triggers this pickup the final location of the object will depend on how many players you have. If you have 2 or even amount of players the object won't move at all (because it's triggered twice, if you have 1 or odd amount of players the object will move. 
 
-Usecases:
+## Usecases:
 
-1 Trigger pickups trigger once/forever after/every x seconds for just 1 player. 
+1 Trigger pickups once/forever after/every x seconds for just 1 player. 
 
-* Step 1: **/addrandomplayertriggerpickup \<Pickup Index List\>** replace \<Pickup Index List\> with a list of all pickup indexes you want to be triggered. For example: **/addrandomplayertriggerpickup 1 5 3** to trigger pickup index 1, 5 and 3. 
-* Step 2: Save the index of /addrandomplayertriggerpickup. Use the **/autotriggerpickup** command.
+**Step 1**: **/addrandomplayertriggerpickup \<Pickup Index List\>** replace \<Pickup Index List\> with a list of all pickup indexes you want to be triggered. For example: **/addrandomplayertriggerpickup 1 5 3** to trigger pickup index 1, 5 and 3. 
+**Step 2**: Save the index of /addrandomplayertriggerpickup. Use the **/autotriggerpickup** command.
 
 Type **/autotriggerpickup \<addrandomplayertriggerpickup Pickup Index\> 1 \<Seconds\> 0** to make it trigger forever for the amount of seconds you specify.
 
 Type **/autotriggerpickup \<addrandomplayertriggerpickup Pickup Index\> 3 \<Seconds\> 0** to make it trigger only once (after entering the property) for the amount of seconds you specify.
 
-Limitations:
-* Do not use player dependent pickups in the \<Pickup Index List\> like for example armour, health, weapons unless you want a random player to get health/armour/weapons, etc. If you want all players to get these effects use usecase 2 instead.
+**NOTE:** Do not use player dependent pickups in the \<Pickup Index List\> like for example armour, health, weapons unless you want a random player to get health/armour/weapons, etc. If you want all players to get these effects use usecase 2 instead.
 
 
+2 Trigger pickups once/forever after/every x seconds for all players. 
 
-2 Trigger pickups trigger once/forever after/every x seconds for all players. 
-
-* Step 1: **/addtriggerallpickup \<Pickup Index List\>** replace \<Pickup Index List\> with a list of all pickup indexes you want to be triggered for every player. For example: **/addtriggerallpickup 1 5 3** to trigger pickup index 1, 5 and 3 for all players. 
-* Step 2: Save the index of /addtriggerpickupall. Use the **/autotriggerpickup** command.
+**Step 1**: **/addtriggerallpickup \<Pickup Index List\>** replace \<Pickup Index List\> with a list of all pickup indexes you want to be triggered for every player. For example: **/addtriggerallpickup 1 5 3** to trigger pickup index 1, 5 and 3 for all players. 
+**Step 2**: Save the index of /addtriggerpickupall. Use the **/autotriggerpickup** command.
 
 Type **/autotriggerpickup \<Addtriggerall Pickup Index\> 1 \<Seconds\> 0** to make it trigger forever for the amount of seconds you specify.
 
@@ -149,10 +148,8 @@ Type **/autotriggerpickup \<Addtriggerall Pickup Index\> 3 \<Seconds\> 0** to ma
 
 
 
-Limitations/Recommendations:
+### Limitations/Recommendations:
 - if /addtriggerpickup2 contain only player independent pickups /addtriggerpickup2 are always seen as player dependent, meaning the server can't trigger it. To bypass this use /addrandomplayertriggerpickup but make sure to not use any player dependent pickups in it. 
-- It's recommended to use /addtriggerpickupall and make the server trigger
-- triggering an objectmove with this. 
 
 ----
 
