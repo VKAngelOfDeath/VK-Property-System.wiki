@@ -18,7 +18,7 @@ Make sure you are in editing mode by typing /propedit once. Check the property g
 
 # Creating/Removing Pickups
 
-To create a pickup, use the specific command for the type of pickup you want. The full list of pickup commands can be found here: [Pickup Commands](Property-Commands#pickup-commands). However, if you're new to the system, it's recommended to read this guide first for a better understanding as examples will be provided
+To create a pickup, use the specific command for the type of pickup you want. The full list of pickup commands can be found here: [Pickup Commands](Property-Commands#pickup-commands). However, if you're new to the system, it's recommended to read this guide first for a better understanding of the system works. 
 
 Each pickup you create is assigned an **index**, which identifies it. You can see the index by entering the pickup while using **/propedit**. By default, a property can have around **200–400 pickups** at once, due to a hardcoded game limit. This limit can be bypassed using **fake pickups**, which will be explained later.
 
