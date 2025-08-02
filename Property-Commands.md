@@ -339,20 +339,20 @@ If you don't want Property Message to appear use /addmsgpickup2. If you want eve
 * **/adddisarmpickup**: Disarms the player from all their weapons.
 * **/addattackpickup**: Enables/Disables the player's ability to attack/shoot.
 * **/addimmunitypickup \<Immunity/Variable\>**: Changes the player's immunity leve/value. (Immunity reference: https://github.com/VKAngelOfDeath/VK-Property-System/wiki/Immunity-ID)
-* **/addkillpickup**: Instantly kills the player.
-* **/addspawnpickup**: Adds another spawn location in the property. When the player enters the property and dies, he'll spawn at this spawn pickup.
+* **/addkillpickup**: Instantly kills the player when they enter the pickup.
+* **/addspawnpickup**: Adds another spawn location in the property. When the player dies, he'll spawn at a spawn pickup. If there are multiple spawn pickups, the player will spawn at a randomly selected spawn pickup. 
 * **/addteamspawnpickup \<Team ID\>**: Like "/addspawnpickup" but only players with the given team ID will spawn at it.
 * **/addcheckpointpickup**: Creates a checkpoint that players can teleport to using /gotoc. Note: If a player enters checkpoint 8, they'll be able to teleport to checkpoints 0-7 as well.
 * **/addcheckpointpickup2**: Same as /addcheckpointpickup, but if a player enters for example checkpoint 8, they'll be able to teleport to checkpoint 8 only.
-* **/addcamerapickup**: Makes the user see from the angle that was registered in the camerapickup. (Usage: You'll need to use "/oc" and then "/co 2 377" then adjust until you're satisfied with the camera angle then use the command.)
+* **/addcamerapickup**: Makes the user see from the angle that was registered in the camerapickup. (Usage: You'll need to use "/oc", "/co 2 377" then adjust until you're satisfied with the camera angle then use the command. Alternatively, you can use F11 and then use the command)
 * **/addcamerapickup2 \<1-3\>**: Same as "addcamerapickup" but with some effects: 1 = Widescreen, 2 = Green screen and 3 = White screen.
 * **/addcamerapickup3**: Same as "addcamerapickup" but the player can't leave the camera mode without dying, leaving the property, or entering "addresetcamerapickup" pickup.
 * **/addcamerapickup4 \<Position X/Variable\> \<Position Y/Variable\> \<Position Z/Variable\> \<Look X/Variable\> \<Look Y/Variable\> \<Look Z/Variable\>**: Works like "addcamerapickup3" but allows you to specify the exact coordinates you want the player to look at.
 * **/addresetcamerapickup**: Forces the user to exit the camera mode.
-* **/addkickpickup**: Kicks the player outside of the property.
-* **/addkickallpickup**: Kicks everyone outside of the property.
+* **/addkickpickup \<player\>**: Kicks the player out of the property.
+* **/addkickallpickup**: Kicks everyone out of the property.
 * **/addboosterpickup \<1-100\>**: Cars and players will jump into the air when using this pickup. Adjust the value to change the jumping height (Note: It can be different from a vehicle to another).
-* **/addboosterpickup2 \<1-100\>**: Cars will be boosted forward. Players need to be in the air in order to be boosted.
+* **/addboosterpickup2 \<1-100\>**: Cars/players will be boosted forward. Note: Players need to be in the air in order to be boosted forward by due to limits with VC-MP. 
 * **/addsoundpickup \<Sound/Variable\>**: Plays the given sound at the player's position. Only players near the pickup will be able to hear the sound. Check sounds with "/checksoundid".
 * **/addsoundpickup2 \<Sound/Variable\>**: Plays the given sound to everyone inside the property.
 * **/addanimationpickup \<Animation Group/Variable\> \<Animation/Variable\>**: Makes the player perform the given animation.(Animation Groups Range: 0-29). (Animations Range: 0-300 (not for all groups)). List of accessible animations are on: http://wiki.vc-mp.org/wiki/Animations.
@@ -362,7 +362,7 @@ If you don't want Property Message to appear use /addmsgpickup2. If you want eve
 * **/addunfreezepickup**: Unfreezes the player so they regain the ability to move and use teleportation commands.
 * **/addfreezeallpickup**: Freezes all the players inside the property so they lose the ability to move and use teleportation commands.
 * **/addunfreezeallpickup**: Unfreezes all the players inside the property so they regain the ability to move and use teleportation commands.
-* **/addpasswordpickup \<Random Message\>**: Gives the player a 7 characters password which is different for every player, property, and is different everytime you rejoin the property. Each random message gives the player a unique password.
+* **/addpasswordpickup \<Random Message\>**: Gives the player a 7 characters password which is different for every player, property, and is different everytime you rejoin the property. Each random message gives the player a unique password. 
 * **/pickuppass \<Random Message\> \<Player Name\>**: Allows you to see the password which was given to the player for the entered random text. (Note: If the player is not online, make sure you entered the player's full name into the command.)
 
 ---
