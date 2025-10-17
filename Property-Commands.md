@@ -129,7 +129,7 @@
 
 ## General Vehicle Commands
 
-* **/buypropveh \<Property ID\> \<Model ID\> \<Color 1\> \<Color 2\>**: Let's you create a vehicle of any model/color and place it in your property. Each vehicle slot costs money.
+* **/buypropveh \<Property ID\> \<Model ID\> \<Color 1\> \<Color 2\>**: Lets you create a vehicle of any model/color and place it in your property. Each vehicle slot costs money.
 * **/gotovehicle \<Vehicle Index\>**: Teleports you to a vehicle inside your property.
 * **/getpropcar (getpropveh) \<Property ID\> \<Vehicle Index\>**: Teleports a property vehicle to the player. Works inside and outside the property. Noting that there are some restrictions on custom vehicles for shared owners (They must own the vehicle's model first).
 * **/sharepropcar \<Property ID\> \<Vehicle Index\> \<1/2\> \<Player\>**: Sets maximum two shared owners per vehicle. 1 is the first slot and 2 is the second slot. Type "None" as a name to remove a shared owner based on the entered slot.
