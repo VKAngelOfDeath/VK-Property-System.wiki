@@ -196,6 +196,8 @@ You are free to use whichever style you prefer.
 
 # Custom Variables
 
+In addition to the variables provided by the property system, property owners can create their own custom variables. Custom variables can be used to store any information needed by your property and can be read, displayed, modified and used inside pickups, conditions and variable functions (more details later).
+
 ## Variable Naming Rules
 
 Custom variables must follow specific naming rules.
@@ -469,15 +471,89 @@ before the pickup can be triggered.
 
 ## Condition Types
 
-The property system supports six condition types.
+he property system supports six condition types. Conditions compare the value on the left with the value on the right and determine whether a pickup can be entered or triggered.
+
+### Equal To (==)
+
+The value on the left must be exactly the same as the value on the right.
+
+Examples:
+
+```txt
+1 == 1
+test == test
+player_team == 1
+```
+
+### Not Equal To (!=)
+
+The value on the left must not be the same as the value on the right.
+
+Examples:
+
+```txt
+1 != 2
+test != cheese
+player_team != 1
+```
+
+### Greater Than (>)
+
+The value on the left must be greater than the value on the right.
+
+Examples:
+
+```txt
+3 > 1
+100 > 50
+player_health > 90
+```
+
+### Greater Than Or Equal To (>=)
+
+The value on the left must be greater than or equal to the value on the right.
+
+Examples:
+
+```txt
+3 >= 1
+3 >= 3
+player_health >= 100
+```
+
+### Less Than (<)
+
+The value on the left must be less than the value on the right.
+
+Examples:
+
+```txt
+1 < 3
+25 < 100
+player_armour < 50
+```
+
+### Less Than Or Equal To (<=)
+
+The value on the left must be less than or equal to the value on the right.
+
+Examples:
+
+```txt
+1 <= 3
+1 <= 1
+player_armour <= 100
+```
+
+You can use these condition types with both predefined variables and custom variables when creating pickup conditions.
 
 Use:
 
-```
+```txt
 /conditionlist
 ```
 
-to see all available condition types.
+to view these condition types in-game.
 
 ----
 
@@ -527,21 +603,186 @@ requires only one condition to be true.
 
 Avoid mixing AND and OR unless you fully understand how condition order works.
 
-### Condition Order
+### Condition Order (Advanced)
 
-Conditions are checked from left to right in the order they are entered.
+If you're new to the property system, it is recommended to avoid mixing AND and OR in the same condition. Simple conditions using only AND or only OR are usually much easier to understand.
 
-This can affect the result when AND and OR are combined.
+For more advanced users, it is important to understand how condition order works when AND and OR are combined.
 
-For complex conditions, create additional variables and use those variables in your final condition.
+Conditions are checked from left to right in the exact order they are entered.
 
-Scripter Note:
+Example:
 
+```txt
+1 == 1 OR 1 == 2 AND 1 == 2
 ```
-()
+
+The first condition is:
+
+```txt
+1 == 1
 ```
 
-around conditions is not supported.
+This condition is:
+
+```txt
+true
+```
+
+because `1` is equal to `1`.
+
+The condition now becomes:
+
+```txt
+true OR 1 == 2 AND 1 == 2
+```
+
+The next condition is:
+
+```txt
+1 == 2
+```
+
+This condition is:
+
+```txt
+false
+```
+
+because `1` is not equal to `2`.
+
+The condition now becomes:
+
+```txt
+true OR false AND 1 == 2
+```
+
+The next condition is:
+
+```txt
+1 == 2
+```
+
+This condition is:
+
+```txt
+false
+```
+
+because `1` is not equal to `2`.
+
+The condition now becomes:
+
+```txt
+true OR false AND false
+```
+
+Continuing from left to right:
+
+```txt
+true OR false
+```
+
+results in:
+
+```txt
+true
+```
+
+The condition now becomes:
+
+```txt
+true AND false
+```
+
+which results in:
+
+```txt
+false
+```
+
+Final result:
+
+```txt
+false
+```
+
+Some users might expect the result to be:
+
+```txt
+true
+```
+
+because they mentally group the condition as:
+
+```txt
+1 == 1 OR (1 == 2 AND 1 == 2)
+```
+
+However, conditions are never grouped automatically. The system simply starts at the left and works its way to the right until the entire condition has been processed.
+
+Because of this, avoid mixing AND and OR unless you fully understand how the condition will be processed.
+
+For complex conditions, consider breaking the logic into multiple pickups and custom variables.
+
+For example, imagine you want a pickup to trigger if:
+
+```txt
+(var1 == 1 AND var2 == 2 AND var3 == 3)
+OR
+(var4 == 1 AND var5 == 2 AND var6 == 3)
+```
+
+In plain English, this means:
+
+- The pickup should trigger if `var1`, `var2` and `var3` all match their required values.
+
+OR
+
+- The pickup should trigger if `var4`, `var5` and `var6` all match their required values.
+
+Since `()` around conditions is not supported, one way to achieve this is to split the logic into multiple pickups.
+
+Pickup 1 resets `var_group1`:
+
+```txt
+/addvariablepickup var_group1 0
+```
+
+Pickup 2 resets `var_group2`:
+
+```txt
+/addvariablepickup var_group2 0
+```
+
+Pickup 3 sets `var_group1` to `1` when the first group of conditions is true:
+
+```txt
+/addvariablepickup var_group1 1
+/changepickupcondition <Pickup Index> var1 == 1 AND var2 == 2 AND var3 == 3
+```
+
+Pickup 4 sets `var_group2` to `1` when the second group of conditions is true:
+
+```txt
+/addvariablepickup var_group2 1
+/changepickupcondition <Pickup Index> var4 == 1 AND var5 == 2 AND var6 == 3
+```
+
+The final pickup checks whether either group succeeded:
+
+```txt
+/addmsgpickup Condition is true
+/changepickupcondition <Pickup Index> var_group1 == 1 OR var_group2 == 1
+```
+
+Finally, link the pickups together using:
+
+```txt
+/addtriggerpickup2 <Index List>
+```
+
+The pickups will then execute from top to bottom. If either condition group sets its variable to `1`, the final pickup condition becomes true and the message pickup will trigger.
 
 ----
 
