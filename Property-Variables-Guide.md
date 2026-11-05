@@ -29,6 +29,7 @@
 - [Debugging Variables & Conditions](#debugging-variables--conditions)
 - [Variable Functions](#variable-functions)
 - [Additional Commands](#additional-commands)
+- [Links](#links)
 
 ## Introduction
 
