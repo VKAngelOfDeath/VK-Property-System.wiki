@@ -1,37 +1,576 @@
-
 ## Introduction
 
-The property variable system is a system that implements variables into properties using the pickup system. Variables are a very useful tool in the property system. They allow users to basically build and implement anything they want. Variables can also be used to make the process of editing your property not only faster but also easier. Usually, if a user is struggling to make a particular property idea a reality the property system is the way to go. ​This makes variables very useful for implementing unique minigames, stories, scripts, and designs in your property. 
+The property variable system is a system that adds variables to properties through the pickup system. Variables are one of the most powerful features available in the property system. They allow property owners to store information, create custom logic, control pickup behavior, track player progress and build advanced interactive experiences.
+
+Variables can be used to create unique minigames, stories, quests, scripts, roleplay systems, progression systems and much more. They can also simplify property editing by reducing the need to constantly create and modify pickups.
+
+For many advanced property designs, variables are the feature that makes them possible.
 
 ----
 
-## Variables
+# Variables
 
-So what is variable? A Variable is basically like a container that stores a value in the form of a text or number. Each variable has a unique variable name. This variable name can be used to read what the value of the variable is or to write a new value into it. 
+## What is a Variable?
 
-## Features
+A variable is a container that stores a value. This value can be a number or text.
 
-In terms of the features, the property variable system lets the property owner:
-- Access a huge amount of VC-MP variables listed here: [Variable Name List](Variable-Name-List)
-- Create their own variables that they can read, display and write to. 
-- Use variables inside pickups to control the pickup values. 
-- Create their own unique conditions to enter/interact with a pickup. 
+Every variable has a unique variable name. The variable name is used whenever you want to read the value of the variable or write a new value into it.
+
+For example:
+
+```
+Variable Name: player_health
+Value: 100
+```
+
+In this case:
+
+- `player_health` is the variable name.
+- `100` is the value stored inside the variable.
 
 ----
 
-### Displaying Variables
+## Variable Types
 
-One of the most basic use cases for variables are to display their value. The value of a variable can be displayed inside [message pickups](Property-Commands#message-pickups) like for example **/addmsgpickup**. For this example, we will display the variable **player_name** from [Variable Name List](Variable-Name-List) inside a **/addmsgpickup**. It is done by adding $ to the start and end of the variable name in the following way:
+The property system supports two types of variables.
 
-``/addmsgpickup Hello $player_name$ welcome to the property``
+### Server Variables
 
-Now if for example, Test5 enters this pickup they will receive the message:
+Server variables store a single value for the entire property.
 
-``Hello Test5 welcome to the property``
+Example:
+
+```
+var_score = 100
+```
+
+Every player in the property sees and uses the same value.
+
+### Player Variables
+
+Player variables store a separate value for each player.
+
+Example:
+
+```
+var_score_plrvar
+```
+
+Player A may have:
+
+```
+var_score_plrvar = 10
+```
+
+while Player B may have:
+
+```
+var_score_plrvar = 500
+```
+
+Both values exist independently of one another.
+
+----
+
+# Finding Variables
+
+The property system contains a large number of predefined variables and functions.
+
+Use the following commands to view the latest available variables directly in-game:
+
+```
+/servervarlist
+/playervarlist
+```
+
+You can also use the following wiki pages:
+
+- [Variable Name List](Variable-Name-List)
+- [Variable Function List](Variable-Function-List)
+
+The in-game commands always show the most up-to-date information and may contain entries that have not yet been documented on the wiki.
+
+----
+
+# Displaying Variables
+
+One of the most common uses for variables is displaying their values.
+
+To display a variable, place a `$` at the start and end of the variable name.
+
+Example:
+
+```
+$player_name$
+```
+
+This can be used inside message pickups.
+
+Example:
+
+```
+/addmsgpickup Hello $player_name$ welcome to the property
+```
+
+If a player named Test5 enters the pickup they would see:
+
+```
+Hello Test5 welcome to the property
+```
+
+Variables can be displayed anywhere a command supports variables.
 
 ----
 
 ## Important Notes
 
-* Commands might ask you for variables or variable names. When the command asks for a variable name you should use the names listed here: [Variable Name List](Variable-Name-List) or your own variable names. When it asks for a variable you should use the variable name with $ at the start and end of the name. For example if the variable name is **Player_Health** you should put it into the command as ``$Player_Health$``.
-* The variable names are case insensitive, which means that uppercase (A to Z) and lowercase (a to z) letters are the same. So if you see a variable name called: Player_Health, you can write it as: player_health, instead. 
+### Variable Name vs Variable
+
+Some commands ask for a variable name.
+
+Example:
+
+```
+player_name
+```
+
+Other commands ask for a variable.
+
+Example:
+
+```
+$player_name$
+```
+
+The difference is simple:
+
+- Variable Name = `player_name`
+- Variable = `$player_name$`
+
+Always check which format the command requires.
+
+### Variable Names Are Case Insensitive
+
+Variable names are case insensitive.
+
+The following are treated exactly the same:
+
+```
+player_health
+Player_Health
+PLAYER_HEALTH
+```
+
+You are free to use whichever style you prefer.
+
+----
+
+# Custom Variables
+
+## Variable Naming Rules
+
+Custom variables must follow specific naming rules.
+
+### Server Variables
+
+All custom server variables must begin with:
+
+```
+var_
+```
+
+Valid examples:
+
+```
+var_score
+var_level
+var_reward
+```
+
+### Player Variables
+
+All custom player variables must contain:
+
+```
+_plrvar
+```
+
+Valid examples:
+
+```
+var_score_plrvar
+var_plrvar_score
+var_saved_score_plrvar
+```
+
+All commands automatically enforce these naming rules.
+
+----
+
+## Creating Variables Through Commands
+
+Server Variables:
+
+```
+/editvar <Variable Name> <Value/Variable>
+```
+
+Player Variables:
+
+```
+/editplayervar <Variable Name> <Value/Variable>
+```
+
+Example:
+
+```
+/editvar var_test 1
+```
+
+This creates or updates the variable:
+
+```
+var_test = 1
+```
+
+----
+
+## Viewing Custom Variables
+
+Use:
+
+```
+/mypropvariables
+```
+
+to view custom server variables.
+
+Use:
+
+```
+/mypropplayervariables
+```
+
+to view custom player variables.
+
+----
+
+## Removing Variables
+
+Server Variables:
+
+```
+/removevar <Variable Name>
+```
+
+Player Variables:
+
+```
+/removeplayervar <Variable Name>
+```
+
+Example:
+
+```
+/removevar var_test
+```
+
+This removes:
+
+```
+var_test
+```
+
+from the property.
+
+----
+
+# Saving Variables
+
+By default, variables only exist while the property is loaded.
+
+To make variables save permanently:
+
+Enable property stats:
+
+```
+/setpropstats <Property ID> on
+```
+
+Enable stat saving:
+
+```
+/setpropstatssave <Property ID> on
+```
+
+Save the property:
+
+```
+/saveprop <Property ID>
+```
+
+Any variable beginning with:
+
+```
+var_saved
+```
+
+will now be saved permanently.
+
+Examples:
+
+```
+var_saved_score
+var_saved_level
+var_saved_progress_plrvar
+```
+
+----
+
+# Variable Pickups
+
+Variable pickups automatically create, modify or remove variables when a player enters a pickup.
+
+## Creating Variables Through Pickups
+
+Server Variables:
+
+```
+/addvariablepickup <Variable Name> <Value/Variable>
+```
+
+Player Variables:
+
+```
+/addplayervariablepickup <Variable Name> <Value/Variable>
+```
+
+Example:
+
+```
+/addvariablepickup var_test 1
+```
+
+When a player enters the pickup:
+
+```
+var_test = 1
+```
+
+is created or updated.
+
+----
+
+## Removing Variables Through Pickups
+
+Variables can be removed by assigning:
+
+```
+NO_VALUE
+```
+
+Example:
+
+```
+/addvariablepickup var_test NO_VALUE
+```
+
+This removes:
+
+```
+var_test
+```
+
+when the pickup is triggered.
+
+----
+
+## Changing Variable Values Through Pickups
+
+Server Variables:
+
+```
+/addchangevariablepickup <Variable Name> <Change/Variable>
+```
+
+Player Variables:
+
+```
+/addchangeplayervariablepickup <Variable Name> <Change/Variable>
+```
+
+Example:
+
+```
+/addchangevariablepickup var_score 1
+```
+
+Every time the pickup is triggered:
+
+```
+var_score = var_score + 1
+```
+
+----
+
+# Variable Conditions
+
+Variable conditions are conditions that must be true before a pickup can be entered or triggered.
+
+Conditions are assigned using:
+
+```
+/changepickupcondition <Pickup Index> <Conditions>
+```
+
+Example:
+
+```
+/changepickupcondition player_health > 90 AND player_armour < 100
+```
+
+This requires:
+
+- Health greater than 90
+- Armour less than 100
+
+before the pickup can be triggered.
+
+----
+
+## Condition Types
+
+The property system supports six condition types.
+
+Use:
+
+```
+/conditionlist
+```
+
+to see all available condition types.
+
+----
+
+## Combining Conditions
+
+Conditions can be combined using:
+
+```
+AND
+```
+
+and
+
+```
+OR
+```
+
+Use:
+
+```
+/andorlist
+```
+
+for a detailed explanation.
+
+### Conditions
+
+Use AND if all conditions must be true.
+
+Use OR if only one condition needs to be true.
+
+Example:
+
+```
+Health > 50 AND Armour > 50
+```
+
+requires both conditions to be true.
+
+Example:
+
+```
+Health > 50 OR Armour > 50
+```
+
+requires only one condition to be true.
+
+Avoid mixing AND and OR unless you fully understand how condition order works.
+
+### Condition Order
+
+Conditions are checked from left to right in the order they are entered.
+
+This can affect the result when AND and OR are combined.
+
+For complex conditions, create additional variables and use those variables in your final condition.
+
+Scripter Note:
+
+```
+()
+```
+
+around conditions is not supported.
+
+----
+
+# Variable Functions
+
+Variable functions are predefined variables that perform checks, calculations or other operations using one or more values or variables as input.
+
+Functions can be found using:
+
+```
+/servervarlist
+/playervarlist
+```
+
+or through the:
+
+- Variable Function List
+
+Most functions follow this format:
+
+```
+$FunctionName@Input1/Input2/...$
+```
+
+Example:
+
+```
+$add@var_test/var_test2$
+```
+
+This returns the result of:
+
+```
+var_test + var_test2
+```
+
+Functions can be used anywhere a variable is supported.
+
+----
+
+# Additional Commands
+
+For a complete list of variable-related commands:
+
+```
+/varcmds
+```
+
+For a shorter in-game guide:
+
+```
+/varhelpshort
+```
+
+For the full in-game guide:
+
+```
+/varhelp
+```
+
+
