@@ -26,7 +26,7 @@
 	- [Combining Conditions](#combining-conditions)
 		- [Conditions](#conditions)
 		- [Condition Order (Advanced)](#condition-order-advanced)
-- [Debugging Variables & Conditions](#debugging-variables)
+- [Debugging Variables & Conditions](#debugging-variables--conditions)
 - [Variable Functions](#variable-functions)
 - [Additional Commands](#additional-commands)
 
