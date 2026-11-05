@@ -856,7 +856,7 @@ Functions can be found using:
 
 or through the:
 
-- Variable Function List
+- [Variable Function List](Variable-Function-List)
 
 Most functions follow this format:
 
