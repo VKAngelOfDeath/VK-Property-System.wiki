@@ -24,8 +24,11 @@
 - [Variable Conditions](#variable-conditions)
 	- [Condition Types](#condition-types)
 	- [Combining Conditions](#combining-conditions)
+		- [Conditions](#conditions)
+		- [Condition Order (Advanced)](#condition-order-advanced)
 
-
+- [Variable Functions](#variable-functions)
+- [Additional Commands](#additional-commands)
 
 ## Introduction
 
