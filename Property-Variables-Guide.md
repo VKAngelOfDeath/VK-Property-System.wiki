@@ -26,7 +26,7 @@
 	- [Combining Conditions](#combining-conditions)
 		- [Conditions](#conditions)
 		- [Condition Order (Advanced)](#condition-order-advanced)
-
+- [Debugging Variables & Conditions](#debugging-variables)
 - [Variable Functions](#variable-functions)
 - [Additional Commands](#additional-commands)
 
@@ -786,6 +786,60 @@ Finally, link the pickups together using:
 ```
 
 The pickups will then execute from top to bottom. If either condition group sets its variable to `1`, the final pickup condition becomes true and the message pickup will trigger.
+
+----
+
+# Debugging Variables & Conditions
+
+When creating variables, conditions and advanced pickup systems, debugging can help you understand why a pickup is or is not triggering.
+
+Use:
+
+```txt
+/debugmode <Mode>
+```
+
+The property system supports three debug modes.
+
+## Debug Mode 0
+
+```txt
+/debugmode 0
+```
+
+Debugging is disabled.
+
+This is the default mode.
+
+## Debug Mode 1
+
+```txt
+/debugmode 1
+```
+
+Debugging is enabled.
+
+Information about pickups, variables and conditions will be displayed in the chat whenever a pickup is entered, triggered or activated through an `/autotriggerpickup`.
+
+Use this mode when troubleshooting conditions, variable values or pickup logic.
+
+## Debug Mode 2
+
+```txt
+/debugmode 2
+```
+
+This mode provides the same debugging information as Debug Mode 1.
+
+In addition, `/autotriggerpickup` is temporarily disabled until debugging is turned off using:
+
+```txt
+/debugmode 0
+```
+
+This makes debugging easier when many auto-trigger pickups are running and constantly printing messages to the chat.
+
+Use this mode when the amount of debugging information makes it difficult to follow what is happening.
 
 ----
 
