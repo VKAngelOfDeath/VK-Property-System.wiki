@@ -899,5 +899,10 @@ For the full in-game guide:
 ```
 /varhelp
 ```
+----
 
+# Links
+Check out the [Property Variables](https://vkserver.forumotion.com/f100-property-variables) section for guides and documentation related to property variables.
+
+> Note: Some guides may be outdated, so always verify information against the latest system version before implementing it.
 
