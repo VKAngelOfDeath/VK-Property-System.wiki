@@ -439,7 +439,7 @@ Example:
 /addchangevariablepickup var_score 1
 ```
 
-Every time the pickup is triggered:
+Every time the pickup is triggered, var_score gets increased by 1:
 
 ```
 var_score = var_score + 1
@@ -474,17 +474,17 @@ before the pickup can be triggered.
 
 ## Condition Types
 
-he property system supports six condition types. Conditions compare the value on the left with the value on the right and determine whether a pickup can be entered or triggered.
+The property system supports six condition types. Conditions compare the value on the left with the value on the right and determine whether a pickup can be entered or triggered.
 
 ### Equal To (==)
 
 The value on the left must be exactly the same as the value on the right.
 
-Examples:
+Examples (where $player_team$ is 1):
 
 ```txt
 1 == 1
-test == test
+var_test == var_test
 player_team == 1
 ```
 
@@ -492,11 +492,11 @@ player_team == 1
 
 The value on the left must not be the same as the value on the right.
 
-Examples:
+Examples (where $player_team$ is not 1):
 
 ```txt
 1 != 2
-test != cheese
+var_test != var_cheese
 player_team != 1
 ```
 
@@ -516,7 +516,7 @@ player_health > 90
 
 The value on the left must be greater than or equal to the value on the right.
 
-Examples:
+Examples (where $player_health$ is larger than or equal to 100):
 
 ```txt
 3 >= 1
@@ -528,7 +528,7 @@ player_health >= 100
 
 The value on the left must be less than the value on the right.
 
-Examples:
+Examples (where $player_armour$ is less than 50):
 
 ```txt
 1 < 3
@@ -540,7 +540,7 @@ player_armour < 50
 
 The value on the left must be less than or equal to the value on the right.
 
-Examples:
+Examples (where $player_armour$ is less than or equal to 100):
 
 ```txt
 1 <= 3
@@ -591,18 +591,18 @@ Use OR if only one condition needs to be true.
 Example:
 
 ```
-Health > 50 AND Armour > 50
+player_Health > 50 AND player_Armour > 50
 ```
 
-requires both conditions to be true.
+requires both conditions to be true (player health greater than 50 AND player_armour greater than 50).
 
 Example:
 
 ```
-Health > 50 OR Armour > 50
+player_Health > 50 OR player_Armour > 50
 ```
 
-requires only one condition to be true.
+requires only one condition to be true (player health greater than 50 OR player_armour greater than 50).
 
 Avoid mixing AND and OR unless you fully understand how condition order works.
 
