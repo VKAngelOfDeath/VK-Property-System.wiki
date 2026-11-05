@@ -1,3 +1,32 @@
+## Table of Contents
+
+- [Introduction](#introduction)
+- [Variables](#variables)
+	- [What is a Variable?](#what-is-a-variable)
+	- [Variable Types](#variable-types)
+		- [Server Variables](#server-variables)
+		- [Player Variables](#player-variables)
+- [Finding Variables](#finding-variables)
+- [Displaying Variables](#displaying-variables)
+	- [Important Notes](#important-notes)
+		- [Variable Name vs Variable](#variable-name-vs-variable)
+		- [Variable Names Are Case Insensitive](#variable-names-are-case-insensitive)
+- [Custom Variables](#custom-variables)
+	- [Variable Naming Rules](#variable-naming-rules)
+	- [Creating Variables Through Commands](#creating-variables-through-commands)
+	- [Viewing Custom Variables](#viewing-custom-variables)
+	- [Removing Variables](#removing-variables)
+- [Saving Variables](#saving-variables)
+- [Variable Pickups](#variable-pickups)
+	- [Creating Variables Through Pickups](#creating-variables-through-pickups)
+	- [Removing Variables Through Pickups](#removing-variables-through-pickups)
+	- [Changing Variable Values Through Pickups](#changing-variable-values-through-pickups)
+- [Variable Conditions](#variable-conditions)
+	- [Condition Types](#condition-types)
+	- [Combining Conditions](#combining-conditions)
+
+
+
 ## Introduction
 
 The property variable system is a system that adds variables to properties through the pickup system. Variables are one of the most powerful features available in the property system. They allow property owners to store information, create custom logic, control pickup behavior, track player progress and build advanced interactive experiences.
