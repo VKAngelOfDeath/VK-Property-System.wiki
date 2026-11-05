@@ -829,9 +829,9 @@ Use this mode when troubleshooting conditions, variable values or pickup logic.
 /debugmode 2
 ```
 
-This mode provides the same debugging information as Debug Mode 1.
+This mode provides the same debugging information as Debug Mode 1 with the addition of `/autotriggerpickup` being temporarily disabled until debugging is turned off.
 
-In addition, `/autotriggerpickup` is temporarily disabled until debugging is turned off using:
+This makes debugging easier when many auto-trigger pickups are running and constantly printing messages to the chat.
 
 ```txt
 /debugmode 0
