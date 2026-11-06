@@ -42,16 +42,16 @@ The "-" separator is placed between each item.
 
 Using Variable Pickups to define the values.
 
-`/addvariablepickup first_name Angel`
+`/addvariablepickup var_first_name Angel`
 
-`/addvariablepickup last_name Rules`
+`/addvariablepickup var_last_name Rules`
 
 Using a Message Pickup to display the result.
 
-`/addmsgpickup $concat@/first_name/ /last_name$`
+`/addmsgpickup $concat@/var_first_name/ /var_last_name$`
 
 Returns:
 
 `Angel Rules`
 
-The values of first_name and last_name are combined using a space separator.
+The values of var_first_name and var_last_name are combined using a space separator.
