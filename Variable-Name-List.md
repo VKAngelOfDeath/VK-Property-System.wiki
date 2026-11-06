@@ -31,6 +31,7 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **[player\_GetAmmoAtSlot\_\<0-8\>](player_GetAmmoAtSlot)**: Displays the amount of ammo which the player has in his weapon slot 0 to 8. 
 * **player\_GetCount**: Displays the number of players in the property. 
 * **[player\_GetWeaponAtSlot\_\<0-8\>](player_GetWeaponAtSlot)**: Displays the weapon which the player has in his weapon slot 0 to 8.
+* **player\_Has\_Upgrade\_\<ID\>**: Returns the text "true" if the player has the upgrade <ID> from /myupgrades. Otherwise, returns the text "false".
 * **[player\_Has\_PropUpgrade\_\<ID\>](player_Has_PropUpgrade)**: Returns the text "true" if the player has the property upgrade \<ID\>. Otherwise, returns the text "false".
 * **player\_Health**: Displays the player's health points.
 * **player\_ID**: Displays the player's ID (can be seen by holding "F5").
