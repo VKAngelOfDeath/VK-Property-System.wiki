@@ -5,4 +5,6 @@ https://vkserver.forumotion.com/f2-server-information
 * Include in property guide: General explanation, Property settings, Objects, NPCs, Labels, Vehicles, player commands, pickups, Message pickups, Pickup Settings, Autotriggers, triggerpickups, addforpickup, government properties, upgrades for pickups/objects, limits for how much stuff you can have. 
 * List of limits in the variable system and property system. Limits (like character string length), performance limit, pickup trigger limit, anti recursion. 
 
+* property variable limit 500 for regular properties, 5000 for vks properties.
+
 * Make a good first page with all features included. 
