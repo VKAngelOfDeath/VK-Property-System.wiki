@@ -85,6 +85,7 @@ Last updated prior to 5.9 use /newcmds in game. to see more commands
 
 * **/mypropsettings**: Displays a list of most of the property settings defined in the property.
 * **/setproploc \<Property ID\>**: Sets the spawn location of your property.
+* **/setproploc2 \<Z Offset\>**: Sets the property location at your current position with the specified Z offset applied.
 * **/setpropname \<Property ID\> \<Name\>**: Sets the name of your property. 
 * **/setpropstats \<Property ID\> \<On/Off\>**: Enables/Disables upgrades & player property stats (kills, deaths)
 * **/setpropstatssave \<Property ID\> \<On/Off\>**: Enables/Disables database saves of upgrades & variables with the name: var_saved.
@@ -239,6 +240,8 @@ Last updated prior to 5.9 use /newcmds in game. to see more commands
 ---
 ## General Pickup Commands
 
+* **/pickuplist**: Displays a list of common pickup models.
+* **/pickuphistory \<Number\>**: Displays your previously entered /add...pickup commands. The specified number determines how many recent commands are shown.
 * **/findpickups \<Distance\>**: Displays a list of all the pickups inside the entered distance. (Distance Range: 1-100)
 * **/removepickup \<Pickup Index\>**: Removes a pickup, but will only work on the last pickup you created. 
 * **/forceremovepickup \<Pickup Index\>**: Removes any pickup. Note: Do not use this command if you have added any /triggerpickups as it might bug them. If using /triggerpickups use /setpickupfake \<Pickup Index\> 1 instead.
@@ -252,6 +255,7 @@ Last updated prior to 5.9 use /newcmds in game. to see more commands
 * **/lockpickuprange \<Start\> \<End\>**: Locks all the pickups between Start Index and End Index. (Start/End Indexes included.)
 * **/unlockpickuprange \<Start\> \<End\>**: Unlocks all the pickups between Start Index and End Index. (Start/End Indexes included.)
 * **/usepickup \<Start\> \<End\>**: This command can be used as an alternative for entering pickups. If you just want one index then enter it 2 times in start and end. Note that this command can't trigger the pickups with type 21 (/addtriggerpickup).
+* **/usepickup2 \<Pickup ID List\>**: Triggers the specified list of pickup indexes.
 * **/autotriggerpickup \<Pickup Index\> \<0-4\> \<Seconds\> \<Offset Seconds\>**: 0 = Disables auto triggering. 1 = The server triggers the pickup forever (Not possible on pickups like /addhppickup or other player related pickups since the server is not a person). 2 = Triggers the pickup for everyone in the property forever (Can use it on every pickup). 3 = Like 1 but only triggers it once. 4 = like 2 but only triggers it once! Seconds = how many seconds until <pickup index> is triggered. Offset = How many seconds until the counting starts, recommended to put to 0 for beginners.
 * **/autotriggerlist**: Displays a list of all autotriggerpickups in the property and their types.
 * **/gotoc \<Checkpoint Index\>**: Teleports you to a checkpoint in a custom property.
