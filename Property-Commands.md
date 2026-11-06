@@ -32,8 +32,6 @@
 - [Upgrade Commands](#upgrade-commands)
 - [Variable Commands](#variable-commands)
 
-
-Last updated prior to 5.9 use /newcmds in game. to see more commands
 ---
 # Property Command List
 
@@ -51,7 +49,8 @@ Last updated prior to 5.9 use /newcmds in game. to see more commands
 
 ---
 # General Property Commands 
-
+* **/prophelp**: Display a link to the wiki for properties. 
+* **/editinghelp**: Displays help with editing. 
 * **/myprops \<Property ID\>**: Displays your owned and shared properties. 
 * **/propertylist**: Displays a list of interesting properties. 
 * **/propinfo \<Property ID\>**: Displays information like name, ID, price, owner, shared owners of a property.
@@ -209,6 +208,7 @@ Last updated prior to 5.9 use /newcmds in game. to see more commands
 * **/sense (sensitivity) \<Sensitivity\>**: Changes the speed of moving objects while editing. (Sensitivity Range: 0-500)
 * **/arrows**: Allows the user to use keyboard arrows keys for editing. This is set by default.
 * **/wasd**: Allows the user to use WASD keys for editing.
+* **/legacyediting**: Toggles object editing mode to the old system for rotation/moving objects. 
 * **/setobjecttype \<Type\>**: Adds a reaction to bumping/shooting an object. Bumping: 1-5. Shooting: 6-10. 0 = Normal (nothing). 1/6 = Death, 2/7 = alpha change, 3/8 = explosion, 4/9 = Molotov, 5/10 = Camera shake. (Note: This command cancels /setobjectpickup.)
 * **/setobjectpickup \<Type\> \<Pickup Index\>**: This command allows you to assign a pickup to an object and select how the object triggers the pickup for the player. Type 0 = Nothing (normal). Type 1 = object bump, type 2 = object shot, type 3 = both, type 4 = setting used in /lumberjack. (Note: This command cancels /setobjecttype.)
 * **/changeobjectalpha \<Number\>**: Changes the alpha/visibility of an object. (Alpha Range: 0-255)
@@ -276,6 +276,7 @@ Last updated prior to 5.9 use /newcmds in game. to see more commands
 * **/changepickuplevel \<Pickup Index\> \<Level\>**: Changes a pickup's level to prevent anyone lower than that level to use it.
 * **/changepickupfake (setpickupfake) \<Pickup Index\> \<1/0\>**: 1 = The pickup will disappear, but you can still use it in /autotriggerpickup or /triggerpickups. 0 = Returns it to normal mode.
 * **/changepickupcooldown \<Pickup Index\> \<Cooldown\>**: Sets a cooldown (in seconds) for the pickup so it can't be accessed again before the cooldown time passes. (Cooldown Range: 0-7200)
+* **/changepickupcooldown2 \<Pickup Index\> \<Player Cooldown\>**: Sets a player cooldown (in seconds) for the pickup so it can't be accessed again before the cooldown time passes. (Cooldown Range: 0-7200). Can't be used at the same time as /changepickupcooldown.
 * **/changepickupcondition \<Pickup Index\> \<Variable Name 1\> \<Condition\> \<Variable Name 2\> \<AND/OR (Optional)\> \<Variable Name 3 (optional)\> \<Condition (Optional)\> \<Variable Name 4 (optional)\>... (as many times as you need)**: Sets a condition for which the pickup cannot be used without the condition being met. "/conditionslist" shows all the valid/possible conditions. Variables are either server assigned variables such as "player_Health" or a custom property variable like "var_required_health".
 * **/resetpickupcondition \<Pickup Index\>**: Removes all of the assigned conditions from the entered pickup.
 * **/changepickupdelay \<Pickup Index\> \<Delay\>**: Sets a delay of how many seconds it takes for the pickup to activate. (Note: The player has to move away from the pickup for it to be activated.) (Delay Range: 0-7200)
@@ -612,6 +613,10 @@ Note: These are pickups that change the previously mentioned pickup settings of 
 
 # Variable Commands
 * **/variablehelp**: Displays help information for property variables.
+* **/editvar \<Variable Name\> \<$Variable$/Value/Text\>**: Creates, updates or removes a property variable. Variables must start with `var_` or `var_saved`.
+* **/removevar \<Variable Name\>**: Removes the specified property variable.
+* **/editplayervar \<Player\> \<Variable Name\> \<$Variable$/Value/Text\>**: Creates, updates or removes a player variable. Variable names must start with `var_` or `var_saved` and contain `_plrvar`.
+* **/removeplayervar \<Player\> \<Variable Name\>**: Removes the specified player variable.
 * **/debugmode <0-2>**: Displays debug messages to help you debug "/variablecmds" and "/changepickupcondition". 0 = OFF, 1 = ON, 2 = ON & stops all autotriggers temporarily so it's easier to read the debug message.
 * **/varlist**: Displays a list of all default server variables which you can use in messages, conditions, etc.
 * **/servervarlist**: Displays a list off all default server variables except player variables. (Includes: Vehicles, Objects, Pickups, etc.)
