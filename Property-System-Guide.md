@@ -172,13 +172,19 @@ A list of all the property commands you can use can be found here: [Property Com
 
 ----
 
-## Guides
+## Guides (Completed)
+* [Property Variables Guide](Property-Variables-Guide)
 
-* [Object System Guide](Object-System-Guide)
+
+## Guides (In progress)
+
+* [Object System Guide](Object-System-Guide) 
 * [Pickup System Guide](Pickup-System-Guide)
 * [Vehicle System Guide](Vehicle-System-Guide)
 * [NPC System Guide](NPC-System-Guide)
 * [Upgrade System Guide](Upgrade-System-Guide)
 * [Label System Guide](Label-System-Guide)
+
+
 
 
