@@ -18,7 +18,7 @@
     + [Player Pickups](#player-pickups)
     + [Stats and Upgrade Pickups](#stats-and-upgrade-pickups)
     + [Property Pickups](#property-pickups)
-    + [Pickup Pickups](#pickup-pickups)
+    + [Pickup Settings Pickups](#pickup-settings-pickups)
     + [NPC Pickups](#npc-pickups)
     + [Trigger Pickups](#trigger-pickups)
     + [Vehicle Pickups](#vehicle-pickups)
@@ -305,6 +305,7 @@ If you don't want Property Message to appear use /addmsgpickup2. If you want eve
 
 **NOTE**: Make sure the original object is in its spawn/saved position before using any of the upcoming object pickup.  
 **NOTE**: In commands that need 2 object indexes, press "L" to copy your original object, move/rotate the copy to where you want your object to move/rotate, enter the commands and then delete the copy.
+* **/addobjecthidepickup \<Object Min Index/Variable\> \<Object Max Index/Variable/All\> \<0/1/2\>**: Hides (`1`), unhides (`0`) or toggles (`2`) objects within the specified index range.
 * **/addobjectmovepickup \<Object Index\> \<Move Location Name\> \<Moving Time 1000-120000 (1000 is 1 s)\>**: Moves the object to the given location. (Location names can be found by: /saveloc, /mylocs etc.)
 * **/addobjectmove2pickup \<Object Index\> \<Object Index 2\> \<Moving Time 1000-120000 (1000 is 1 s)\>**: Moves the original object to the copy. 
 * **/addobjectmove3pickup \<Object Index/Variable\> \<Moving Time 0-120000 (1000 is 1 s)/Variable\> \<X/Variable\> \<Y/Variable\> \<Z/Variable\>**: Moves the object to the given X, Y, and Z coordinates. (Tip: Use "/s" to get the coordinates of your current position.)
@@ -398,6 +399,7 @@ If you don't want Property Message to appear use /addmsgpickup2. If you want eve
 ### Pickup Settings Pickups
   
 Note: These are pickups that change the previously mentioned pickup settings of other pickups.
+* **/addpickuphidepickup \<Pickup Min Index/Variable\> \<Pickup Max Index/Variable/All\> \<0/1/2\>**: Hides (`1`), unhides (`0`) or toggles (`2`) pickups within the specified index range.
 * **/addmovepickup \<Pickup Index\> \<Teleport Location\>**: Moves the pickup to the given location.
 * **/addmovepickup2 \<Pickup Index/Variable\> \<X/Variable\> \<Y/Variable\> \<Z/Variable\>**: Moves the pickup to the given X, Y, and Z coordinates.
 * **/addmovebypickup \<Pickup Index/Variable\> \<X/Variable\> \<Y/Variable\> \<Z/Variable\>**: Moves the pickup by the given X, Y, and Z values.
