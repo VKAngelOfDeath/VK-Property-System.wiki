@@ -131,6 +131,8 @@ Last updated prior to 5.9 use /newcmds in game. to see more commands
 
 ## General Vehicle Commands
 
+* **/vehhelp**: Displays help information for property vehicles.
+* **/vehinfo \<Vehicle Index\>**: Displays information about the specified vehicle.
 * **/buypropveh \<Property ID\> \<Model ID\> \<Color 1\> \<Color 2\>**: Lets you create a vehicle of any model/color and place it in your property. Each vehicle slot costs money.
 * **/gotovehicle \<Vehicle Index\>**: Teleports you to a vehicle inside your property.
 * **/getpropcar (getpropveh) \<Property ID\> \<Vehicle Index\>**: Teleports a property vehicle to the player. Works inside and outside the property. Noting that there are some restrictions on custom vehicles for shared owners (They must own the vehicle's model first).
@@ -183,7 +185,8 @@ Last updated prior to 5.9 use /newcmds in game. to see more commands
 ---
 
 ## General Object Commands
-
+* **/objhelp**: Displays help information for property objects.
+* **/objectinfo \<Object Index\>**: Displays information about the specified object.
 * **/findobjects \<Distance\>**: Displays a list of all the objects inside the entered distance. (Distance Range: 1-100)
 * **/infmodelsearch \<Model Name\>**: Displays a list of all the GTA VC objects that meet the name requirment. (Example: "/infmodelsearch road" displays a list of all roads objects in GTA VC)
 * **/opm (object print mode) \<true/false\>**: Displays the shot object's model, coordinates, and shot coordinates. (Notes: you should avoid shooting in fpv mode or using shotguns, snipers and arms. Also not all objects can be printed with this command. Only default map objects can be printed. Also checkout https://vkserver.forumotion.com/t1682-object-ids.)
@@ -240,6 +243,8 @@ Last updated prior to 5.9 use /newcmds in game. to see more commands
 ---
 ## General Pickup Commands
 
+* **/pickuphelp**: Displays help information for property pickups.
+* **/pickupinfo \<Pickup Index\>**: Displays information about the specified pickup.
 * **/pickuplist**: Displays a list of common pickup models.
 * **/pickuphistory \<Number\>**: Displays your previously entered /add...pickup commands. The specified number determines how many recent commands are shown.
 * **/findpickups \<Distance\>**: Displays a list of all the pickups inside the entered distance. (Distance Range: 1-100)
@@ -510,6 +515,8 @@ Note: These are pickups that change the previously mentioned pickup settings of 
 ---
 ## General NPC Commands
 
+* **/npchelp**: Displays help information for property NPCs.
+* **/npcinfo \<NPC Index\>**: Displays information about the specified NPC.
 * **/addpropnpc \<Model ID\> \<Team ID\> \<Name\>**: Creates a property npc. Model IDs: 1-57, Team IDs: 0-256. 255 = Attacks everyone. 256 = Doesn't attack.
 * **/copynpc \<NPC Index\>**: Copies an existing NPC. 
 * **/nlist \< 1-57 / all\>**: Displays the list for the entered NPC model index. "all" = Displays the info for all NPCs.
@@ -568,6 +575,8 @@ Note: These are pickups that change the previously mentioned pickup settings of 
 ---
 # Label Commands
 
+* **/labelhelp**: Displays help information for property labels.
+* **/labelinfo \<Label Index\>**: Displays information about the specified label.
 * **/addlabel**: Creates a 3D label in your property. Opens a GUI where you can type the needed info for the label in order to create it. Which are text, text color, and label alpha.
 * **/editlabel \<Label ID\>**: Allows you to edit everything about the entered 3D label.
 * **/findlabels \<Distance\>**: Displays a list of all the labels within your entered distance.
@@ -598,7 +607,7 @@ Note: These are pickups that change the previously mentioned pickup settings of 
 ---
 
 # Variable Commands
-
+* **/variablehelp**: Displays help information for property variables.
 * **/debugmode <0-2>**: Displays debug messages to help you debug "/variablecmds" and "/changepickupcondition". 0 = OFF, 1 = ON, 2 = ON & stops all autotriggers temporarily so it's easier to read the debug message.
 * **/varlist**: Displays a list of all default server variables which you can use in messages, conditions, etc.
 * **/servervarlist**: Displays a list off all default server variables except player variables. (Includes: Vehicles, Objects, Pickups, etc.)
