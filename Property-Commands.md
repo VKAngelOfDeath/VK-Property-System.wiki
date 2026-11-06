@@ -194,7 +194,7 @@ Last updated prior to 5.9 use /newcmds in game. to see more commands
 * **/gotoobject \<Z Offset\> \<Index\>**: Teleports you to an object in your property. Put z offset to 0 or increase/decrease it if you need to get a better height where you're teleported.
 * **/editingkeys**: Displays a list of keyboard keys that will make editing much easier, faster, and more organized.
 * **/deleteallpropobjects \<Property ID\>**: Deletes all the objects inside a property.
-* **/objinfo \< 0-94 / all\>**: Used to view descriptions of custom server objects. Type all into the command if you want the full list or just use a number if you need the description for only one model.
+* **/objlist \< 0-94 / all\>**: Used to view descriptions of custom server objects. Type all into the command if you want the full list or just use a number if you need the description for only one model.
 * **/objectsettings**: Displays a list of commands that allows you to adjust objects settings such as position, alpha, rotation, etc.
 * **/objectpickups**: Displays a list of pickup commands that can be used to control/adjust objects. Such as moving the object, rotating it, etc.
 
@@ -501,7 +501,8 @@ Note: These are pickups that change the previously mentioned pickup settings of 
 ## General NPC Commands
 
 * **/addpropnpc \<Model ID\> \<Team ID\> \<Name\>**: Creates a property npc. Model IDs: 1-57, Team IDs: 0-256. 255 = Attacks everyone. 256 = Doesn't attack.
-* **/ninfo \< 1-57 / all\>**: Displays the info for the entered NPC model index. "all" = Displays the info for all NPCs.
+* **/copynpc \<NPC Index\>**: Copies an existing NPC. 
+* **/nlist \< 1-57 / all\>**: Displays the list for the entered NPC model index. "all" = Displays the info for all NPCs.
 * **/gotonpc \<NPC Index\>**: Teleports the player to the property NPC.
 * **/npcdistance \<NPC Index\>**: Displays the distance between the player and the NPC.
 * **/addnpccheckpoint \<NPC Index\> \<Stop Time\>**: Creates a checkpoint to the NPC at your current location. Basically, the NPC will walk to your current location. "\<Stop Time\>" defines how long the NPC will stay at that checkpoint before moving to the next one. 0 = The NPC will move to the next checkpoint immediately. (Stop Time Range: 1-120 seconds.)
