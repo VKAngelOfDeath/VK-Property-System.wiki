@@ -426,6 +426,7 @@ Note: These are pickups that change the previously mentioned pickup settings of 
 ---
 ### NPC Pickups
 
+* **/addnpchidepickup \<NPC Min Index/Variable\> \<NPC Max Index/Variable/All\> \<0/1/2\>**: Hides (`1`), unhides (`0`) or toggles (`2`) NPCs within the specified index range.
 * **/addnpcanimpickup \<NPC Index\> \<Object Index\> \<Moving Time 0-120000 (1000 is 1 s)\> \<Rotation Time\>**: Moves and rotates the NPC to the entered object. The object can be deleted after the pickup is created. (Note: The NPC goes back to it's original position the second time you use the pickup.)
 * **/addnpcanimpickup2 \<NPC Index\> \<Object Index\> \<Moving Time 0-120000 (1000 is 1 s)\> \<Rotation Time\>**: Moves and rotates the NPC to the entered object. The object can be deleted after the pickup is created. (Note: The NPC does not go back to it's original position the second time you use the pickup.)
 * **/addnpcrespawnpickup \<Min Index/Variable\> \<Max Index/Variable\>**: Respawns all the NPCs in the entered indexes range. (Note: All NPCs must be dead or have "/setnpcrespawntime" set to "0" in order for the pickup to work.)
@@ -456,6 +457,8 @@ Note: These are pickups that change the previously mentioned pickup settings of 
 * **/addtriggerpickup2 \<List of Pickup Indexes/Variables\>**: Triggers the entered list of pickups.
 * **/addtriggerallpickup \<List of Pickup Indexes/Variables\>**: Triggers the entered list of pickups for everyone in the property.
 * **/addforpickup \<Start Value/Variable\> \<End Value/Variable\> \<List of Indexes\>**: Triggers all the pickups in the list repeatedly. Repetition amount is determined by start and end values (Example: if you put 1 and 20, the pickups will be triggered 20 times.). Note that "$server_i$" is a variable that changes for each iteration/repetition. (Example: add an "/addmsgpickup2 Test $server_i$". Assuming the ID for that pickup is 0, add an "/addforpickup 0 1 3" and use it. This will print "Test 1", "Test 2", and "Test 3".)
+* **/addrandomtriggerpickup \<List of Indexes/Variables\>**: Randomly triggers one of the specified pickup indexes. Locked pickups are automatically skipped.
+* **/addrandomplayertriggerpickup \<List of Indexes/Variables\>**: Randomly selects a player in the property to trigger the specified pickup indexes.
 * **/addautotriggerpickup \<Pickup Index/Variable\> \<0-4/Variable\> \<Seconds/Variable\> \<Offset Seconds/Variable\>**: Sets /autotriggerpickup.
 * **/addautotriggerpickup2 \<0-4\> \<Seconds\> \<Offset Seconds\> \<Increase Seconds Per Pickup\> \<Increase Offset Per Pickup\> \<Pickup Index List\>**: Same as "/autotriggerpickup" but allows a list of pickups instead of just one pickup. It also has the option to increase seconds and offset seconds between each pickup. (Example: Imagine you have 3 pickups with the IDs 23, 24, and 25. Using "/addautotriggerpickup2 4 1 0 2 0 23 24 25" will make it so pickup 23 will be triggered after 1 second, pickup 24 will be triggered after 1+2 seconds, and pickup 25 will be triggered after 1+2+2 seconds.). You can also add "-1" between pickup indexes to increase the delay till the next pickup by the value of "Increase Seconds Per Pickup". (Example: Imagine you have 3 pickups with the IDs 23, 24, and 25. Using "/addautotriggerpickup2 4 1 0 2 0 23 -1 -1 -1 24 25" will make it so pickup 23 will be triggered after 1 second, pickup 24 will be triggered after 1+2+(3*2) seconds, and pickup 25 will be triggered after 2 seconds (basic increase seconds) from pickup 24 being triggerd. (Total: 11 seconds))
 * **/autotriggerlist**: Displays a list of all autotriggerpickups in the property and their types.
@@ -463,6 +466,7 @@ Note: These are pickups that change the previously mentioned pickup settings of 
 ---	
 ### Vehicle Pickups
 
+* **/addvehhidepickup \<Vehicle Min Index/Variable\> \<Vehicle Max Index/Variable/All\> \<0/1/2\>**: Hides (`1`), unhides (`0`) or toggles (`2`) vehicles within the specified index range.
 * **/addfixpickup**: Fixes the vehicle instantly.
 * **/addvehmovepickup \<Vehicle Index\> \<Teleport Location\>**: Moves the vehicle to the entered location. The vehicle will face the same angle you were facing while using the pickup.
 * **/addvehmovepickup2 \<Vehicle Index/Variable\> \<X/Variable\> \<Y/Variable\> \<Z/Variable\> \<Angle/Variable\>**: Moves the vehicle to the entered X, Y, Z, and angle coordinates.
