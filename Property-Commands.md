@@ -435,9 +435,17 @@ Note: These are pickups that change the previously mentioned pickup settings of 
 * **/addnpcteampickup \<Min Index/Variable\> \<Max Index/Variable\> \<Team ID/Variable\>**: Changes the NPC's team without permanently saving it. (Team IDs Range: 0-256. 255 = Attacks everyone. 256 = Doesn't attack.)
 * **/addnpckillpickup \<Min Index/Variable\> \<Max Index/Variable\>**: Kills all the NPCs in the entered indexes range. (Note: The player who triggers the pickup gets the kill credits.)
 * **/addnpcattackpickup \<Min Index/Variable\> \<Max Index/Variable\>**: Makes all the NPCs in the entered indexes range attack the player who triggers the pickup.
+* **/addnpcdamagepickup \<Min Index/Variable\> \<Max Index/Variable\> \<Damage/Variable\>**: Sets the damage for all NPCs within the specified index range.
+* **/addnpchealthpickup \<Min Index/Variable\> \<Max Index/Variable\> \<Health/Variable\>**: Sets the health for all NPCs within the specified index range.
+* **/addnpcattacktypepickup \<Min Index/Variable\> \<Max Index/Variable\> \<Attack Type/Variable\>**: Sets the attack type for all NPCs within the specified index range.
+* **/addnpcattackdistancepickup \<Min Index/Variable\> \<Max Index/Variable\> \<Distance/Variable\>**: Sets the attack distance for all NPCs within the specified index range.
+* **/addnpcimmunityhealthpickup \<Min Index/Variable\> \<Max Index/Variable\> \<Health/Variable\>**: Freezes the health of all NPCs within the specified index range at the specified value. Useful for implementing boss battles with different phases.
+* **/addnpcbuddypickup \<NPC Index/Variable\>**: Turns the specified NPC into a buddy for the player who triggers the pickup.
+* **/addnpcremovebuddypickup \<NPC Index/All/Variable\>**: Removes the specified buddy NPC from the player who triggers the pickup. Use `All` to remove all buddy NPCs.
 * **[/addnpcarmypickup](npc-army-pickup)**
 * **[/addnpcarmypickup2](npc-army-pickup)**
 * **[/addnpcremovearmypickup](npc-army-pickup)**
+
 
 ---
 ### Trigger Pickups
