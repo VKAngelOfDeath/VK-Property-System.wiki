@@ -79,6 +79,9 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **[Random@/\<Value Start\>/\<Value End\>/](random@)**: Similar to Random\_\<Value Start\>\_\<Value End\> but you put variable names into the function and use their value as \<Value Start\> and \<Value End\>. 
 * **[Sub@/\<Start Value\>/\<Value 1\>/../\<Value n-1\>/\<Value n\>](sub@)**: Subtracts all the numbers you enter into the function from the start value. 
 * **[Value@\<Variable Name Start\>/\<Added String or Variable Name\>/..](value@)**: Gets the value of the variable name formed by the text.
+* **[Split@\<Text/Variable Name\>/\<Number/Variable Name\>/\<Separator(Optional)\>](split@)**: Splits text into multiple parts and returns the part at the specified index. If no separator is provided, spaces are used as the separator.
+* **[Split_len@\<Text/Variable Name\>/\<Separator(Optional)\>](split_len@)**: Returns the total number of parts produced by split@. If no separator is provided, spaces are used as the separator.
+* **[Split_index@\<Text/Variable Name\>/\<Separator(Optional)\>](split_index@)**: Returns the highest valid index that can be used with split@. This value is equal to split_len@ minus 1 and can be useful when looping through all split values.
 * **[Concat@/\<Text or Variable Name\>/\<Separator\>/\<Item 1\>/../\<ItemN\>](concat@)**: Concatenates multiple strings or variable values, placing the chosen separator between each item.
 * **[Find@/\<Text or Variable Name\>/\<Search 1\>/../\<Search N\>](find@)**: Returns 1 if all search terms appear within the text, otherwise returns 0.
 * **[Lowercase@\<Text or Variable Name\>](lowercase@)**: Converts the text or variable to lowercase.
