@@ -79,6 +79,12 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **[Random@/\<Value Start\>/\<Value End\>/](random@)**: Similar to Random\_\<Value Start\>\_\<Value End\> but you put variable names into the function and use their value as \<Value Start\> and \<Value End\>. 
 * **[Sub@/\<Start Value\>/\<Value 1\>/../\<Value n-1\>/\<Value n\>](sub@)**: Subtracts all the numbers you enter into the function from the start value. 
 * **[Value@\<Variable Name Start\>/\<Added String or Variable Name\>/..](value@)**: Gets the value of the variable name formed by the text.
-
+* **[Concat@/\<Text or Variable Name\>/\<Separator\>/\<Item 1\>/../\<ItemN\>](concat@)**: Concatenates multiple strings or variable values, placing the chosen separator between each item.
+* **[Find@/\<Text or Variable Name\>/\<Search 1\>/../\<Search N\>](find@)**: Returns 1 if all search terms appear within the text, otherwise returns 0.
+* **[Lowercase@\<Text or Variable Name\>](lowercase@)**: Converts the text or variable to lowercase.
+* **[Uppercase@\<Text or Variable Name\>](uppercase@)**: Converts the text or variable to uppercase.
+* **[Replace@/\<Text or Variable Name\>/\<Search 1\>/\<Replace 1\>/../\<Search N\>/\<Replace N\>](replace@)**: Performs search and replace on the given text or variable.
+* **[Dist@/\<X1\>/\<Y1\>/\<X2\>/\<Y2\>](dist@)**: Calculates the Manhattan 2D distance between two points using the formula |X1 - X2| + |Y1 - Y2|. Returns 999999 if any value is invalid.
+* **[Dist2@/\<X1\>/\<Y1\>/\<Z1\>/\<X2\>/\<Y2\>/\<Z2\>](dist2@)**: Calculates the Manhattan 3D distance between two points using the formula |X1 - X2| + |Y1 - Y2| + |Z1 - Z2|. Returns 999999 if any value is invalid.
 ---
 
