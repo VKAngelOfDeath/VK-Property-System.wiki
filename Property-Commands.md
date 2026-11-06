@@ -33,6 +33,7 @@
 - [Variable Commands](#variable-commands)
 
 
+Last updated prior to 5.9 use /newcmds in game. to see more commands
 ---
 # Property Command List
 
