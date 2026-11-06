@@ -2,7 +2,6 @@
 * Property command list: Last updated before 5.9. 5.9 to 5.9.x needs to be added.
 https://vkserver.forumotion.com/f2-server-information
 
-* Edit the property command page. 1 section done. 
 * Include in property guide: General explanation, Property settings, Objects, NPCs, Labels, Vehicles, player commands, pickups, Message pickups, Pickup Settings, Autotriggers, triggerpickups, addforpickup, government properties, upgrades for pickups/objects, limits for how much stuff you can have. 
 * List of limits in the variable system and property system. Limits (like character string length), performance limit, pickup trigger limit, anti recursion. 
 
