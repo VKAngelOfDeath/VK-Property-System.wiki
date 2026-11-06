@@ -139,6 +139,7 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **Pickup\_Command**: Displays the /changepickupcommand value of the pickup. Default value: NO\_VALUE.
 * **Pickup\_Condition**: Displays the /changepickupcondition value of the pickup. Default value: NO\_VALUE.
 * **Pickup\_Cooldown**: Displays the /changepickupcooldown value of the pickup. Default value: 0.
+* **pickup_cooldowntype**: Displays 1 if using /changepickupcooldown2, otherwise 0. 
 * **Pickup\_Count**: Displays the /changepickupcount value of the pickup. Default value: -1.
 * **Pickup\_Delay**: Displays the /changepickupdelay value of the pickup. Default value: 0.
 * **Pickup\_Index**: Displays the index of the pickup that was entered.
