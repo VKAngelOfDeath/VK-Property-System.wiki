@@ -330,11 +330,12 @@ If you don't want Property Message to appear use /addmsgpickup2. If you want eve
 ---
 ### Player Pickups
 
-
 * **/addskinpickup \<Skin ID/Variable\> \<Team ID/Variable\>**: Changes the player's skin (player model) to the given skin ID. Put skin or team indexes to "-1" to not change skin or team. Use /skinids and /teamids for the lists of skins and teams IDs.
 * **/addtelepickup \<Teleport Location\>**: Teleports the player to the given location. Locations as in the ones in "/mylocs", "/saveloc", "/gotoloc", etc.
 * **/addtelepickup2 \<X/Variable\> \<Y/Variable\> \<Z/Variable\>**: Teleports the player to the given coordinates.
 * **/addtelebypickup \<X/Variable\> \<Y/Variable\> \<Z/Variable\>**: Each time the pickup is used, the player will be teleported by the given X, Y, and Z coordinates.
+* **/addpospickup**: Teleports the player who triggers the pickup to the pickup's location.
+* **/addposallpickup**: Teleports all players in the property to the pickup's location.
 * **/addanglepickup**: Players who enter this pickup will get the same angle as the creator had when they created it. (They'll look at the same direction)
 * **/addanglepickup2 \<Angle/Variable\>**: Players who enter this pickup will rotate to face the given angle. (Use /s to get your current angle.)
 * **/addspectatepickup**: Makes the user enter spectator mode.
@@ -355,11 +356,14 @@ If you don't want Property Message to appear use /addmsgpickup2. If you want eve
 * **/addteamspawnpickup \<Team ID\>**: Like "/addspawnpickup" but only players with the given team ID will spawn at it.
 * **/addcheckpointpickup**: Creates a checkpoint that players can teleport to using /gotoc. Note: If a player enters checkpoint 8, they'll be able to teleport to checkpoints 0-7 as well.
 * **/addcheckpointpickup2**: Same as /addcheckpointpickup, but if a player enters for example checkpoint 8, they'll be able to teleport to checkpoint 8 only.
-* **/addcamerapickup**: Makes the user see from the angle that was registered in the camerapickup. (Usage: You'll need to use "/oc", "/co 2 377" then adjust until you're satisfied with the camera angle then use the command. Alternatively, you can use F11 and then use the command)
-* **/addcamerapickup2 \<1-3\>**: Same as "addcamerapickup" but with some effects: 1 = Widescreen, 2 = Green screen and 3 = White screen.
-* **/addcamerapickup3**: Same as "addcamerapickup" but the player can't leave the camera mode without dying, leaving the property, or entering "addresetcamerapickup" pickup.
-* **/addcamerapickup4 \<Position X/Variable\> \<Position Y/Variable\> \<Position Z/Variable\> \<Look X/Variable\> \<Look Y/Variable\> \<Look Z/Variable\>**: Works like "addcamerapickup3" but allows you to specify the exact coordinates you want the player to look at.
-* **/addresetcamerapickup**: Forces the user to exit the camera mode.
+* **/addcamerapickup \<Effect/Variable\> \<Locked/Variable\>**: Sets the camera for the player who triggers the pickup.
+* **/addcameraallpickup \<Effect/Variable\> \<Locked/Variable\>**: Sets the camera for all players in the property.
+* **/addcamerapickup2 \<Position X/Variable\> \<Position Y/Variable\> \<Position Z/Variable\> \<Look X/Variable\> \<Look Y/Variable\> \<Look Z/Variable\>**: Works like "addcamerapickup3" but allows you to specify the exact coordinates you want the player to look at.
+* **/addresetcamerapickup**: Resets the camera and camera effects for the player who triggers the pickup.
+* **/addresetcameraallpickup**: Resets the camera and camera effects for all players in the property.
+* **/addcutscenepickup \<All/Variable\> \<Teleport/Variable\> \<Freeze/Variable\> \<Effect/Variable\> \<Camera/Variable\>**: Combines teleport, freeze, camera and effect actions into a single pickup. Useful for creating cutscenes and advanced minigames.
+* **/addeffectpickup \<Effect/Variable\>**: Applies the specified camera effect to the player who triggers the pickup.
+* **/addeffectallpickup \<Effect/Variable\>**: Applies the specified camera effect to all players in the property.
 * **/addkickpickup \<player\>**: Kicks the player out of the property.
 * **/addkickallpickup**: Kicks everyone out of the property.
 * **/addboosterpickup \<1-100\>**: Cars and players will jump into the air when using this pickup. Adjust the value to change the jumping height (Note: It can be different from a vehicle to another).
