@@ -302,8 +302,8 @@ If you don't want Property Message to appear use /addmsgpickup2. If you want eve
 * **/addmsgpickup2 \<Message/Variable\>**: Displays the message to the player who used the pickup. (Without "Property Message: " at the begging.)
 * **/addmsgallpickup \<Message/Variable\>**: Displays the message to all the players inside the property.
 * **/addmsgallpickup2 \<Message/Variable\>**: Displays the message to all the players inside the property. (Without "Property Message: " at the begging.)
-* **/addannpickup \<Ann ID\> \<Message\>**: Displays an announcement to all the players in the property. (Announcements IDs from 0 to 8. Check: http://wiki.thijn.ovh/index.php?title=Game_Text_Codes_and_Styles for some coding styles with announcements.)
-* **/addpmannpickup \<Ann ID\> \<Message\>**: Displays an announcement to the player who uses the pickup only. (Announcements IDs from 0 to 8.)
+* **/addannpickup \<Ann ID\> \<Message\>**: Displays an announcement to all the players in the property. (Announcements IDs from 0 to 16. Check: http://wiki.thijn.ovh/index.php?title=Game_Text_Codes_and_Styles for some coding styles with announcements.)
+* **/addpmannpickup \<Ann ID\> \<Message\>**: Displays an announcement to the player who uses the pickup only. (Announcements IDs from 0 to 16.)
 * **/addconvpickup \<Conversation ID/Variable\>**: A pickup that starts the entered conversation when used.
 * **/addchatpickup \<Value\>**: Sets the chatting setting to the player. 0 = Default chat, 1 = Disables chat, 2 = /wc is used in chat (world chat). 3 = /talk is used in chat. 4 = /teamchat used in chat.
 * **/addchatdistancepickup \<Distance\>**: Enables /setpropchat setting 3 with a specific distance. Players outside of the user's entered distance/radius will not receive the chat/message. 0 = Default distance. (Distance Range: 0-1000)
@@ -416,6 +416,7 @@ Note: These are pickups that change the previously mentioned pickup settings of 
 * **/addpickuphidepickup \<Pickup Min Index/Variable\> \<Pickup Max Index/Variable/All\> \<0/1/2\>**: Hides (`1`), unhides (`0`) or toggles (`2`) pickups within the specified index range.
 * **/addmovepickup \<Pickup Index\> \<Teleport Location\>**: Moves the pickup to the given location.
 * **/addmovepickup2 \<Pickup Index/Variable\> \<X/Variable\> \<Y/Variable\> \<Z/Variable\>**: Moves the pickup to the given X, Y, and Z coordinates.
+* **/addmovepickup3 \<Pickup Index\>**: Moves a pickup to a players position. 
 * **/addmovebypickup \<Pickup Index/Variable\> \<X/Variable\> \<Y/Variable\> \<Z/Variable\>**: Moves the pickup by the given X, Y, and Z values.
 * **/addlockpickup \<Pickups Index List\>**: Locks every pickup in the list.
 * **/addunlockpickup \<Pickups Index List\>**: Unlocks every pickup in the list.
