@@ -380,8 +380,8 @@ If you don't want Property Message to appear use /addmsgpickup2. If you want eve
 * **/addunfreezeallpickup**: Unfreezes all the players inside the property so they regain the ability to move and use teleportation commands.
 * **/addpasswordpickup \<Random Message\>**: Gives the player a 7 characters password which is different for every player, property, and is different everytime you rejoin the property. Each random message gives the player a unique password. 
 * **/pickuppass \<Random Message\> \<Player Name\>**: Allows you to see the password which was given to the player for the entered random text. (Note: If the player is not online, make sure you entered the player's full name into the command.)
-* **[/addcollectiblepickup](Collectible-Pickups) \<Item\> \<0/1\>**: Creates a collectible pickup for the specified item. 0 = temporary, 1 = permanently saved. See [Collectible Pickups](https://cr.m365copilotapp.svc.cloud.microsoft/chat/conversation/Collectible-Pickups) for more information.
-* **[/addresetcollectiblepickup](Collectible-Pickups) \<Item\> \<0/1\>**: Resets collectible progress for the specified item. 0 = temporary, 1 = permanently saved. See [Collectible Pickups](https://cr.m365copilotapp.svc.cloud.microsoft/chat/conversation/Collectible-Pickups) for more information.
+* **[/addcollectiblepickup](Collectible-Pickups) \<Item\> \<0/1\>**: Creates a collectible pickup for the specified item. `0` = resets when the property is emptied or exited, `1` = saved permanently.
+* **[/addresetcollectiblepickup](Collectible-Pickups) \<Item\> \<0/1\>**: Resets collectible progress for the specified item. `0` = resets temporary collectibles, `1` = resets permanently saved collectibles.
 
 ---
 ### Stats and Upgrade Pickups
