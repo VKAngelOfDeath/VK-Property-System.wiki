@@ -462,9 +462,9 @@ Note: These are pickups that change the previously mentioned pickup settings of 
 * **/addnpcimmunityhealthpickup \<Min Index/Variable\> \<Max Index/Variable\> \<Health/Variable\>**: Freezes the health of all NPCs within the specified index range at the specified value. Useful for implementing boss battles with different phases.
 * **/addnpcbuddypickup \<NPC Index/Variable\>**: Turns the specified NPC into a buddy for the player who triggers the pickup.
 * **/addnpcremovebuddypickup \<NPC Index/All/Variable\>**: Removes the specified buddy NPC from the player who triggers the pickup. Use `All` to remove all buddy NPCs.
-* **[/addnpcarmypickup](npc-army-pickup)**
-* **[/addnpcarmypickup2](npc-army-pickup)**
-* **[/addnpcremovearmypickup](npc-army-pickup)**
+* **[/addnpcarmypickup](npc-army-pickup)** \<Model/Variable\> \<Health/Variable\> \<Damage/Variable\> \<Attack Type/Variable\> \<Amount/Variable\> \<Pickup Index/Variable\>: Creates an army of NPCs that attack the player who triggers the pickup.
+* **[/addnpcarmypickup2](npc-army-pickup)** \<Model/Variable\> \<Health/Variable\> \<Damage/Variable\> \<Attack Type/Variable\> \<Amount/Variable\> \<Pickup Index/Variable\>: Creates an army of NPCs that attack a random player when the pickup is triggered.
+* **[/addnpcremovearmypickup](npc-army-pickup)**: Removes all active NPC armies without triggering their associated pickup indexes.
 
 
 ---
