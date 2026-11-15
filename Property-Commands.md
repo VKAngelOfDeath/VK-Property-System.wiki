@@ -193,6 +193,7 @@
 * **/propedit**: Triggers property editing mode on/off. (Alternative: Pressing "Ins"/"Insert" button on your keyboard.)
 * **/addobject \<Type\> \<Model ID\>**: Creates a new object. Type 1 = normal default placement. Type 2 = a different type of placement.
 * **/addobject2 \<Model ID\> \<X\> \<Y\> \<Z\>**: Allows you to create an object based on X, Y and Z coordinates.
+* **/addobject3 <Model ID> <X> <Y> <Z> <Rot X> <Rot Y> <Rot Z>**: Allows you to create an object based on X, Y and Z coordinates, as well as rotation X, Y and Z. Intended for advanced property users.
 * **/objectselect \<Index\>**: Selects an object based on it's index without having to shoot it. Very useful in dealing with unshootable objects such as LOD objects, or selecting objects from range.
 * **/gotoobject \<Z Offset\> \<Index\>**: Teleports you to an object in your property. Put z offset to 0 or increase/decrease it if you need to get a better height where you're teleported.
 * **/editingkeys**: Displays a list of keyboard keys that will make editing much easier, faster, and more organized.
@@ -233,7 +234,7 @@
 * **/playerpickups**: Displays a list of pickups that can be used to control/adjust property players. Such as skins, teleportation, health, etc.
 * **/statspickups (upgradepickups)**: Displays a list of pickups that specify in stats and upgrades related pickups.
 * **/proppickups**: Displays a list of a variety of pickups that do not change/adjust vehicles, players, objects, nor pickups. Such as bombpickup, firepickup, etc.
-* **/pickups**: Displays a list of pickups that can be used to control/adjust other pickups. Such as position, model, accessibility, etc.
+* **/pickupcontrols**: Displays a list of pickups that can be used to control/adjust other pickups. Such as position, model, accessibility, etc.
 * **/npcpickups**: Displays a list of pickups that can be used to control/adjust NPCs. Such as checkpoints, team, moving, etc.
 * **/vehiclepickups**: Displays a list of pickups that can be used to control/adjust property vehicles. Such as buying, bringing, locking, etc.
 * **/triggerpickups**: Displays a list of pickups that specify in triggering other pickups.
@@ -412,7 +413,7 @@ If you don't want Property Message to appear use /addmsgpickup2. If you want eve
 * **/addlockproppickup**: Locks the property so no one can enter it.
 * **/addunlockproppickup**: Unlocks the property so anyone can enter it.
 ---
-### Pickup Settings Pickups
+### Pickup Control Pickups
   
 Note: These are pickups that change the previously mentioned pickup settings of other pickups.
 * **/addpickuphidepickup \<Pickup Min Index/Variable\> \<Pickup Max Index/Variable/All\> \<0/1/2\>**: Hides (`1`), unhides (`0`) or toggles (`2`) pickups within the specified index range.
@@ -465,8 +466,8 @@ Note: These are pickups that change the previously mentioned pickup settings of 
 * **[/addnpcarmypickup](npc-army-pickup)** \<Model/Variable\> \<Health/Variable\> \<Damage/Variable\> \<Attack Type/Variable\> \<Amount/Variable\> \<Pickup Index/Variable\>: Creates an army of NPCs that attack the player who triggers the pickup.
 * **[/addnpcarmypickup2](npc-army-pickup)** \<Model/Variable\> \<Health/Variable\> \<Damage/Variable\> \<Attack Type/Variable\> \<Amount/Variable\> \<Pickup Index/Variable\>: Creates an army of NPCs that attack a random player when the pickup is triggered.
 * **[/addnpcremovearmypickup](npc-army-pickup)**: Removes all active NPC armies without triggering their associated pickup indexes.
-
-
+* **/addnpcplayerdamagereductionpickup <0-16>**: Creates a pickup that overwrites a player's damage reduction upgrade when entered. This allows you to control how much damage a player receives from NPCs. Use **/damagereductionlist** for a full list of available values.
+* **/addnpcplayerdamagepickup <0-7>**: Creates a pickup that overwrites a player's damage upgrade when entered. This allows you to control how much damage a player deals to NPCs. Use **/damagelist** for a full list of available values.
 ---
 ### Trigger Pickups
 
