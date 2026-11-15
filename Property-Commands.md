@@ -162,6 +162,7 @@
 
 * **/propplayers \<Property ID\>**: Displays a list of the current players inside the property.
 * **/propattack \<Player\> \<on/off\>**: Enables or disables the ability for a specific player to attack or shoot within the property.
+* **/propattackall \<on/off\>**: Enables or disables the ability for all players inside the property to attack or shoot. The player who uses the command is excluded and is not affected.
 * **/propfreeze \<Player\>**: Freezes a specific player, preventing them from moving or using teleportation commands.
 * **/propfreezeall**: Freezes all players inside the property except the user, preventing movement and the use of teleportation commands.
 * **/propunfreeze \<Player\>**: Unfreezes a specific player, restoring their ability to move and use teleportation commands.
