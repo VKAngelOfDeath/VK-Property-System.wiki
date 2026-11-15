@@ -370,6 +370,7 @@ If you don't want Property Message to appear use /addmsgpickup2. If you want eve
 * **/addkickallpickup**: Kicks everyone out of the property.
 * **/addboosterpickup \<1-100\>**: Cars and players will jump into the air when using this pickup. Adjust the value to change the jumping height (Note: It can be different from a vehicle to another).
 * **/addboosterpickup2 \<1-100\>**: Cars/players will be boosted forward. Note: Players need to be in the air in order to be boosted forward by due to limits with VC-MP. 
+* **/addboosterpickup3 <1-50/Variable>**: Creates a pickup that applies a relative speed boost to the vehicle the player is currently sitting in. This works the same way as the unlockable **/speedboost** command. Supports both fixed values and variables. Note: This pickup has no effect if the player enters it on foot.
 * **/addsoundpickup \<Sound/Variable\>**: Plays the given sound at the player's position. Only players near the pickup will be able to hear the sound. Check sounds with "/checksoundid".
 * **/addsoundpickup2 \<Sound/Variable\>**: Plays the given sound to everyone inside the property.
 * **/addanimationpickup \<Animation Group/Variable\> \<Animation/Variable\>**: Makes the player perform the given animation.(Animation Groups Range: 0-29). (Animations Range: 0-300 (not for all groups)). List of accessible animations are on: http://wiki.vc-mp.org/wiki/Animations.
@@ -501,7 +502,7 @@ Note: These are pickups that change the previously mentioned pickup settings of 
 * **/addvehflattyrepickup**: Turns the vehicle's tyres into flat tyres as if they were shot by a player. This does not affect the vehicle's health points.
 * **/addvehboosterpickup \<1-100\>**: Cars and players will jump into the air when using this pickup. Adjust the value to change the jumping height (Note: It can be different from a vehicle to another). This command is the same as /addboosterpickup.
 * **/addvehboosterpickup2 \<1-100\>**: Cars/players will be boosted forward. Note: Players need to be in the air in order to be boosted forward by due to limits with VC-MP. This command is the same as /addboosterpickup2.
-
+* **/addvehboosterpickup3 <1-50/Variable>**: Creates a pickup that applies a relative speed boost to the vehicle the player is currently sitting in. This works the same way as the unlockable **/speedboost** command. Supports both fixed values and variables. Note: This pickup has no effect if the player enters it on foot. Note: This is the same command as /addboosterpickup3
 ---
 ### Label Pickups
 
