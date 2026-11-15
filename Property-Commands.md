@@ -161,11 +161,24 @@
 # Player Commands
 
 * **/propplayers \<Property ID\>**: Displays a list of the current players inside the property.
-* **/givepropattack \<Property ID\> \<Player\> \<on/off\>**: Enables\Disables the ability to attack/shoot for a specific player.
-* **/setpropfreeze \<Player\>**: Freezes a specific player so they lose the ability to move and use teleportation commands.
-* **/setpropfreezeall**: Freezes all the players inside the property except the user, disabling the ability to move or use teleportation commands.
-* **/setpropunfreeze \<Player\>**: Unfreezes a specific player so they regain the ability to move and use teleportation commands.
-* **/setpropunfreezeall**: Unfreezes all the players inside the property so they regain the ability to move and use teleportation commands.
+* **/propattack \<Player\> \<on/off\>**: Enables or disables the ability for a specific player to attack or shoot within the property.
+* **/propfreeze \<Player\>**: Freezes a specific player, preventing them from moving or using teleportation commands.
+* **/propfreezeall**: Freezes all players inside the property except the user, preventing movement and the use of teleportation commands.
+* **/propunfreeze \<Player\>**: Unfreezes a specific player, restoring their ability to move and use teleportation commands.
+* **/propunfreezeall**: Unfreezes all players inside the property, restoring their ability to move and use teleportation commands.
+* **/propbring \<Player\>**: Teleports a specific player to your current location within the property.
+* **/propbringall**: Teleports all players inside the property to your current location.
+* **/propgoto \<Player\>**: Teleports you to a specific player inside the property.
+* **/propskin \<Player\> \<Skin ID\>**: Changes the skin of a specific player. Use **/skinids** for a list of available skin IDs.
+* **/propskinall \<Skin ID\>**: Changes the skin of all players inside the property. Use **/skinids** for a list of available skin IDs.
+* **/propteam \<Player\> \<Team ID\>**: Changes the team of a specific player. Use **/teamids** for a list of available team IDs.
+* **/propteamall \<Team ID\>**: Changes the team of all players inside the property. Use **/teamids** for a list of available team IDs.
+* **/propwep \<Player\> \<Weapon Name/ID\>**: Gives a specific weapon to a player. Weapon names and weapon IDs are supported.
+* **/propwepall \<Weapon Name/ID\>**: Gives a specific weapon to all players inside the property. Weapon names and weapon IDs are supported.
+* **/propdisarm \<Player\>**: Removes all weapons from a specific player.
+* **/propdisarmall**: Removes all weapons from all players inside the property.
+* **/propann \<Message\>**: Sends an announcement to all players inside the property.
+* **/proppmann \<Player\> \<Message\>**: Sends a private announcement to a specific player inside the property.
 * **/resetpropstats**: Resets all property upgrades & player property stats (kills, deaths) to 0.
 * **/givepropupgrade (addplayerupgrade) \<Player\> \<Upgrade ID\>**: This command will give a player an upgrade that you have defined in /allpropupgrades. Enable /setpropstatssave if you want players to keep the upgrades after they exit the property.
 * **/setupgradeall \<Upgrade\>**: Enter an upgrade that will be given to everyone in the property.
