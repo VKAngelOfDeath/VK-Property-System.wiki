@@ -498,6 +498,8 @@ Note: These are pickups that change the previously mentioned pickup settings of 
 * **/addvehejectpickup**: Kicks players out of a vehicle.
 * **/addvehflippickup**: Flips the vehicle the player is driving.
 * **/addvehflattyrepickup**: Turns the vehicle's tyres into flat tyres as if they were shot by a player. This does not affect the vehicle's health points.
+* **/addvehboosterpickup \<1-100\>**: Cars and players will jump into the air when using this pickup. Adjust the value to change the jumping height (Note: It can be different from a vehicle to another). This command is the same as /addboosterpickup.
+* **/addvehboosterpickup2 \<1-100\>**: Cars/players will be boosted forward. Note: Players need to be in the air in order to be boosted forward by due to limits with VC-MP. This command is the same as /addboosterpickup2.
 
 ---
 ### Label Pickups
