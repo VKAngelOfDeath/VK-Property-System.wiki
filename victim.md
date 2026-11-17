@@ -12,6 +12,8 @@
 
 Gets the variable values of the player who most recently died within the property. Recommended for use with `/setpropkillpickup`
 
+Note: This variable always returns `NO_VALUE` if the player has left the server or is not inside the property.
+
 ---
 
 ## Player Variable List
