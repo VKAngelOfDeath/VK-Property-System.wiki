@@ -92,4 +92,8 @@ Creating a message pickup that displays the name of the player who most recently
 
 `/addmsgallpickup $victim_name$ was the last one to die.`
 
+If VK.Angel.OfDeath uses `/kill` or is killed by Andri, the message will display:
+
+`VK.Angel.OfDeath was the last one to die.`
+
 Note: This only works if at least one player has died and that player is inside the property. Otherwise, it will display `NO_VALUE`.
