@@ -10,7 +10,9 @@
 
 ## Description
 
-Gets the variable values of the player who most recently killed another player. Only recommended to be used with pickups triggered by `/setpropkillpickup`.
+Gets the variable values of the player who most recently killed another player in the property. Only recommended to be used with pickups triggered by `/setpropkillpickup`.
+
+Note: This variable always returns `NO_VALUE` if the player has left the server or is not inside the property.
 
 ---
 
