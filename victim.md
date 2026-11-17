@@ -10,7 +10,7 @@
 
 ## Description
 
-Gets the variable values of the player who was most recently killed. Recommended to be used with `/setpropkillpickup` and `/setpropdeathpickup`.
+Gets the variable values of the player who most recently died within the property. Recommended for use with `/setpropkillpickup`
 
 ---
 
