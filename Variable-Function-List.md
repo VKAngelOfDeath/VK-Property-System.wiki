@@ -13,13 +13,14 @@ Everything between and including **\<** and **\>** needs to be replaced with a t
 * **[player2@/\<Player\>/\<Player Variable\>](player2@)**: This function works just like player@/\<player\>/\<Player Variable Name\> but it uses player\_index instead of player\_id. It also allows you to use a player's name or part of his name! 
 * **[player\_cond@/\<Argument 1\>/\<Argument 2\>/\<Argument 3\>/../\<Argument n-1\>/\<Argument n\>](player_cond@)**: Gets the name of a random player selected from the players in the property that meets the condition entered into the function.
 * **[player\_random\_\<Player Variable Name\>](player_random)**: Gets the variable value of a random player in the property. 
+* **[killer_\<Player Variable Name\>](killer)**: Gets the variable value of the player who most recently killed another player. Commonly used with `/setpropkillpickup`. Example: if VK.Angel.OfDeath kills Andri, then `killer_name` returns `VK.Angel.OfDeath`.
+* **[victim_\<Player Variable Name\>](victim)**: Gets the variable value of the player who was most recently killed. Commonly used with `/setpropkillpickup`. Example: if VK.Angel.OfDeath kills Andri, then `victim_name` returns `Andri`. If VK.Angel.OfDeath uses `/kill`, then `victim_name` returns `VK.Angel.OfDeath`.
 
 ---
 
 ## Command Functions
 
 * **[command\_User\_\<Player Variable Name\>](command_User)**: Gets the variable value of the player who last typed a /p command.
-
 
 ---
 ## Vehicle Variables
