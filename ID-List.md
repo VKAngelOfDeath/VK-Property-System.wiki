@@ -1,5 +1,5 @@
 * [Immunity IDs](Immunity-ID)
-* [Team IDs](Team-IDs)
+* [Team IDs](Team-ID)
 * [Map Marker IDs](Map-Marker-ID)
 * [Vehicle Color IDs](Vehicle-Color-ID)
 * [Object Models IDs](Object-Models-ID)
