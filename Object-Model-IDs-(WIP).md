@@ -1,4 +1,4 @@
-This page shows the usable objects of VCMP for building your property.  
+This page shows the usable objects of GTA VC for building your property.  
 
 | ID	| 	Name	 | 					Image						  | ID	  | Name |  					Image					   | ID	   | Name |  					Image					    |
 | :---: | :-----:	 | :-----------------------------------------------------------------------------: | :---: | :-----:	 | :----------------------------------------------------------------------------: | :---: | :-----:	 | :----------------------------------------------------------------------------: |
