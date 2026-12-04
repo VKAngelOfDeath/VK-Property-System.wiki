@@ -788,6 +788,8 @@ Finally, link the pickups together using:
 
 The pickups will then execute from top to bottom. If either condition group sets its variable to `1`, the final pickup condition becomes true and the message pickup will trigger.
 
+Note: As of newer patches, [Cond@/\<Argument 1\>/\<Argument 2\>/\<Argument 3\>/../\<Argument n-1\>/\<Argument n\>](cond@) provides an alternative approach for evaluating multiple possible values or conditions within a single expression.
+
 ----
 
 # Debugging Variables & Conditions
