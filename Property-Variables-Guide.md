@@ -20,7 +20,7 @@
 - [Variable Pickups](#variable-pickups)
 	- [Creating and Editing Variables Through Pickups](#creating-and-editing-variables-through-pickups)
 	- [Removing Variables Through Pickups](#removing-variables-through-pickups)
-	- [Increasing and Decreasing Variables Through Pickups](#increasing-and-decreasing-variables-through-pickups)
+	- [Increasing and Decreasing Numeric Variable Through Pickups](#increasing-and-decreasing-numeric-variable-through-pickups)
 - [Variable Conditions](#variable-conditions)
 	- [Condition Types](#condition-types)
 	- [Combining Conditions](#combining-conditions)
