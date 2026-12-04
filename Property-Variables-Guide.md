@@ -13,14 +13,14 @@
 		- [Variable Names Are Case Insensitive](#variable-names-are-case-insensitive)
 - [Custom Variables](#custom-variables)
 	- [Variable Naming Rules](#variable-naming-rules)
-	- [Creating Variables Through Commands](#creating-variables-through-commands)
+	- [Creating Variables Through Commands](#creating-and-editing-variables-through-commands)
 	- [Viewing Custom Variables](#viewing-custom-variables)
 	- [Removing Variables](#removing-variables)
 - [Saving Variables](#saving-variables)
 - [Variable Pickups](#variable-pickups)
-	- [Creating Variables Through Pickups](#creating-variables-through-pickups)
+	- [Creating and Editing Variables Through Pickups](#creating-and-editing-variables-through-pickups)
 	- [Removing Variables Through Pickups](#removing-variables-through-pickups)
-	- [Changing Variable Values Through Pickups](#changing-variable-values-through-pickups)
+	- [Increasing and Decreasing Variables Through Pickups](#increasing-and-decreasing-variables-through-pickups)
 - [Variable Conditions](#variable-conditions)
 	- [Condition Types](#condition-types)
 	- [Combining Conditions](#combining-conditions)
@@ -242,7 +242,7 @@ All commands automatically enforce these naming rules.
 
 ----
 
-## Creating Variables Through Commands
+## Creating and Editing Variables Through Commands
 
 Server Variables:
 
@@ -366,7 +366,7 @@ var_saved_progress_plrvar
 
 Variable pickups automatically create, modify or remove variables when a player enters a pickup.
 
-## Creating Variables Through Pickups
+## Creating and Editing Variables Through Pickups
 
 Server Variables:
 
@@ -420,7 +420,8 @@ when the pickup is triggered.
 
 ----
 
-## Changing Variable Values Through Pickups
+## Increasing and Decreasing Numeric Variable Through Pickups
+Changes a variable by adding or subtracting a value each time the pickup is triggered.
 
 Server Variables:
 
