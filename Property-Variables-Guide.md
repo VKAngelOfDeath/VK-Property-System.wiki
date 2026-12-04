@@ -253,7 +253,7 @@ Server Variables:
 Player Variables:
 
 ```
-/editplayervar <Variable Name> <Value/Variable>
+/editplayervar <Player Name> <Variable Name> <Value/Variable>
 ```
 
 Example:
@@ -283,7 +283,7 @@ to view custom server variables.
 Use:
 
 ```
-/mypropplayervariables
+/mypropplayervariables <Player Name>
 ```
 
 to view custom player variables.
@@ -301,7 +301,7 @@ Server Variables:
 Player Variables:
 
 ```
-/removeplayervar <Variable Name>
+/removeplayervar <Player Name> <Variable Name>
 ```
 
 Example:
