@@ -10,7 +10,7 @@
 
 ## Description
 
-This function is an alternative to /changepickupcondition. It gives the value **true** if a condition is true, otherwise it gives the value **false**.
+This function is an alternative to /changepickupcondition. It gives the value **true** if a condition is true, otherwise it gives the value **false**. It was introduced to simplify complex condition ordering by allowing multiple conditions to be evaluated within a single expression. For background on the issue it solves, see [Condition Order (Advanced)](Property-Variables-Guide#condition-order-advanced).
 
 ---
 
