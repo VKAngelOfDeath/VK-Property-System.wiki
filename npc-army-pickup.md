@@ -14,6 +14,7 @@ This command creates an army of NPCs that attacks the player who enters the pick
 Use /addnpcremovearmypickup to remove the entire army when entering the pickup
 
 You can track NPC kills using the `player_property_cash` variable. Enable `/setpropstats <Property ID> on` and `/setpropcashreward <Property ID> 1` to increase the player's property cash stats by 1 for each NPC killed through `/addnpcarmypickup`.
+
 ---
 
 ## Examples
