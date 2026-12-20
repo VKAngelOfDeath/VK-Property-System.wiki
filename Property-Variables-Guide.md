@@ -482,7 +482,7 @@ The property system supports six condition types. Conditions compare the value o
 
 The value on the left must be exactly the same as the value on the right.
 
-Examples (where $player_team$ is 1):
+Examples (where player_team is 1):
 
 ```txt
 1 == 1
@@ -494,7 +494,7 @@ player_team == 1
 
 The value on the left must not be the same as the value on the right.
 
-Examples (where $player_team$ is not 1):
+Examples (where player_team is not 1):
 
 ```txt
 1 != 2
@@ -518,7 +518,7 @@ player_health > 90
 
 The value on the left must be greater than or equal to the value on the right.
 
-Examples (where $player_health$ is larger than or equal to 100):
+Examples (where player_health is larger than or equal to 100):
 
 ```txt
 3 >= 1
@@ -530,7 +530,7 @@ player_health >= 100
 
 The value on the left must be less than the value on the right.
 
-Examples (where $player_armour$ is less than 50):
+Examples (where player_armour is less than 50):
 
 ```txt
 1 < 3
@@ -542,7 +542,7 @@ player_armour < 50
 
 The value on the left must be less than or equal to the value on the right.
 
-Examples (where $player_armour$ is less than or equal to 100):
+Examples (where player_armour is less than or equal to 100):
 
 ```txt
 1 <= 3
